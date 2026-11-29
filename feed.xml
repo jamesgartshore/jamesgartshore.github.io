@@ -8,6 +8,24 @@
     <atom:link href="https://jamesgartshore.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+        <title>Night Light: easier on your eyes in the evening</title>
+        <link>https://jamesgartshore.co.uk/night-light/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/night-light/</guid>
+        <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>With the dark evenings, here’s a setting many people find easier on the eyes.</description>
+    </item>
+    
+    <item>
+        <title>Apply for a Blue Badge online</title>
+        <link>https://jamesgartshore.co.uk/blue-badge-online/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/blue-badge-online/</guid>
+        <pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>You can apply for a Blue Badge, or renew one, online.</description>
+    </item>
+    
+    <item>
         <title>Get your free older person’s bus pass online</title>
         <link>https://jamesgartshore.co.uk/bus-pass-online/</link>
         <guid isPermaLink="true">https://jamesgartshore.co.uk/bus-pass-online/</guid>
@@ -257,24 +275,6 @@
         <pubDate>Thu, 19 Nov 2026 09:00:00 +0000</pubDate>
         <category>Everyday tech</category>
         <description>Hard of hearing? Here is how to turn on Live Caption on your Android phone so you can read what is being said in videos.</description>
-    </item>
-    
-    <item>
-        <title>Find a public toilet near you, on your phone</title>
-        <link>https://jamesgartshore.co.uk/toilet-map/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/toilet-map/</guid>
-        <pubDate>Thu, 19 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Find a public toilet near you, on your phone, with a free website. Handy for days out. Free local help, Bridlington &amp; Driffield.</description>
-    </item>
-    
-    <item>
-        <title>Get extra help in a power or water cut, for free</title>
-        <link>https://jamesgartshore.co.uk/priority-services-register/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/priority-services-register/</guid>
-        <pubDate>Wed, 18 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Did you know there’s a free list that tells your energy and water companies you may need extra help? It’s called the Priority Services Register.</description>
     </item>
     
 </channel>
