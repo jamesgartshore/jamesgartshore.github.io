@@ -40,7 +40,7 @@
   <url><loc>https://jamesgartshore.co.uk/learn/everyday-skills/voice-assistant/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/learn/fixing-problems/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/learn/fixing-problems/frozen-phone/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/learn/fixing-problems/airplane-reset/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/learn/fixing-problems/airplane-reset/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/learn/fixing-problems/notifications/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/learn/fixing-problems/autocorrect/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/learn/fixing-problems/bluetooth/</loc><lastmod>2026-11-20</lastmod></url>
@@ -97,7 +97,7 @@
   <url><loc>https://jamesgartshore.co.uk/learn/health-money-travel/trains/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/learn/health-money-travel/bus-maps/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/learn/health-money-travel/parking/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/learn/health-money-travel/phone-plan/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/learn/health-money-travel/phone-plan/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/learn/computer-basics/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/learn/computer-basics/finding-your-way/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/learn/computer-basics/files-and-folders/</loc><lastmod>2026-11-20</lastmod></url>
@@ -122,11 +122,13 @@
   <url><loc>https://jamesgartshore.co.uk/topics/scams-and-staying-safe/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/topics/fake-news-and-online-info/</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/topics/health-and-wellbeing/</loc><lastmod>2026-11-06</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/topics/money/</loc><lastmod>2026-11-24</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/topics/money/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/topics/getting-online-and-staying-connected/</loc><lastmod>2026-10-30</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/topics/news/</loc><lastmod>2026-10-08</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/topics/everyday-tech/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/giving-tuesday/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/laptop-undo/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/roaming/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/bin-day-online/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/cyber-monday-2sv/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/laptop-copy-paste/</loc><lastmod>2026-11-30</lastmod></url>
@@ -838,6 +840,13 @@
   <url><loc>https://jamesgartshore.co.uk/lt/laptop-reopen-tab/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/bg/laptop-reopen-tab/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/uk/laptop-reopen-tab/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/pl/laptop-undo/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/lv/laptop-undo/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/ro/laptop-undo/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/pt/laptop-undo/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/lt/laptop-undo/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/bg/laptop-undo/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/uk/laptop-undo/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/pl/learn/apps-and-privacy/account-security/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/lv/learn/apps-and-privacy/account-security/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/ro/learn/apps-and-privacy/account-security/</loc><lastmod>2026-11-20</lastmod></url>
@@ -1167,13 +1176,13 @@
   <url><loc>https://jamesgartshore.co.uk/lt/learn/first-steps/wifi/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/bg/learn/first-steps/wifi/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/uk/learn/first-steps/wifi/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/pl/learn/fixing-problems/airplane-reset/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/lv/learn/fixing-problems/airplane-reset/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/ro/learn/fixing-problems/airplane-reset/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/pt/learn/fixing-problems/airplane-reset/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/lt/learn/fixing-problems/airplane-reset/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/bg/learn/fixing-problems/airplane-reset/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/uk/learn/fixing-problems/airplane-reset/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/pl/learn/fixing-problems/airplane-reset/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/lv/learn/fixing-problems/airplane-reset/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/ro/learn/fixing-problems/airplane-reset/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/pt/learn/fixing-problems/airplane-reset/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/lt/learn/fixing-problems/airplane-reset/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/bg/learn/fixing-problems/airplane-reset/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/uk/learn/fixing-problems/airplane-reset/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/pl/learn/fixing-problems/autocorrect/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/lv/learn/fixing-problems/autocorrect/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/ro/learn/fixing-problems/autocorrect/</loc><lastmod>2026-11-20</lastmod></url>
@@ -1307,13 +1316,13 @@
   <url><loc>https://jamesgartshore.co.uk/lt/learn/health-money-travel/parking/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/bg/learn/health-money-travel/parking/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/uk/learn/health-money-travel/parking/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/pl/learn/health-money-travel/phone-plan/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/lv/learn/health-money-travel/phone-plan/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/ro/learn/health-money-travel/phone-plan/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/pt/learn/health-money-travel/phone-plan/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/lt/learn/health-money-travel/phone-plan/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/bg/learn/health-money-travel/phone-plan/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/uk/learn/health-money-travel/phone-plan/</loc><lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/pl/learn/health-money-travel/phone-plan/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/lv/learn/health-money-travel/phone-plan/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/ro/learn/health-money-travel/phone-plan/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/pt/learn/health-money-travel/phone-plan/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/lt/learn/health-money-travel/phone-plan/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/bg/learn/health-money-travel/phone-plan/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/uk/learn/health-money-travel/phone-plan/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/pl/learn/health-money-travel/trains/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/lv/learn/health-money-travel/trains/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/ro/learn/health-money-travel/trains/</loc><lastmod>2026-11-20</lastmod></url>
@@ -1930,6 +1939,13 @@
   <url><loc>https://jamesgartshore.co.uk/lt/road-safety-driving-mode/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/bg/road-safety-driving-mode/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/uk/road-safety-driving-mode/</loc><lastmod>2026-11-15</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/pl/roaming/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/lv/roaming/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/ro/roaming/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/pt/roaming/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/lt/roaming/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/bg/roaming/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/uk/roaming/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/pl/safeguarding-worried-scam/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/lv/safeguarding-worried-scam/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/ro/safeguarding-worried-scam/</loc><lastmod>2026-11-18</lastmod></url>
@@ -2161,13 +2177,13 @@
   <url><loc>https://jamesgartshore.co.uk/lt/topics/health-and-wellbeing/</loc><lastmod>2026-11-06</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/bg/topics/health-and-wellbeing/</loc><lastmod>2026-11-06</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/uk/topics/health-and-wellbeing/</loc><lastmod>2026-11-06</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/pl/topics/money/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/lv/topics/money/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/ro/topics/money/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/pt/topics/money/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/lt/topics/money/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/bg/topics/money/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://jamesgartshore.co.uk/uk/topics/money/</loc><lastmod>2026-11-24</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/pl/topics/money/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/lv/topics/money/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/ro/topics/money/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/pt/topics/money/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/lt/topics/money/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/bg/topics/money/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jamesgartshore.co.uk/uk/topics/money/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/pl/topics/news/</loc><lastmod>2026-10-08</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/lv/topics/news/</loc><lastmod>2026-10-08</lastmod></url>
   <url><loc>https://jamesgartshore.co.uk/ro/topics/news/</loc><lastmod>2026-10-08</lastmod></url>
