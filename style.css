@@ -1689,3 +1689,10 @@ html.v:not([data-theme="contrast"]) .chk > * { position: relative; z-index: 1; }
     .aql .acv, .aql .acv[hidden] { display: flex; position: static; box-shadow: none; background: transparent; padding: 0; min-width: 0; gap: 4px; }
     .aql .acv a { color: white; }
 }
+
+/* real brand logos (images/social/*.png) on small white tiles so each shows in its own colours */
+.anv a, .anw a > img { background: #fff; }
+.anv a { border-radius: 10px; width: 38px; height: 38px; }
+.anv a:hover, .anv a:focus-visible { background: #e8f0fb; }
+.anv img { width: 26px; height: 26px; display: block; }
+.anw img { width: 26px; height: 26px; padding: 4px; border-radius: 8px; box-shadow: 0 0 0 1px rgba(127,127,127,.25); }
