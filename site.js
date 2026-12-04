@@ -4,12 +4,12 @@
 // Top menu: highlight the current page, and the "Menu" button on phones.
 // Lucide icons (https://lucide.dev): LU(name) gives one. build_site.py fills in the ones this file uses (see icons.py).
 const LUCIDE = {"check":"<path d=\"M20 6 9 17l-5-5\" />","thumbs-up":"<path d=\"M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z\" /><path d=\"M7 10v12\" />"};
-const LU = (name, cls = '') => LUCIDE[name] ? `<svg class="l${cls ? ' ' + cls : ''}" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${LUCIDE[name]}</svg>` : '';
+const LU = (name, cls = '') => LUCIDE[name] ? `<svg class="go${cls ? ' ' + cls : ''}" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${LUCIDE[name]}</svg>` : '';
 
 // Language button: shows the list of languages; the choice is remembered for next time.
 (function () {
-    const btn = document.querySelector('.alf');
-    const menu = document.getElementById('bq');
+    const btn = document.querySelector('.wm');
+    const menu = document.getElementById('la');
     if (!btn || !menu) return;
     const setOpen = open => { menu.hidden = !open; btn.setAttribute('aria-expanded', String(open)); };
     btn.addEventListener('click', e => { e.stopPropagation(); setOpen(menu.hidden); if (!menu.hidden) (menu.querySelector('a[aria-current]') || menu.querySelector('a')).focus(); });
@@ -29,7 +29,7 @@ const LU = (name, cls = '') => LUCIDE[name] ? `<svg class="l${cls ? ' ' + cls : 
     const pick = menu.querySelector(`a[data-lang="${saved}"]`);
     if (!pick) return;
     if (document.querySelector('link[rel="alternate"][hreflang]')) { location.replace(pick.href); return; }
-    const flag = btn.querySelector('.ala'), name = btn.querySelector('.alb');
+    const flag = btn.querySelector('.wx'), name = btn.querySelector('.anb');
     const pickImg = pick.querySelector('img'), pickName = pick.querySelector('span');
     if (flag && pickImg) flag.src = pickImg.src;
     if (name && pickName) name.textContent = pickName.textContent;
@@ -38,7 +38,7 @@ const LU = (name, cls = '') => LUCIDE[name] ? `<svg class="l${cls ? ' ' + cls : 
     const root = pick.href.slice(0, pick.href.indexOf(`/${saved}/`) + 1);
     // Every page is translated; files (images, the feed, downloads) are not.
     document.querySelectorAll('a[href]').forEach(a => {
-        if (a.closest('#bq') || !a.href.startsWith(root)) return;
+        if (a.closest('#la') || !a.href.startsWith(root)) return;
         const rest = a.href.slice(root.length), path = rest.split(/[?#]/)[0];
         if (/^[a-z]{2}\//.test(path) || /^google/.test(path)) return;
         if (path === '' || path.endsWith('/') || path.endsWith('.html')) a.href = root + saved + '/' + rest;
@@ -50,8 +50,8 @@ const LU = (name, cls = '') => LUCIDE[name] ? `<svg class="l${cls ? ' ' + cls : 
     const items = document.querySelectorAll('[data-photo]');
     if (!items.length || !window.HTMLDialogElement) return;
     const dlg = document.createElement('dialog');
-    dlg.className = 'amu';
-    dlg.innerHTML = '<button type="button" class="amt">Close</button><img alt=""><p></p>';
+    dlg.className = 'bml';
+    dlg.innerHTML = '<button type="button" class="bjh">Close</button><img alt=""><p></p>';
     document.body.appendChild(dlg);
     const big = dlg.querySelector('img'), caption = dlg.querySelector('p');
     items.forEach(btn => btn.addEventListener('click', () => {
@@ -61,18 +61,18 @@ const LU = (name, cls = '') => LUCIDE[name] ? `<svg class="l${cls ? ' ' + cls : 
         caption.textContent = img.alt;
         dlg.showModal();
     }));
-    dlg.querySelector('.amt').addEventListener('click', () => dlg.close());
+    dlg.querySelector('.bjh').addEventListener('click', () => dlg.close());
     dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 })();
 
 (function () {
-    const links = [...document.querySelectorAll('.ale a:not(.yh)')];
+    const links = [...document.querySelectorAll('.wa a:not(.cfs)')];
     const here = location.href.split('#')[0];
     const best = links.filter(a => here.startsWith(a.href)).sort((a, b) => b.href.length - a.href.length)[0];
     if (best) best.setAttribute('aria-current', 'page');
 
-    const menuBtn = document.getElementById('bt');
-    const nav = document.getElementById('n');
+    const menuBtn = document.getElementById('ve');
+    const nav = document.getElementById('wc');
     menuBtn.addEventListener('click', () => {
         const open = nav.classList.toggle('open');
         menuBtn.setAttribute('aria-expanded', open);
@@ -83,18 +83,18 @@ const LU = (name, cls = '') => LUCIDE[name] ? `<svg class="l${cls ? ' ' + cls : 
 // Each choice is saved on this device; "Match my device" follows the phone/computer setting.
 (function () {
     const root = document.documentElement;
-    const panel = document.getElementById('f');
-    const btn = document.getElementById('v');
+    const panel = document.getElementById('wa');
+    const btn = document.getElementById('anr');
     const save = (key, value) => { try { value ? localStorage.setItem(key, value) : localStorage.removeItem(key); } catch (e) {} };
 
     function setOpen(open) {
         panel.hidden = !open;
         btn.setAttribute('aria-expanded', open);
-        if (open) document.getElementById('r').focus(); else btn.focus();
+        if (open) document.getElementById('ano').focus(); else btn.focus();
     }
     btn.addEventListener('click', () => setOpen(panel.hidden));
-    document.getElementById('r').addEventListener('click', () => setOpen(false));
-    document.getElementById('u').addEventListener('click', () => setOpen(false));
+    document.getElementById('ano').addEventListener('click', () => setOpen(false));
+    document.getElementById('anq').addEventListener('click', () => setOpen(false));
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && !panel.hidden) setOpen(false); });
 
     function refresh() {
@@ -124,7 +124,7 @@ const LU = (name, cls = '') => LUCIDE[name] ? `<svg class="l${cls ? ' ' + cls : 
         refresh();
     }));
 
-    document.getElementById('t').addEventListener('click', () => {
+    document.getElementById('anp').addEventListener('click', () => {
         ['text', 'theme', 'font', 'spacing', 'links'].forEach(k => delete root.dataset[k]);
         ['textSize', 'theme', 'font', 'spacing', 'links'].forEach(k => save(k, ''));
         refresh();
@@ -136,11 +136,11 @@ const LU = (name, cls = '') => LUCIDE[name] ? `<svg class="l${cls ? ' ' + cls : 
 // Home page: tip search and topic filter.
 // Search and topic filter. Without JavaScript every tip is still listed.
 (function () {
-    const cards = [...document.querySelectorAll('.bd')];
-    const input = document.getElementById('av');
+    const cards = [...document.querySelectorAll('.la')];
+    const input = document.getElementById('aox');
     if (!input) return;
-    const buttons = [...document.querySelectorAll('.nu')];
-    const results = document.getElementById('bj');
+    const buttons = [...document.querySelectorAll('.azt')];
+    const results = document.getElementById('ape');
     let topic = '';
 
     function apply() {
@@ -160,23 +160,23 @@ const LU = (name, cls = '') => LUCIDE[name] ? `<svg class="l${cls ? ' ' + cls : 
     input.addEventListener('input', apply);
     buttons.forEach(b => b.addEventListener('click', () => {
         topic = b.dataset.topic;
-        buttons.forEach(x => x.classList.toggle('abv', x === b));
+        buttons.forEach(x => x.classList.toggle('bkc', x === b));
         apply();
     }));
 })();
 
 // Tech words page: word search.
 (function () {
-    const input = document.getElementById('bu');
+    const input = document.getElementById('aoy');
     if (!input) return;
-    const words = [...document.querySelectorAll('.eh')];
-    const groups = [...document.querySelectorAll('.cy')];
+    const words = [...document.querySelectorAll('.aus')];
+    const groups = [...document.querySelectorAll('.awa')];
     input.addEventListener('input', () => {
         const q = input.value.trim().toLowerCase();
         let shown = 0;
         words.forEach(w => { w.hidden = q && !w.dataset.search.includes(q); shown += !w.hidden; });
-        groups.forEach(g => { g.hidden = ![...g.querySelectorAll('.eh')].some(w => !w.hidden); });
-        document.getElementById('bf').hidden = shown > 0;
+        groups.forEach(g => { g.hidden = ![...g.querySelectorAll('.aus')].some(w => !w.hidden); });
+        document.getElementById('apd').hidden = shown > 0;
     });
 })();
 
@@ -184,15 +184,15 @@ const LU = (name, cls = '') => LUCIDE[name] ? `<svg class="l${cls ? ' ' + cls : 
 // app needed), highlighting each paragraph as it's read. Skips practice phones, forms, buttons and menus.
 // Hidden if the browser can't speak.
 (function () {
-    const btn = document.getElementById('bs');
+    const btn = document.getElementById('anf');
     if (!btn || !('speechSynthesis' in window)) return;
     btn.hidden = false;
     const label = btn.querySelector('span');
     const article = btn.closest('article') || document.querySelector('main') || document.body;
-    const SKIP = '.dc, nav, form, button, .no-listen, .aq, .bs, .be, .dj, .cx, .ey, .akx, .feedback, [hidden], noscript, script, .dy, .eb';
+    const SKIP = '.atn, nav, form, button, .no-listen, .apm, .asy, .atb, .ara, .ard, .are, .wc, .feedback, [hidden], noscript, script, .awn, .awo';
 
     function blocks() {
-        if (btn.dataset.listen === 'post') return [article.querySelector('h1'), ...article.querySelectorAll('.dz li, article > p')];
+        if (btn.dataset.listen === 'post') return [article.querySelector('h1'), ...article.querySelectorAll('.blz li, article > p')];
         return [...article.querySelectorAll('h1, h2, h3, p, li, dt, dd, blockquote, figcaption')]
             .filter(el => !el.closest(SKIP) && !(el.matches('li') && el.querySelector('p, li')) && el.offsetParent !== null);
     }
@@ -201,7 +201,7 @@ const LU = (name, cls = '') => LUCIDE[name] ? `<svg class="l${cls ? ' ' + cls : 
         speechSynthesis.cancel();
         btn.setAttribute('aria-pressed', 'false');
         label.textContent = btn.dataset.label || 'Listen';
-        document.querySelectorAll('.alj').forEach(el => el.classList.remove('alj'));
+        document.querySelectorAll('.baa').forEach(el => el.classList.remove('baa'));
     }
 
     btn.addEventListener('click', () => {
@@ -218,8 +218,8 @@ const LU = (name, cls = '') => LUCIDE[name] ? `<svg class="l${cls ? ' ' + cls : 
             u.rate = 0.95;
             if (voice) u.voice = voice;
             u.onstart = () => {
-                document.querySelectorAll('.alj').forEach(x => x.classList.remove('alj'));
-                el.classList.add('alj');
+                document.querySelectorAll('.baa').forEach(x => x.classList.remove('baa'));
+                el.classList.add('baa');
                 const r = el.getBoundingClientRect();
                 if (r.top < 0 || r.bottom > window.innerHeight) el.scrollIntoView({block: 'center', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
             };
@@ -235,14 +235,14 @@ const LU = (name, cls = '') => LUCIDE[name] ? `<svg class="l${cls ? ' ' + cls : 
 
 // Tip pages: "Found this useful? Share it" buttons.
 (function () {
-    if (!document.querySelector('.dj')) return;
-    document.querySelectorAll('.bk[data-open]').forEach(b => b.addEventListener('click', () => {
+    if (!document.querySelector('.ara')) return;
+    document.querySelectorAll('.lp[data-open]').forEach(b => b.addEventListener('click', () => {
         window.open(b.dataset.open, '_blank', 'noopener');
     }));
-    document.querySelectorAll('.bk[data-mail]').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.lp[data-mail]').forEach(b => b.addEventListener('click', () => {
         window.location.href = b.dataset.mail;
     }));
-    const copy = document.querySelector('.bk[data-copy]');
+    const copy = document.querySelector('.lp[data-copy]');
     copy.addEventListener('click', async () => {
         try {
             await navigator.clipboard.writeText(copy.dataset.copy);
@@ -253,7 +253,7 @@ const LU = (name, cls = '') => LUCIDE[name] ? `<svg class="l${cls ? ' ' + cls : 
         setTimeout(() => { copy.textContent = 'Copy link'; }, 2000);
     });
     // The phone's own menu (Messages, Messenger and so on) where the browser supports it.
-    const more = document.querySelector('.bk[data-native]');
+    const more = document.querySelector('.lp[data-native]');
     if (navigator.share) {
         more.hidden = false;
         more.addEventListener('click', () => {
@@ -264,8 +264,8 @@ const LU = (name, cls = '') => LUCIDE[name] ? `<svg class="l${cls ? ' ' + cls : 
 
 // Contact form and comment forms (Web3Forms): send in the background and show the result in place.
 // Without JavaScript they still post normally and come back to the site.
-document.querySelectorAll('#ax, .eg').forEach(form => {
-    const status = form.querySelector('.dp');
+document.querySelectorAll('#apg, .arh').forEach(form => {
+    const status = form.querySelector('.aqz');
     const button = form.querySelector('button[type="submit"]');
     const okText = form.dataset.ok || "Thanks, your message is on its way. I'll reply by email, usually within a few days.";
 
@@ -275,7 +275,7 @@ document.querySelectorAll('#ax, .eg').forEach(form => {
         if (data.topic) data.subject = 'Blog message: ' + data.topic;
         delete data.redirect;
         button.disabled = true;
-        status.className = 'dp';
+        status.className = 'aqz';
         status.textContent = 'Sending...';
         try {
             const r = await fetch(form.action, {
@@ -286,10 +286,10 @@ document.querySelectorAll('#ax, .eg').forEach(form => {
             const result = await r.json();
             if (!result.success) throw new Error(result.message);
             form.reset();
-            status.classList.add('aix');
+            status.classList.add('bwu');
             status.textContent = okText;
         } catch (err) {
-            status.classList.add('aer');
+            status.classList.add('bud');
             status.textContent = "Sorry, that didn't send. Please try again in a minute.";
         } finally {
             button.disabled = false;
@@ -300,11 +300,11 @@ document.querySelectorAll('#ax, .eg').forEach(form => {
 // Tip pages: "This helped me". Counted by my own Cloudflare Worker (on my own web address, so ad
 // blockers leave it alone). Once per browser, remembered on this device; nothing about the visitor is sent.
 (function () {
-    const box = document.getElementById('ap');
+    const box = document.getElementById('anm');
     if (!box) return;
-    const btn = box.querySelector('.da');
-    const label = box.querySelector('.dh');
-    const countEl = box.querySelector('.dg');
+    const btn = box.querySelector('.arc');
+    const label = box.querySelector('.arg');
+    const countEl = box.querySelector('.arf');
     const tip = box.dataset.tip;
     const key = 'helped:' + tip;
     const nextdoor = parseInt(box.dataset.nextdoor, 10) || 0;  // likes on Nextdoor, added when the blog is published
@@ -349,16 +349,16 @@ document.querySelectorAll('#ax, .eg').forEach(form => {
     // Blog clicks come live from the counter; Nextdoor likes are in the page. If the counter can't be
     // reached, the Nextdoor likes still show.
     const addBadges = counts => {
-            list.querySelectorAll('.bd[data-tip]').forEach(card => {
+            list.querySelectorAll('.la[data-tip]').forEach(card => {
                 const n = (counts[card.dataset.tip] || 0) + (parseInt(card.dataset.nextdoor, 10) || 0);
                 const meta = card.querySelector('.meta');
                 if (!n || !meta) return;
                 const badge = document.createElement('span');
-                badge.className = 'ny';
+                badge.className = 'caq';
                 badge.innerHTML = LU('thumbs-up');
                 badge.append(String(n));
                 const sr = document.createElement('span');
-                sr.className = 'f';
+                sr.className = 'aod';
                 sr.textContent = n === 1 ? ' person found this helpful' : ' people found this helpful';
                 badge.append(sr);
                 meta.append(badge);
@@ -381,15 +381,15 @@ document.querySelectorAll('#ax, .eg').forEach(form => {
         const course = lesson.dataset.course, slug = lesson.dataset.lesson;
         try { localStorage.setItem('learn-last', course); } catch (e) {}
         const done = read(course);
-        lesson.querySelectorAll('.ba span').forEach(s => s.classList.toggle('done', done.includes(s.dataset.lesson)));
-        const doneBtn = lesson.querySelector('.bl');
+        lesson.querySelectorAll('.asx span').forEach(s => s.classList.toggle('done', done.includes(s.dataset.lesson)));
+        const doneBtn = lesson.querySelector('.asw');
         // Lessons with a required practice phone: finish it before moving on (that's the proof it's been done).
-        const sim = lesson.querySelector('.dc[data-required]');
+        const sim = lesson.querySelector('.atn[data-required]');
         const simDone = () => { try { return !sim || localStorage.getItem('sim-done:' + sim.dataset.sim) === '1'; } catch (e) { return true; } };
         doneBtn.addEventListener('click', e => {
             if (!simDone()) {
                 e.preventDefault();
-                const note = document.getElementById('aa');
+                const note = document.getElementById('anv');
                 note.hidden = false;
                 sim.scrollIntoView({behavior: 'smooth', block: 'start'});
                 return;
@@ -397,7 +397,7 @@ document.querySelectorAll('#ax, .eg').forEach(form => {
             const list = read(course);
             if (!list.includes(slug)) { list.push(slug); save(course, list); }
         });
-        if (sim) sim.addEventListener('sim:done', () => { document.getElementById('aa').hidden = true; });
+        if (sim) sim.addEventListener('sim:done', () => { document.getElementById('anv').hidden = true; });
     }
 
     // Learn list and course page: progress, "Carry on", ticks and the certificate.
@@ -406,53 +406,53 @@ document.querySelectorAll('#ax, .eg').forEach(form => {
         const all = el.dataset.lessons.split(',');
         const done = read(course).filter(s => all.includes(s));
         const finished = done.length === all.length;
-        const progress = el.querySelector('.ci');
+        const progress = el.querySelector('.avh');
         const coming = parseInt(el.dataset.coming, 10) || 0;  // lessons not written yet
         if (progress && done.length) {
             progress.innerHTML = !finished ? `${done.length} of ${all.length} lessons done`
                 : coming ? `You've done ${all.length === 1 ? 'the first lesson' : 'all ' + all.length + ' lessons'} so far. More coming soon!`
                 : 'Completed ' + LU('check');
         }
-        const go = el.querySelector('.ew');
+        const go = el.querySelector('.awp');
         if (go && done.length) go.textContent = finished ? 'Look through it again →' : 'Carry on →';
         // Progress bar (cards and the course page).
-        const bar = el.querySelector('.dv') || document.getElementById('an');
+        const bar = el.querySelector('.avg') || document.getElementById('aoi');
         if (bar && done.length) { bar.hidden = false; bar.firstElementChild.style.width = Math.round(100 * done.length / all.length) + '%'; }
-        if (finished) el.classList.add('vi');
-        if (!el.matches('article.gt')) return;
+        if (finished) el.classList.add('cca');
+        if (!el.matches('article.aws')) return;
 
-        el.querySelectorAll('.ct li').forEach(li => {
+        el.querySelectorAll('.awh li').forEach(li => {
             const ok = done.includes(li.dataset.lesson);
             li.classList.toggle('done', ok);
-            if (ok) li.querySelector('.aj').innerHTML = 'Done ' + LU('check');
+            if (ok) li.querySelector('.ate').innerHTML = 'Done ' + LU('check');
         });
         const next = all.find(s => !done.includes(s));
-        const goBtn = document.getElementById('ao');
+        const goBtn = document.getElementById('aoj');
         if (finished) {
             goBtn.textContent = 'Go through it again';
             const doneBox = document.getElementById('course-done');  // absent while lessons are still to come
             if (doneBox) doneBox.hidden = false;
         } else if (done.length) {
-            const nextLi = el.querySelector(`.ct li[data-lesson="${next}"]`);
-            goBtn.textContent = `Carry on: ${nextLi ? nextLi.querySelector('.bj strong').firstChild.textContent.trim() : 'next lesson'} →`;
+            const nextLi = el.querySelector(`.awh li[data-lesson="${next}"]`);
+            goBtn.textContent = `Carry on: ${nextLi ? nextLi.querySelector('.asz strong').firstChild.textContent.trim() : 'next lesson'} →`;
             goBtn.href = next + '/';
         }
         if (!finished) {
-            const upNext = el.querySelector(`.ct li[data-lesson="${next}"] .cc`);
+            const upNext = el.querySelector(`.awh li[data-lesson="${next}"] .atc`);
             if (upNext) { upNext.hidden = false; upNext.closest('li').classList.add('next'); }
         }
-        const date = el.querySelector('.fi');
+        const date = el.querySelector('.awu');
         if (date) date.textContent = new Date().toLocaleDateString('en-GB', {day: 'numeric', month: 'long', year: 'numeric'});
-        const pick = el.querySelector('.ol');
+        const pick = el.querySelector('.bgh');
         if (pick) {
             const names = {windows: 'Windows', mac: 'a Mac', linux: 'Linux'};
             let now = null;
             try { now = localStorage.getItem('sim-os'); } catch (e) {}
             if (names[now]) {
-                pick.querySelector('.uq').hidden = false;
-                pick.querySelector('.uq strong').textContent = names[now];
+                pick.querySelector('.ben').hidden = false;
+                pick.querySelector('.ben strong').textContent = names[now];
                 const cur = pick.querySelector(`[data-os="${now}"]`);
-                if (cur) cur.classList.add('cb');
+                if (cur) cur.classList.add('ata');
             }
             pick.querySelectorAll('[data-os]').forEach(b => b.addEventListener('click', () => {
                 if (done.length && !confirm(`Start this course again on ${names[b.dataset.os]}? Your ticks for this course will be cleared.`)) return;
@@ -464,53 +464,53 @@ document.querySelectorAll('#ax, .eg').forEach(form => {
                 location.href = pick.dataset.first;
             }));
         }
-        document.getElementById('am').addEventListener('click', () => {
+        document.getElementById('aoh').addEventListener('click', () => {
             if (confirm('Clear your progress for this course on this device?')) { save(course, []); location.reload(); }
         });
     });
 
     // Learn page: "Carry on where you left off", from the course they last opened a lesson in.
-    const cont = document.getElementById('aw');
+    const cont = document.getElementById('apc');
     if (cont) {
         let last = null;
         try { last = localStorage.getItem('learn-last'); } catch (e) {}
-        const card = last && document.querySelector(`.cd[data-course="${last}"]`);
+        const card = last && document.querySelector(`.aud[data-course="${last}"]`);
         if (card) {
             const all = card.dataset.lessons.split(','), titles = card.dataset.titles.split('|');
             const done = read(last).filter(s => all.includes(s));
             const n = all.findIndex(s => !done.includes(s));
             if (n >= 0) {
                 cont.href = `${last}/${all[n]}/`;
-                cont.querySelector('.vj').innerHTML = card.querySelector('.cu').innerHTML;  // the course's icon
+                cont.querySelector('.bou').innerHTML = card.querySelector('.aui').innerHTML;  // the course's icon
                 cont.querySelector('strong').textContent = card.dataset.title;
-                cont.querySelector('.rs > span').textContent = `Lesson ${n + 1} of ${all.length}: ${titles[n]}`;
+                cont.querySelector('.bnq > span').textContent = `Lesson ${n + 1} of ${all.length}: ${titles[n]}`;
                 cont.hidden = false;
-                const start = document.getElementById('bv');
+                const start = document.getElementById('apf');
                 if (start) start.hidden = true;
             }
         }
     }
 
     // Quizzes: pick an answer, see straight away whether it's right and why.
-    document.querySelectorAll('.abj').forEach(quiz => {
-        const items = [...quiz.querySelectorAll('.ej')];
-        const score = quiz.querySelector('.kj');
+    document.querySelectorAll('.bbe').forEach(quiz => {
+        const items = [...quiz.querySelectorAll('.awi')];
+        const score = quiz.querySelector('.bel');
         let answered = 0, right = 0;
         items.forEach(item => {
-            const buttons = [...item.querySelectorAll('.db button')];
+            const buttons = [...item.querySelectorAll('.awb button')];
             buttons.forEach(b => b.addEventListener('click', () => {
                 if (item.classList.contains('answered')) return;
                 item.classList.add('answered');
                 const ok = b.hasAttribute('data-correct');
                 buttons.forEach(x => {
                     x.disabled = true;
-                    if (x.hasAttribute('data-correct')) x.classList.add('ss');
+                    if (x.hasAttribute('data-correct')) x.classList.add('bnu');
                 });
-                if (!ok) b.classList.add('st');
+                if (!ok) b.classList.add('bnv');
                 b.setAttribute('aria-pressed', 'true');
-                const explain = item.querySelector('.ed');
+                const explain = item.querySelector('.awe');
                 const verdict = document.createElement('p');
-                verdict.className = 'ns ' + (ok ? 'right' : 'afw');
+                verdict.className = 'bms ' + (ok ? 'right' : 'bix');
                 verdict.textContent = ok ? 'Right!' : 'Not quite.';
                 explain.prepend(verdict);
                 explain.hidden = false;
@@ -527,10 +527,10 @@ document.querySelectorAll('#ax, .eg').forEach(form => {
     });
 
     // "Find the warning signs": tap the suspicious parts of a message.
-    document.querySelectorAll('.ace').forEach(hunt => {
+    document.querySelectorAll('.blb').forEach(hunt => {
         const flags = [...hunt.querySelectorAll('.flag')];
-        const notes = hunt.querySelector('.pi');
-        const count = hunt.querySelector('.tz');
+        const notes = hunt.querySelector('.boj');
+        const count = hunt.querySelector('.bpx');
         const update = () => {
             const n = flags.filter(f => f.classList.contains('found')).length;
             count.textContent = n === flags.length ? `You found all ${n}. Well spotted!` : `Found ${n} of ${flags.length}`;
@@ -548,11 +548,11 @@ document.querySelectorAll('#ax, .eg').forEach(form => {
             f.setAttribute('aria-pressed', 'false');
             f.addEventListener('click', () => find(f));
         });
-        hunt.querySelector('.acf').addEventListener('click', () => flags.forEach(find));
+        hunt.querySelector('.blc').addEventListener('click', () => flags.forEach(find));
     });
 
     // Fill-in cards (emergency card, certificate). Only the certificate name is remembered on this device.
-    document.querySelectorAll('.ea input[data-target]').forEach(input => {
+    document.querySelectorAll('.awj input[data-target]').forEach(input => {
         const out = document.getElementById(input.dataset.target);
         const blank = out.textContent;
         const remember = input.id === 'cert-name';
@@ -575,6 +575,6 @@ document.querySelectorAll('#ax, .eg').forEach(form => {
 
 // Contact page opened from "Help for local groups" (#group): pick the group topic.
 (function () {
-    const option = document.getElementById('az');
+    const option = document.getElementById('aph');
     if (option && location.hash === '#group') option.selected = true;
 })();
