@@ -8,6 +8,42 @@
     <atom:link href="https://jamesgartshore.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+        <title>Accessibility Features</title>
+        <link>https://jamesgartshore.co.uk/disability-day/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/disability-day/</guid>
+        <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>It&#39;s International Day of Persons with Disabilities. Did you know every smartphone has lots of free help built in? They&#39;re called accessibility features.</description>
+    </item>
+    
+    <item>
+        <title>Laptop: Take a Screenshot</title>
+        <link>https://jamesgartshore.co.uk/laptop-screenshot/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/laptop-screenshot/</guid>
+        <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Laptop Week day six: want to show someone an error message, or keep a copy of a booking? Take a picture of just the part of the screen you need.</description>
+    </item>
+    
+    <item>
+        <title>Fake Charity Collectors</title>
+        <link>https://jamesgartshore.co.uk/fake-charity-collectors/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/fake-charity-collectors/</guid>
+        <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>With lots of charity collections around at Christmas, a quick warning: someone holding a collection tin and leaflets doesn&#39;t prove they&#39;re collecting...</description>
+    </item>
+    
+    <item>
+        <title>Laptop: Find a Word on a Page</title>
+        <link>https://jamesgartshore.co.uk/laptop-find-word/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/laptop-find-word/</guid>
+        <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Laptop Week day five: looking for one bit of information on a long web page? Let your laptop find it for you.</description>
+    </item>
+    
+    <item>
         <title>Giving Tuesday Charity Check</title>
         <link>https://jamesgartshore.co.uk/giving-tuesday/</link>
         <guid isPermaLink="true">https://jamesgartshore.co.uk/giving-tuesday/</guid>
@@ -239,42 +275,6 @@
         <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
         <category>Everyday tech</category>
         <description>Going somewhere with poor signal? Google Maps can work with no signal at all, if you save the area first.</description>
-    </item>
-    
-    <item>
-        <title>Update All Your Apps</title>
-        <link>https://jamesgartshore.co.uk/update-all-apps/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/update-all-apps/</guid>
-        <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>App updates fix problems and close the gaps that scammers use. You can update all your apps with one tap.</description>
-    </item>
-    
-    <item>
-        <title>Lost your Android phone? Find it from any computer</title>
-        <link>https://jamesgartshore.co.uk/find-lost-phone-computer/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/find-lost-phone-computer/</guid>
-        <pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Lost your Android phone? You can find it from any computer or tablet, even a friend’s.</description>
-    </item>
-    
-    <item>
-        <title>Free Up Phone Space</title>
-        <link>https://jamesgartshore.co.uk/free-up-space/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/free-up-space/</guid>
-        <pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Has your phone said its storage is full? Here&#39;s how to clear out what you don&#39;t need, without losing what you love.</description>
-    </item>
-    
-    <item>
-        <title>Old cables and gadgets? Don’t bin them</title>
-        <link>https://jamesgartshore.co.uk/recycle-electricals/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/recycle-electricals/</guid>
-        <pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>It’s the European Week for Waste Reduction. Most of us have a drawer of old cables, chargers and phones, and they shouldn’t go in the bin.</description>
     </item>
     
 </channel>

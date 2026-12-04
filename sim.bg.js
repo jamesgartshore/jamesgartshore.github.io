@@ -20,7 +20,7 @@
     // LU(name, cls) gives an icon. In text, an icon's name in ⟦ ⟧ brackets becomes that icon when the screen is drawn.
     // build_site.py fills in LUCIDE with just the icons this file uses (see icons.py).
     const LUCIDE = {"antenna":"<path d=\"M2 12 7 2\" /><path d=\"m7 12 5-10\" /><path d=\"m12 12 5-10\" /><path d=\"m17 12 5-10\" /><path d=\"M4.5 7h15\" /><path d=\"M12 16v6\" />","app-window":"<rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\" /><path d=\"M10 4v4\" /><path d=\"M2 8h20\" /><path d=\"M6 4v4\" />","battery-full":"<path d=\"M10 10v4\" /><path d=\"M14 10v4\" /><path d=\"M22 14v-4\" /><path d=\"M6 10v4\" /><rect x=\"2\" y=\"6\" width=\"16\" height=\"12\" rx=\"2\" />","bell":"<path d=\"M10.268 21a2 2 0 0 0 3.464 0\" /><path d=\"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326\" />","bell-off":"<path d=\"M10.268 21a2 2 0 0 0 3.464 0\" /><path d=\"M17 17H4a1 1 0 0 1-.74-1.673C4.59 13.956 6 12.499 6 8a6 6 0 0 1 .258-1.742\" /><path d=\"m2 2 20 20\" /><path d=\"M8.668 3.01A6 6 0 0 1 18 8c0 2.687.77 4.653 1.707 6.05\" />","bell-ring":"<path d=\"M10.268 21a2 2 0 0 0 3.464 0\" /><path d=\"M22 8c0-2.3-.8-4.3-2-6\" /><path d=\"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326\" /><path d=\"M4 2C2.8 3.7 2 5.7 2 8\" />","bird":"<path d=\"M16 7h.01\" /><path d=\"M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20\" /><path d=\"m20 7 2 .5-2 .5\" /><path d=\"M10 18v3\" /><path d=\"M14 17.75V21\" /><path d=\"M7 18a6 6 0 0 0 3.84-10.61\" />","bluetooth":"<path d=\"m7 7 10 10-5 5V2l5 5L7 17\" />","bomb":"<circle cx=\"11\" cy=\"13\" r=\"9\" /><path d=\"M14.35 4.65 16.3 2.7a2.41 2.41 0 0 1 3.4 0l1.6 1.6a2.4 2.4 0 0 1 0 3.4l-1.95 1.95\" /><path d=\"m22 2-1.5 1.5\" />","brick-wall":"<rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" /><path d=\"M12 9v6\" /><path d=\"M16 15v6\" /><path d=\"M16 3v6\" /><path d=\"M3 15h18\" /><path d=\"M3 9h18\" /><path d=\"M8 15v6\" /><path d=\"M8 3v6\" />","bus":"<path d=\"M8 6v6\" /><path d=\"M15 6v6\" /><path d=\"M2 12h19.6\" /><path d=\"M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3\" /><circle cx=\"7\" cy=\"18\" r=\"2\" /><path d=\"M9 18h5\" /><circle cx=\"16\" cy=\"18\" r=\"2\" />","cake-slice":"<path d=\"M16 13H3\" /><path d=\"M16 17H3\" /><path d=\"m7.2 7.9-3.388 2.5A2 2 0 0 0 3 12.01V20a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-8.654c0-2-2.44-6.026-6.44-8.026a1 1 0 0 0-1.082.057L10.4 5.6\" /><circle cx=\"9\" cy=\"7\" r=\"2\" />","calendar":"<path d=\"M8 2v3\" /><path d=\"M16 2v3\" /><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\" /><path d=\"M3 9h18\" />","calendar-days":"<path d=\"M8 2v3\" /><path d=\"M16 2v3\" /><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\" /><path d=\"M3 9h18\" /><path d=\"M8 13h.01\" /><path d=\"M12 13h.01\" /><path d=\"M16 13h.01\" /><path d=\"M8 17h.01\" /><path d=\"M12 17h.01\" /><path d=\"M16 17h.01\" />","camera":"<path d=\"M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z\" /><circle cx=\"12\" cy=\"13\" r=\"3\" />","car":"<path d=\"M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2\" /><circle cx=\"7\" cy=\"17\" r=\"2\" /><path d=\"M9 17h6\" /><circle cx=\"17\" cy=\"17\" r=\"2\" />","check":"<path d=\"M20 6 9 17l-5-5\" />","check-check":"<path d=\"M18 6 7 17l-5-5\" /><path d=\"m22 10-7.5 7.5L13 16\" />","chevron-down":"<path d=\"m6 9 6 6 6-6\" />","circle-dashed":"<path d=\"M10.1 2.182a10 10 0 0 1 3.8 0\" /><path d=\"M13.9 21.818a10 10 0 0 1-3.8 0\" /><path d=\"M17.609 3.721a10 10 0 0 1 2.69 2.7\" /><path d=\"M2.182 13.9a10 10 0 0 1 0-3.8\" /><path d=\"M20.279 17.609a10 10 0 0 1-2.7 2.69\" /><path d=\"M21.818 10.1a10 10 0 0 1 0 3.8\" /><path d=\"M3.721 6.391a10 10 0 0 1 2.7-2.69\" /><path d=\"M6.391 20.279a10 10 0 0 1-2.69-2.7\" />","clipboard-list":"<rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\" /><path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\" /><path d=\"M12 11h4\" /><path d=\"M12 16h4\" /><path d=\"M8 11h.01\" /><path d=\"M8 16h.01\" />","clock":"<circle cx=\"12\" cy=\"12\" r=\"10\" /><path d=\"M12 6v6l4 2\" />","cloud-rain":"<path d=\"M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242\" /><path d=\"M16 14v6\" /><path d=\"M8 14v6\" /><path d=\"M12 16v6\" />","cloud-sun":"<path d=\"M12 2v2\" /><path d=\"m4.93 4.93 1.41 1.41\" /><path d=\"M20 12h2\" /><path d=\"m19.07 4.93-1.41 1.41\" /><path d=\"M15.947 12.65a4 4 0 0 0-5.925-4.128\" /><path d=\"M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z\" />","command":"<path d=\"M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3\" />","compass":"<circle cx=\"12\" cy=\"12\" r=\"10\" /><path d=\"m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z\" />","contact":"<path d=\"M16 2v2\" /><path d=\"M7 21v-2a2 2 0 012-2h6a2 2 0 012 2v2\" /><path d=\"M8 2v2\" /><circle cx=\"12\" cy=\"10\" r=\"3\" /><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\" />","credit-card":"<rect width=\"20\" height=\"14\" x=\"2\" y=\"5\" rx=\"2\" /><line x1=\"2\" x2=\"22\" y1=\"10\" y2=\"10\" /><path d=\"M6 14h2\" />","delete":"<path d=\"M10 5a2 2 0 0 0-1.344.519l-6.328 5.74a1 1 0 0 0 0 1.481l6.328 5.741A2 2 0 0 0 10 19h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2z\" /><path d=\"m12 9 6 6\" /><path d=\"m18 9-6 6\" />","disc":"<circle cx=\"12\" cy=\"12\" r=\"10\" /><circle cx=\"12\" cy=\"12\" r=\"2\" />","disc-3":"<circle cx=\"12\" cy=\"12\" r=\"10\" /><path d=\"M6 12c0-1.7.7-3.2 1.8-4.2\" /><circle cx=\"12\" cy=\"12\" r=\"2\" /><path d=\"M18 12c0 1.7-.7 3.2-1.8 4.2\" />","droplet":"<path d=\"M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z\" />","ellipsis-vertical":"<circle cx=\"12\" cy=\"12\" r=\"1\" /><circle cx=\"12\" cy=\"5\" r=\"1\" /><circle cx=\"12\" cy=\"19\" r=\"1\" />","eye":"<path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\" /><circle cx=\"12\" cy=\"12\" r=\"3\" />","file-pen-line":"<path d=\"M14.364 13.634a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l4.013-4.009a1 1 0 0 0-3.004-3.004z\" /><path d=\"M14.487 7.858A1 1 0 0 1 14 7V2\" /><path d=\"M20 19.645V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l2.516 2.516\" /><path d=\"M8 18h1\" />","file-spreadsheet":"<path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\" /><path d=\"M14 2v5a1 1 0 0 0 1 1h5\" /><path d=\"M8 13h2\" /><path d=\"M14 13h2\" /><path d=\"M8 17h2\" /><path d=\"M14 17h2\" />","file-text":"<path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\" /><path d=\"M14 2v5a1 1 0 0 0 1 1h5\" /><path d=\"M10 9H8\" /><path d=\"M16 13H8\" /><path d=\"M16 17H8\" />","fingerprint":"<path d=\"M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4\" /><path d=\"M14 13.12c0 2.38 0 6.38-1 8.88\" /><path d=\"M17.29 21.02c.12-.6.43-2.3.5-3.02\" /><path d=\"M2 12a10 10 0 0 1 18-6\" /><path d=\"M2 16h.01\" /><path d=\"M21.8 16c.2-2 .131-5.354 0-6\" /><path d=\"M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2\" /><path d=\"M8.65 22c.21-.66.45-1.32.57-2\" /><path d=\"M9 6.8a6 6 0 0 1 9 5.2v2\" />","flag":"<path d=\"M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528\" />","flame":"<path d=\"M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4\" />","flashlight":"<path d=\"M12 13v1\" /><path d=\"M17 2a1 1 0 0 1 1 1v4a3 3 0 0 1-.6 1.8l-.6.8A4 4 0 0 0 16 12v8a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2v-8a4 4 0 0 0-.8-2.4l-.6-.8A3 3 0 0 1 6 7V3a1 1 0 0 1 1-1z\" /><path d=\"M6 6h12\" />","folder":"<path d=\"M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z\" />","footprints":"<path d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z\" /><path d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z\" /><path d=\"M16 17h4\" /><path d=\"M4 13h4\" />","frown":"<path d=\"M15 10V9\" /><path d=\"M9 10V9\" /><path d=\"M9 16a5 5 0 016 0\" /><circle cx=\"12\" cy=\"12\" r=\"10\" />","gamepad-2":"<line x1=\"6\" x2=\"10\" y1=\"11\" y2=\"11\" /><line x1=\"8\" x2=\"8\" y1=\"9\" y2=\"13\" /><line x1=\"15\" x2=\"15.01\" y1=\"12\" y2=\"12\" /><line x1=\"18\" x2=\"18.01\" y1=\"10\" y2=\"10\" /><path d=\"M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z\" />","globe":"<circle cx=\"12\" cy=\"12\" r=\"10\" /><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\" /><path d=\"M2 12h20\" />","grid-3x3":"<rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" /><path d=\"M3 9h18\" /><path d=\"M3 15h18\" /><path d=\"M9 3v18\" /><path d=\"M15 3v18\" />","hand":"<path d=\"M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2\" /><path d=\"M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2\" /><path d=\"M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8\" /><path d=\"M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15\" />","headphones":"<path d=\"M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3\" />","heart":"<path d=\"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5\" />","heart-pulse":"<path d=\"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5\" /><path d=\"M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27\" />","hourglass":"<path d=\"M5 22h14\" /><path d=\"M5 2h14\" /><path d=\"M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22\" /><path d=\"M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2\" />","house":"<path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\" /><path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" />","image":"<rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" ry=\"2\" /><circle cx=\"9\" cy=\"9\" r=\"2\" /><path d=\"m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21\" />","images":"<path d=\"m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16\" /><path d=\"M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2\" /><circle cx=\"13\" cy=\"7\" r=\"1\" fill=\"currentColor\" /><rect x=\"8\" y=\"2\" width=\"14\" height=\"14\" rx=\"2\" />","info":"<circle cx=\"12\" cy=\"12\" r=\"10\" /><path d=\"M12 16v-4\" /><path d=\"M12 8h.01\" />","laptop":"<path d=\"M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z\" /><path d=\"M20.054 15.987H3.946\" />","laugh":"<path d=\"M15 10V9\" /><path d=\"M7.084 14.302a5.12 5.12 0 009.833 0 .24.24 0 00-.235-.302H7.32a.24.24 0 00-.235.302\" /><path d=\"M9 10V9\" /><circle cx=\"12\" cy=\"12\" r=\"10\" />","layout-grid":"<rect width=\"7\" height=\"7\" x=\"3\" y=\"3\" rx=\"1\" /><rect width=\"7\" height=\"7\" x=\"14\" y=\"3\" rx=\"1\" /><rect width=\"7\" height=\"7\" x=\"14\" y=\"14\" rx=\"1\" /><rect width=\"7\" height=\"7\" x=\"3\" y=\"14\" rx=\"1\" />","leaf":"<path d=\"M11 20a10 10 0 0010-10 25.9 25.9 0 00-1.04-7.281 1 1 0 00-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0011 20\" /><path d=\"M2 21a5 5 0 012.911-4.544C7.613 15.212 8.351 15.24 11 13\" />","library":"<path d=\"m16 6 4 14\" /><path d=\"M12 6v14\" /><path d=\"M8 8v12\" /><path d=\"M4 4v16\" />","locate-fixed":"<line x1=\"2\" x2=\"5\" y1=\"12\" y2=\"12\" /><line x1=\"19\" x2=\"22\" y1=\"12\" y2=\"12\" /><line x1=\"12\" x2=\"12\" y1=\"2\" y2=\"5\" /><line x1=\"12\" x2=\"12\" y1=\"19\" y2=\"22\" /><circle cx=\"12\" cy=\"12\" r=\"7\" /><circle cx=\"12\" cy=\"12\" r=\"3\" />","lock":"<rect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\" ry=\"2\" /><path d=\"M7 11V7a5 5 0 0 1 10 0v4\" />","mail":"<path d=\"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7\" /><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\" />","map-pin":"<path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\" /><circle cx=\"12\" cy=\"10\" r=\"3\" />","message-circle":"<path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\" />","message-circle-more":"<path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\" /><path d=\"M8 12h.01\" /><path d=\"M12 12h.01\" /><path d=\"M16 12h.01\" />","mic":"<path d=\"M12 19v3\" /><path d=\"M19 10v2a7 7 0 0 1-14 0v-2\" /><rect x=\"9\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\" />","mic-off":"<path d=\"M12 19v3\" /><path d=\"M15 9.34V5a3 3 0 0 0-5.68-1.33\" /><path d=\"M16.95 16.95A7 7 0 0 1 5 12v-2\" /><path d=\"M18.89 13.23A7 7 0 0 0 19 12v-2\" /><path d=\"m2 2 20 20\" /><path d=\"M9 9v3a3 3 0 0 0 5.12 2.12\" />","monitor":"<rect width=\"20\" height=\"14\" x=\"2\" y=\"3\" rx=\"2\" /><line x1=\"8\" x2=\"16\" y1=\"21\" y2=\"21\" /><line x1=\"12\" x2=\"12\" y1=\"17\" y2=\"21\" />","moon":"<path d=\"M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401\" />","mountain-snow":"<path d=\"m8 3 4 8 5-5 5 15H2L8 3z\" /><path d=\"M4.14 15.08c2.62-1.57 5.24-1.43 7.86.42 2.74 1.94 5.49 2 8.23.19\" />","mouse-pointer-2":"<path d=\"M4.037 4.688a.495.495 0 0 1 .651-.651l16 6.5a.5.5 0 0 1-.063.947l-6.124 1.58a2 2 0 0 0-1.438 1.435l-1.579 6.126a.5.5 0 0 1-.947.063z\" />","music":"<path d=\"M9 18V5l12-2v13\" /><circle cx=\"6\" cy=\"18\" r=\"3\" /><circle cx=\"18\" cy=\"16\" r=\"3\" />","newspaper":"<path d=\"M15 18h-5\" /><path d=\"M18 14h-8\" /><path d=\"M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2\" /><rect width=\"8\" height=\"4\" x=\"10\" y=\"6\" rx=\"1\" />","paintbrush":"<path d=\"m14.622 17.897-10.68-2.913\" /><path d=\"M18.376 2.622a1 1 0 1 1 3.002 3.002L17.36 9.643a.5.5 0 0 0 0 .707l.944.944a2.41 2.41 0 0 1 0 3.408l-.944.944a.5.5 0 0 1-.707 0L8.354 7.348a.5.5 0 0 1 0-.707l.944-.944a2.41 2.41 0 0 1 3.408 0l.944.944a.5.5 0 0 0 .707 0z\" /><path d=\"M9 8c-1.804 2.71-3.97 3.46-6.583 3.948a.507.507 0 0 0-.302.819l7.32 8.883a1 1 0 0 0 1.185.204C12.735 20.405 16 16.792 16 15\" />","paperclip":"<path d=\"m16 6-8.414 8.586a2 2 0 0 0 2.829 2.829l8.414-8.586a4 4 0 1 0-5.657-5.657l-8.379 8.551a6 6 0 1 0 8.485 8.485l8.379-8.551\" />","party-popper":"<path d=\"M5.8 11.3 2 22l10.7-3.79\" /><path d=\"M4 3h.01\" /><path d=\"M22 8h.01\" /><path d=\"M15 2h.01\" /><path d=\"M22 20h.01\" /><path d=\"m22 2-2.24.75a2.9 2.9 0 0 0-1.96 3.12c.1.86-.57 1.63-1.45 1.63h-.38c-.86 0-1.6.6-1.76 1.44L14 10\" /><path d=\"m22 13-.82-.33c-.86-.34-1.82.2-1.98 1.11c-.11.7-.72 1.22-1.43 1.22H17\" /><path d=\"m11 2 .33.82c.34.86-.2 1.82-1.11 1.98C9.52 4.9 9 5.52 9 6.23V7\" /><path d=\"M11 13c1.93 1.93 2.83 4.17 2 5-.83.83-3.07-.07-5-2-1.93-1.93-2.83-4.17-2-5 .83-.83 3.07.07 5 2Z\" />","pause":"<rect x=\"14\" y=\"3\" width=\"5\" height=\"18\" rx=\"1\" /><rect x=\"5\" y=\"3\" width=\"5\" height=\"18\" rx=\"1\" />","pencil":"<path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\" /><path d=\"m15 5 4 4\" />","person-standing":"<circle cx=\"12\" cy=\"5\" r=\"1\" /><path d=\"m9 20 3-6 3 6\" /><path d=\"m6 8 6 2 6-2\" /><path d=\"M12 10v4\" />","phone":"<path d=\"M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384\" />","phone-off":"<path d=\"M10.1 13.9a14 14 0 0 0 3.732 2.668 1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2 18 18 0 0 1-12.728-5.272\" /><path d=\"M22 2 2 22\" /><path d=\"M4.76 13.582A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 .244.473\" />","pill":"<path d=\"m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z\" /><path d=\"m8.5 8.5 7 7\" />","plane":"<path d=\"M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z\" />","play":"<path d=\"M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z\" />","plus":"<path d=\"M5 12h14\" /><path d=\"M12 5v14\" />","pound-sterling":"<path d=\"M18 7c0-5.333-8-5.333-8 0\" /><path d=\"M10 7v14\" /><path d=\"M6 21h12\" /><path d=\"M6 13h10\" />","power":"<path d=\"M12 2v10\" /><path d=\"M18.4 6.6a9 9 0 1 1-12.77.04\" />","printer":"<path d=\"M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2\" /><path d=\"M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6\" /><rect x=\"6\" y=\"14\" width=\"12\" height=\"8\" rx=\"1\" />","puzzle":"<path d=\"M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z\" />","rainbow":"<path d=\"M22 17a10 10 0 0 0-20 0\" /><path d=\"M6 17a6 6 0 0 1 12 0\" /><path d=\"M10 17a2 2 0 0 1 4 0\" />","refresh-cw":"<path d=\"M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8\" /><path d=\"M21 3v5h-5\" /><path d=\"M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16\" /><path d=\"M8 16H3v5\" />","sandwich":"<path d=\"m2.37 11.223 8.372-6.777a2 2 0 0 1 2.516 0l8.371 6.777\" /><path d=\"M21 15a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-5.25\" /><path d=\"M3 15a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h9\" /><path d=\"m6.67 15 6.13 4.6a2 2 0 0 0 2.8-.4l3.15-4.2\" /><rect width=\"20\" height=\"4\" x=\"2\" y=\"11\" rx=\"1\" />","save":"<path d=\"M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z\" /><path d=\"M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7\" /><path d=\"M7 3v4a1 1 0 0 0 1 1h7\" />","scan-face":"<path d=\"M3 7V5a2 2 0 0 1 2-2h2\" /><path d=\"M17 3h2a2 2 0 0 1 2 2v2\" /><path d=\"M21 17v2a2 2 0 0 1-2 2h-2\" /><path d=\"M7 21H5a2 2 0 0 1-2-2v-2\" /><path d=\"M8 14s1.5 2 4 2 4-2 4-2\" /><path d=\"M9 9h.01\" /><path d=\"M15 9h.01\" />","scan-search":"<path d=\"M3 7V5a2 2 0 0 1 2-2h2\" /><path d=\"M17 3h2a2 2 0 0 1 2 2v2\" /><path d=\"M21 17v2a2 2 0 0 1-2 2h-2\" /><path d=\"M7 21H5a2 2 0 0 1-2-2v-2\" /><circle cx=\"12\" cy=\"12\" r=\"3\" /><path d=\"m16 16-1.9-1.9\" />","scan-text":"<path d=\"M3 7V5a2 2 0 0 1 2-2h2\" /><path d=\"M17 3h2a2 2 0 0 1 2 2v2\" /><path d=\"M21 17v2a2 2 0 0 1-2 2h-2\" /><path d=\"M7 21H5a2 2 0 0 1-2-2v-2\" /><path d=\"M7 8h8\" /><path d=\"M7 12h10\" /><path d=\"M7 16h6\" />","scissors":"<circle cx=\"6\" cy=\"6\" r=\"3\" /><path d=\"M8.12 8.12 12 12\" /><path d=\"M20 4 8.12 15.88\" /><circle cx=\"6\" cy=\"18\" r=\"3\" /><path d=\"M14.8 14.8 20 20\" />","search":"<path d=\"m21 21-4.34-4.34\" /><circle cx=\"11\" cy=\"11\" r=\"8\" />","send-horizontal":"<path d=\"M3.714 3.048a.498.498 0 0 0-.683.627l2.843 7.627a2 2 0 0 1 0 1.396l-2.842 7.627a.498.498 0 0 0 .682.627l18-8.5a.5.5 0 0 0 0-.904z\" /><path d=\"M6 12h16\" />","settings":"<path d=\"M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915\" /><circle cx=\"12\" cy=\"12\" r=\"3\" />","share":"<path d=\"M12 2v13\" /><path d=\"m16 6-4-4-4 4\" /><path d=\"M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8\" />","shield-check":"<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\" /><path d=\"m9 12 2 2 4-4\" />","shopping-bag":"<path d=\"M16 10a4 4 0 0 1-8 0\" /><path d=\"M3.103 6.034h17.794\" /><path d=\"M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z\" />","signal":"<path d=\"M2 20h.01\" /><path d=\"M7 20v-4\" /><path d=\"M12 20v-8\" /><path d=\"M17 20V8\" /><path d=\"M22 4v16\" />","signal-high":"<path d=\"M2 20h.01\" /><path d=\"M7 20v-4\" /><path d=\"M12 20v-8\" /><path d=\"M17 20V8\" />","siren":"<path d=\"M7 18v-6a5 5 0 1 1 10 0v6\" /><path d=\"M5 21a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2z\" /><path d=\"M21 12h1\" /><path d=\"M18.5 4.5 18 5\" /><path d=\"M2 12h1\" /><path d=\"M12 2v1\" /><path d=\"m4.929 4.929.707.707\" /><path d=\"M12 12v6\" />","smartphone":"<rect width=\"14\" height=\"20\" x=\"5\" y=\"2\" rx=\"2\" ry=\"2\" /><path d=\"M12 18h.01\" />","smile":"<path d=\"M15 10V9\" /><path d=\"M16.472 15a6 6 0 01-8.943 0\" /><path d=\"M9 10V9\" /><circle cx=\"12\" cy=\"12\" r=\"10\" />","snowflake":"<path d=\"m10 20-1.25-2.5L6 18\" /><path d=\"M10 4 8.75 6.5 6 6\" /><path d=\"m14 20 1.25-2.5L18 18\" /><path d=\"m14 4 1.25 2.5L18 6\" /><path d=\"m17 21-3-6h-4\" /><path d=\"m17 3-3 6 1.5 3\" /><path d=\"M2 12h6.5L10 9\" /><path d=\"m20 10-1.5 2 1.5 2\" /><path d=\"M22 12h-6.5L14 15\" /><path d=\"m4 10 1.5 2L4 14\" /><path d=\"m7 21 3-6-1.5-3\" /><path d=\"m7 3 3 6h4\" />","spade":"<path d=\"M12 18v4\" /><path d=\"M2 14.499a5.5 5.5 0 0 0 9.591 3.675.6.6 0 0 1 .818.001A5.5 5.5 0 0 0 22 14.5c0-2.29-1.5-4-3-5.5l-5.492-5.312a2 2 0 0 0-3-.02L5 8.999c-1.5 1.5-3 3.2-3 5.5\" />","sparkles":"<path d=\"M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z\" /><path d=\"M20 2v4\" /><path d=\"M22 4h-4\" /><circle cx=\"4\" cy=\"20\" r=\"2\" />","square-check":"<rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" /><path d=\"m16 9-5.5 5.5L8 12\" />","star":"<path d=\"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z\" />","store":"<path d=\"M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5\" /><path d=\"M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244\" /><path d=\"M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05\" />","sun":"<circle cx=\"12\" cy=\"12\" r=\"4\" /><path d=\"M12 2v2\" /><path d=\"M12 20v2\" /><path d=\"m4.93 4.93 1.41 1.41\" /><path d=\"m17.66 17.66 1.41 1.41\" /><path d=\"M2 12h2\" /><path d=\"M20 12h2\" /><path d=\"m6.34 17.66-1.41 1.41\" /><path d=\"m19.07 4.93-1.41 1.41\" />","sun-moon":"<path d=\"M12 2v2\" /><path d=\"M14.837 16.385a6 6 0 1 1-7.223-7.222c.624-.147.97.66.715 1.248a4 4 0 0 0 5.26 5.259c.589-.255 1.396.09 1.248.715\" /><path d=\"M16 12a4 4 0 0 0-4-4\" /><path d=\"m19 5-1.256 1.256\" /><path d=\"M20 12h2\" />","switch-camera":"<path d=\"M11 19H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5\" /><path d=\"M13 5h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-5\" /><circle cx=\"12\" cy=\"12\" r=\"3\" /><path d=\"m18 22-3-3 3-3\" /><path d=\"m6 2 3 3-3 3\" />","terminal":"<path d=\"M12 19h8\" /><path d=\"m4 17 6-6-6-6\" />","timer":"<line x1=\"10\" x2=\"14\" y1=\"2\" y2=\"2\" /><line x1=\"12\" x2=\"15\" y1=\"14\" y2=\"11\" /><circle cx=\"12\" cy=\"14\" r=\"8\" />","train-front":"<path d=\"M8 3.1V7a4 4 0 0 0 8 0V3.1\" /><path d=\"m9 15-1-1\" /><path d=\"m15 15 1-1\" /><path d=\"M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z\" /><path d=\"m8 19-2 3\" /><path d=\"m16 19 2 3\" />","trash-2":"<path d=\"M10 11v6\" /><path d=\"M14 11v6\" /><path d=\"M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6\" /><path d=\"M3 6h18\" /><path d=\"M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2\" />","triangle-alert":"<path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\" /><path d=\"M12 9v4\" /><path d=\"M12 17h.01\" />","usb":"<circle cx=\"10\" cy=\"7\" r=\"1\" /><circle cx=\"4\" cy=\"20\" r=\"1\" /><path d=\"M4.7 19.3 19 5\" /><path d=\"m21 3-3 1 2 2Z\" /><path d=\"M9.26 7.68 5 12l2 5\" /><path d=\"m10 14 5 2 3.5-3.5\" /><path d=\"m18 12 1-1 1 1-1 1Z\" />","user":"<path d=\"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2\" /><circle cx=\"12\" cy=\"7\" r=\"4\" />","users":"<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" /><path d=\"M16 3.128a4 4 0 0 1 0 7.744\" /><path d=\"M22 21v-2a4 4 0 0 0-3-3.87\" /><circle cx=\"9\" cy=\"7\" r=\"4\" />","video":"<path d=\"m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5\" /><rect x=\"2\" y=\"6\" width=\"14\" height=\"12\" rx=\"2\" />","volume-2":"<path d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z\" /><path d=\"M16 9a5 5 0 0 1 0 6\" /><path d=\"M19.364 18.364a9 9 0 0 0 0-12.728\" />","wallet":"<path d=\"M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1\" /><path d=\"M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4\" />","wifi":"<path d=\"M12 20h.01\" /><path d=\"M2 8.82a15 15 0 0 1 20 0\" /><path d=\"M5 12.859a10 10 0 0 1 14 0\" /><path d=\"M8.5 16.429a5 5 0 0 1 7 0\" />","wifi-off":"<path d=\"M12 20h.01\" /><path d=\"M8.5 16.429a5 5 0 0 1 7 0\" /><path d=\"M5 12.859a10 10 0 0 1 5.17-2.69\" /><path d=\"M19 12.859a10 10 0 0 0-2.007-1.523\" /><path d=\"M2 8.82a15 15 0 0 1 4.177-2.643\" /><path d=\"M22 8.82a15 15 0 0 0-11.288-3.764\" /><path d=\"m2 2 20 20\" />","wind":"<path d=\"M12.8 19.6A2 2 0 1 0 14 16H2\" /><path d=\"M17.5 8a2.5 2.5 0 1 1 2 4H2\" /><path d=\"M9.8 4.4A2 2 0 1 1 11 8H2\" />","x":"<path d=\"M18 6 6 18\" /><path d=\"m6 6 12 12\" />","zoom-in":"<circle cx=\"11\" cy=\"11\" r=\"8\" /><line x1=\"21\" x2=\"16.65\" y1=\"21\" y2=\"16.65\" /><line x1=\"11\" x2=\"11\" y1=\"8\" y2=\"14\" /><line x1=\"8\" x2=\"14\" y1=\"11\" y2=\"11\" />"};
-    const LU = (name, cls = '') => LUCIDE[name] ? `<svg class="go${cls ? ' ' + cls : ''}" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${LUCIDE[name]}</svg>` : '';
+    const LU = (name, cls = '') => LUCIDE[name] ? `<svg class="h${cls ? ' ' + cls : ''}" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${LUCIDE[name]}</svg>` : '';
     const MARK = /⟦([a-z0-9-]+)⟧/g;
     function swapMarks(node) {
         const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT, {acceptNode: t => t.data.includes('⟦') ? 1 : 3});
@@ -49,7 +49,7 @@
         bubble: LU('message-circle'),
         chat: LU('message-circle-more'),
         camera: LU('camera'),
-        photos: LU('images', 'bti'),
+        photos: LU('images', 'ti'),
         settings: LU('settings'),
         clock: LU('clock'),
         mail: LU('mail'),
@@ -59,48 +59,48 @@
         storeAndroid: LU('play'),
         search: LU('search'),
         person: LU('user'),
-        star: LU('star', 'biq'),
+        star: LU('star', 'od'),
     };
     // Small line icons for buttons (they take the button's text colour).
     const UI = {
-        phone: LU('phone', 'avd'),
-        hangup: LU('phone-off', 'avd'),
-        mic: LU('mic', 'avd'),
-        micOff: LU('mic-off', 'avd'),
-        flip: LU('switch-camera', 'avd'),
-        video: LU('video', 'avd'),
-        speaker: LU('volume-2', 'avd'),
-        keypad: LU('grid-3x3', 'avd'),
-        torch: LU('flashlight', 'avd'),
-        camera: LU('camera', 'avd'),
-        clip: LU('paperclip', 'avd'),
-        plus: LU('plus', 'avd'),
-        send: LU('send-horizontal', 'avd'),
-        share: LU('share', 'avd'),
-        heart: LU('heart', 'avd'),
-        bin: LU('trash-2', 'avd'),
-        pen: LU('pencil', 'avd'),
-        dots: LU('ellipsis-vertical', 'avd'),
-        info: LU('info', 'avd'),
-        updates: LU('circle-dashed', 'avd'),
-        people: LU('users', 'avd'),
-        chat: LU('message-circle', 'avd'),
-        power: LU('power', 'avd'),
-        gear: LU('settings', 'avd'),
-        face: LU('scan-face', 'avd'),
-        finger: LU('fingerprint', 'avd'),
-        qr: '<svg viewBox="0 0 29 29" class="bwk" shape-rendering="crispEdges" aria-hidden="true"><rect width="29" height="29" fill="#fff"/>' +
+        phone: LU('phone', 'bo'),
+        hangup: LU('phone-off', 'bo'),
+        mic: LU('mic', 'bo'),
+        micOff: LU('mic-off', 'bo'),
+        flip: LU('switch-camera', 'bo'),
+        video: LU('video', 'bo'),
+        speaker: LU('volume-2', 'bo'),
+        keypad: LU('grid-3x3', 'bo'),
+        torch: LU('flashlight', 'bo'),
+        camera: LU('camera', 'bo'),
+        clip: LU('paperclip', 'bo'),
+        plus: LU('plus', 'bo'),
+        send: LU('send-horizontal', 'bo'),
+        share: LU('share', 'bo'),
+        heart: LU('heart', 'bo'),
+        bin: LU('trash-2', 'bo'),
+        pen: LU('pencil', 'bo'),
+        dots: LU('ellipsis-vertical', 'bo'),
+        info: LU('info', 'bo'),
+        updates: LU('circle-dashed', 'bo'),
+        people: LU('users', 'bo'),
+        chat: LU('message-circle', 'bo'),
+        power: LU('power', 'bo'),
+        gear: LU('settings', 'bo'),
+        face: LU('scan-face', 'bo'),
+        finger: LU('fingerprint', 'bo'),
+        qr: '<svg viewBox="0 0 29 29" class="zx" shape-rendering="crispEdges" aria-hidden="true"><rect width="29" height="29" fill="#fff"/>' +
             [[0, 0], [22, 0], [0, 22]].map(([x, y]) => `<rect x="${x}" y="${y}" width="7" height="7" fill="#111"/><rect x="${x + 1}" y="${y + 1}" width="5" height="5" fill="#fff"/><rect x="${x + 2}" y="${y + 2}" width="3" height="3" fill="#111"/>`).join('') +
             [[9, 1], [11, 2], [13, 0], [15, 3], [9, 5], [12, 6], [16, 7], [18, 9], [9, 9], [1, 9], [3, 11], [5, 13], [10, 12], [12, 14], [14, 11], [17, 13], [20, 10], [23, 9], [25, 12], [27, 10], [22, 14], [24, 16], [26, 18], [9, 17], [11, 19], [13, 21], [15, 18], [17, 20], [19, 23], [21, 25], [23, 21], [25, 23], [27, 26], [10, 24], [12, 26], [14, 27], [16, 25], [1, 16], [3, 18], [5, 16], [7, 14], [19, 16], [21, 18], [26, 21], [13, 16], [18, 26], [24, 27], [6, 10], [2, 14]]
                 .map(([x, y]) => `<rect x="${x}" y="${y}" width="2" height="2" fill="#111"/>`).join('') + '</svg>',
     };
-    const appIcon = (bg, svg) => `<span class="bho" style="background:${bg}">${svg}</span>`;
+    const appIcon = (bg, svg) => `<span class="gl" style="background:${bg}">${svg}</span>`;
     const WA_GREEN = '#1fa855';
 
     // ---------- Phone frame bits ----------
-    const statusIcons = LU('signal-high', 'bqn') +
-        LU('wifi', 'bfa') +
-        '<span class="cce" aria-hidden="true"></span>';
+    const statusIcons = LU('signal-high', 'za') +
+        LU('wifi', 'ek') +
+        '<span class="uv" aria-hidden="true"></span>';
     // The time, a camera cut-out (iPhone "Dynamic Island" or Android punch-hole) and signal, Wi-Fi and battery.
     // The person's own time and date (from their device), so the practice screens feel like their own.
     const fmt = (opts) => new Date().toLocaleString('en-GB', opts);
@@ -111,9 +111,9 @@
         mac: () => fmt({weekday: 'short', day: 'numeric', month: 'short'}).replace(',', '') + ' ' + NOW.time(),  // Thu 16 Oct 14:05
         zone: tz => new Date().toLocaleTimeString('en-GB', {hour: '2-digit', minute: '2-digit', timeZone: tz}),
     };
-    const statusBar = p => `<div class="bgi ph-${p}"><span class="byw">${NOW.time()}</span><span class="${p === 'ios' ? 'bsy' : 'bui'}" aria-hidden="true"></span><span class="bff">${statusIcons}</span></div>`;
-    const keyboard = () => `<div class="blv" aria-hidden="true">${['qwertyuiop', 'asdfghjkl', 'zxcvbnm'].map(r =>
-        `<div>${[...r].map(k => `<span>${k}</span>`).join('')}</div>`).join('')}<div><span class="anz">space</span></div></div>`;
+    const statusBar = p => `<div class="dx ph-${p}"><span class="zh">${NOW.time()}</span><span class="${p === 'ios' ? 'sx' : 'wb'}" aria-hidden="true"></span><span class="cg">${statusIcons}</span></div>`;
+    const keyboard = () => `<div class="jd" aria-hidden="true">${['qwertyuiop', 'asdfghjkl', 'zxcvbnm'].map(r =>
+        `<div>${[...r].map(k => `<span>${k}</span>`).join('')}</div>`).join('')}<div><span class="asr">space</span></div></div>`;
 
     // ---------- WhatsApp setup ----------
     const NUMBER = '7700 900123';  // fictional (Ofcom drama range)
@@ -136,41 +136,41 @@
         const apps = [...base, ...(opts.extra || [])].filter(a => !(opts.removed || []).includes(a[0]));
         const hold = opts.hold || [];
         const pull = opts.pull
-            ? `<button type="button" class="bnz" data-tap="pull-down" data-swipe="pull">${p === 'ios' ? 'Плъзнете надолу от горния десен ъгъл ⟦chevron-down⟧' : 'Плъзнете надолу от горния край ⟦chevron-down⟧'}</button>` : '';
+            ? `<button type="button" class="kz" data-tap="pull-down" data-swipe="pull">${p === 'ios' ? 'Плъзнете надолу от горния десен ъгъл ⟦chevron-down⟧' : 'Плъзнете надолу от горния край ⟦chevron-down⟧'}</button>` : '';
         // The first four apps sit in the dock at the bottom, like a real home screen.
         const dockIds = ['phone', 'messages', 'camera', 'photos'];
         const appBtn = ([id, label, bg, svg], inDock) =>
-            `<button type="button" class="bgb" ${hold.includes(id) ? 'data-hold' : 'data-tap'}="${id}">${appIcon(bg, svg)}${inDock && p === 'ios' ? `<span class="aod">${label}</span>` : `<span>${label}</span>`}</button>`;
-        return `<div class="bby ph-${p}">${statusBar(p)}${pull}
-            <div class="bzx">${apps.filter(a => !dockIds.includes(a[0])).map(a => appBtn(a, false)).join('')}</div>
-            <div class="bzw">${apps.filter(a => dockIds.includes(a[0])).map(a => appBtn(a, true)).join('')}</div>
-            ${p === 'android' ? '<div class="bfh"></div>' : '<div class="bfg"></div>'}</div>`;
+            `<button type="button" class="gi" ${hold.includes(id) ? 'data-hold' : 'data-tap'}="${id}">${appIcon(bg, svg)}${inDock && p === 'ios' ? `<span class="j">${label}</span>` : `<span>${label}</span>`}</button>`;
+        return `<div class="ct ph-${p}">${statusBar(p)}${pull}
+            <div class="sb">${apps.filter(a => !dockIds.includes(a[0])).map(a => appBtn(a, false)).join('')}</div>
+            <div class="sa">${apps.filter(a => dockIds.includes(a[0])).map(a => appBtn(a, true)).join('')}</div>
+            ${p === 'android' ? '<div class="cz"></div>' : '<div class="cy"></div>'}</div>`;
     }
 
     function storeHome(p) {
         if (p === 'ios') {
-            return `<div class="aut ph-ios">${statusBar(p)}
-                <div class="buq">Днес</div>
-                <div class="bbk"><span>ПРЕПОРЪЧАНО</span><strong>Приложения, които харесваме тази седмица</strong></div>
-                <div class="bbk alt"><span>НАЧАЛО</span><strong>Идеи за новия ви iPhone</strong></div>
-                <div class="byf">
+            return `<div class="ab ph-ios">${statusBar(p)}
+                <div class="wp">Днес</div>
+                <div class="ce"><span>ПРЕПОРЪЧАНО</span><strong>Приложения, които харесваме тази седмица</strong></div>
+                <div class="ce alt"><span>НАЧАЛО</span><strong>Идеи за новия ви iPhone</strong></div>
+                <div class="pv">
                     <button type="button" data-tap="today" class="on">Днес</button><button type="button" data-tap="games">Игри</button>
                     <button type="button" data-tap="apps">Приложения</button><button type="button" data-tap="search-tab">${ICON.search}Търсене</button>
-                </div><div class="bfg"></div></div>`;
+                </div><div class="cy"></div></div>`;
         }
-        return `<div class="aut ph-android">${statusBar(p)}
-            <button type="button" class="bcw" data-tap="search-bar">${ICON.search}<span>Търсене на приложения &amp; игри</span></button>
-            <div class="cby"><span class="on">За вас</span><span>Топ класации</span><span>Деца</span></div>
-            <div class="bbk"><span>ПРЕПОРЪЧАНО ЗА ВАС</span><strong>Приложения за начало</strong></div>
-            <div class="bbk alt"><span>ПОПУЛЯРНИ</span><strong>Поддържайте връзка</strong></div>
-            <div class="bfh"></div></div>`;
+        return `<div class="ab ph-android">${statusBar(p)}
+            <button type="button" class="bc" data-tap="search-bar">${ICON.search}<span>Търсене на приложения &amp; игри</span></button>
+            <div class="rs"><span class="on">За вас</span><span>Топ класации</span><span>Деца</span></div>
+            <div class="ce"><span>ПРЕПОРЪЧАНО ЗА ВАС</span><strong>Приложения за начало</strong></div>
+            <div class="ce alt"><span>ПОПУЛЯРНИ</span><strong>Поддържайте връзка</strong></div>
+            <div class="cz"></div></div>`;
     }
 
     function storeSearch(p) {
         const sugg = ['whatsapp', 'whatsapp messenger', 'whatsapp business'];
-        return `<div class="aut ph-${p}">${statusBar(p)}
-            <div class="bhp">${ICON.search}<span>whatsapp<span class="bhx"></span></span></div>
-            <div class="bqh">${sugg.map(s => `<button type="button" data-tap="sugg-${s.replace(/ /g, '-')}">${ICON.search}<span>${s}</span></button>`).join('')}</div>
+        return `<div class="ab ph-${p}">${statusBar(p)}
+            <div class="cf">${ICON.search}<span>whatsapp<span class="kh"></span></span></div>
+            <div class="xd">${sugg.map(s => `<button type="button" data-tap="sugg-${s.replace(/ /g, '-')}">${ICON.search}<span>${s}</span></button>`).join('')}</div>
             ${keyboard()}</div>`;
     }
 
@@ -182,69 +182,69 @@
             {id: 'fake2', name: 'WA Messenger for Chat Pro', dev: 'LuckyDev Studio', rating: '3.4', bg: '#22c55e'},
         ];
         const button = r => {
-            if (r.id === 'real' && ctx.busy) return '<span class="bar bxe" aria-label="Downloading"><span class="bxh"></span></span>';
-            if (r.id === 'real' && ctx.installed) return `<button type="button" class="bar" data-tap="open">Open</button>`;
-            return `<button type="button" class="bar" data-tap="${r.id}-get">${btnLabel}</button>`;
+            if (r.id === 'real' && ctx.busy) return '<span class="cp abe" aria-label="Downloading"><span class="abh"></span></span>';
+            if (r.id === 'real' && ctx.installed) return `<button type="button" class="cp" data-tap="open">Open</button>`;
+            return `<button type="button" class="cp" data-tap="${r.id}-get">${btnLabel}</button>`;
         };
-        return `<div class="aut ph-${p}">${statusBar(p)}
-            <div class="bhp ars">${ICON.search}<span>whatsapp messenger</span></div>
-            <div class="bft">${rows.map(r => `<div class="bcd">
+        return `<div class="ab ph-${p}">${statusBar(p)}
+            <div class="cf aun">${ICON.search}<span>whatsapp messenger</span></div>
+            <div class="da">${rows.map(r => `<div class="dm">
                 ${appIcon(r.bg, ICON.chat)}
-                <div class="bbu"><strong>${r.name}</strong><span>${r.dev}${r.ad ? ' <em class="big">Ad</em>' : ''}</span>
-                <span class="bjx">${r.rating} ${ICON.star}${r.note ? ' · ' + r.note : ''}</span></div>
+                <div class="co"><strong>${r.name}</strong><span>${r.dev}${r.ad ? ' <em class="kr">Ad</em>' : ''}</span>
+                <span class="gy">${r.rating} ${ICON.star}${r.note ? ' · ' + r.note : ''}</span></div>
                 ${button(r)}</div>`).join('')}</div>
-            ${ctx.sheet ? `<div class="avt"><div class="avs">
-                <div class="bcd">${appIcon(WA_GREEN, ICON.chat)}<div class="bbu"><strong>WhatsApp Messenger</strong><span>WhatsApp Inc. · Безплатно</span></div></div>
-                <p class="bvh">На истинския ви iPhone може да се наложи да натиснете два пъти страничния бутон, да погледнете екрана за Face ID или да въведете паролата на профила си в Apple тук.</p>
-                <button type="button" class="ato auo" data-tap="sheet-install">Инсталирай</button>
-                <button type="button" class="avp" data-tap="sheet-cancel">Отказ</button></div></div>` : ''}
+            ${ctx.sheet ? `<div class="ak"><div class="ah">
+                <div class="dm">${appIcon(WA_GREEN, ICON.chat)}<div class="co"><strong>WhatsApp Messenger</strong><span>WhatsApp Inc. · Безплатно</span></div></div>
+                <p class="xz">На истинския ви iPhone може да се наложи да натиснете два пъти страничния бутон, да погледнете екрана за Face ID или да въведете паролата на профила си в Apple тук.</p>
+                <button type="button" class="ac ae" data-tap="sheet-install">Инсталирай</button>
+                <button type="button" class="ag" data-tap="sheet-cancel">Отказ</button></div></div>` : ''}
             </div>`;
     }
 
     function waScreen(p, inner, opts = {}) {
-        return `<div class="aut axn ph-${p}">${statusBar(p)}${inner}${opts.keys ? keyboard() : ''}
-            ${p === 'android' ? '<div class="bfh"></div>' : '<div class="bfg"></div>'}</div>`;
+        return `<div class="ab fo ph-${p}">${statusBar(p)}${inner}${opts.keys ? keyboard() : ''}
+            ${p === 'android' ? '<div class="cz"></div>' : '<div class="cy"></div>'}</div>`;
     }
 
     function waWelcome(p) {
-        return waScreen(p, `<div class="cds">
-            <div class="bif">${appIcon(WA_GREEN, ICON.chat)}</div>
+        return waScreen(p, `<div class="ow">
+            <div class="gq">${appIcon(WA_GREEN, ICON.chat)}</div>
             <h3>Добре дошли в WhatsApp</h3>
             <p>Прочетете нашата <u>Политика за поверителност</u>. Докоснете „Приемам и продължавам“, за да приемете <u>Условията за ползване</u>.</p>
-            <button type="button" class="ato bcl" data-tap="agree">Приемам и продължавам</button></div>`);
+            <button type="button" class="ac ds" data-tap="agree">Приемам и продължавам</button></div>`);
     }
 
     function waNumber(p, ctx) {
-        return waScreen(p, `<div class="bbp">
+        return waScreen(p, `<div class="cm">
             <h3>Въведете телефонния си номер</h3>
             <p>WhatsApp трябва да провери телефонния ви номер. Може да се начислят такси от оператора.</p>
-            <div class="bsf">Обединено кралство <span>▾</span></div>
-            <div class="btl"><span class="bxa">+44</span>
-                <button type="button" class="bnx${ctx.number ? ' biq' : ''}" data-tap="number">${ctx.number ? NUMBER : '<span class="boh">phone number</span>'}</button></div>
-            <button type="button" class="ato bcl" data-tap="next">Напред</button></div>`, {keys: !ctx.number});
+            <div class="rc">Обединено кралство <span>▾</span></div>
+            <div class="tm"><span class="aaw">+44</span>
+                <button type="button" class="jn${ctx.number ? ' od' : ''}" data-tap="number">${ctx.number ? NUMBER : '<span class="ev">phone number</span>'}</button></div>
+            <button type="button" class="ac ds" data-tap="next">Напред</button></div>`, {keys: !ctx.number});
     }
 
     function waConfirm(p) {
         const ios = p === 'ios';
         return waNumber(p, {number: true}) +
-            `<div class="bbx"><div class="azx ${ios ? 'ios' : 'android'}">
+            `<div class="aq"><div class="az ${ios ? 'ios' : 'android'}">
                 <p>Това верният номер ли е?</p><p><strong>+44 ${NUMBER}</strong></p>
-                <div class="bcp"><button type="button" data-tap="edit">Редактиране</button><button type="button" data-tap="yes">${ios ? 'Да' : 'OK'}</button></div>
+                <div class="av"><button type="button" data-tap="edit">Редактиране</button><button type="button" data-tap="yes">${ios ? 'Да' : 'OK'}</button></div>
             </div></div>`;
     }
 
     function waCode(p, ctx) {
         const boxes = [...CODE].map((d, i) => `<span>${ctx.code ? d : ''}</span>`).join('');
         const notice = !ctx.code ? (p === 'android'
-            ? `<button type="button" class="bde" data-tap="notif"><strong>Messages · now</strong><span>Your WhatsApp code: ${CODE.slice(0, 3)}-${CODE.slice(3)}. Don't share this code with others.</span></button>`
-            : `<div class="bde avo"><strong>СЪОБЩЕНИЯ · сега</strong><span>Вашият код за WhatsApp: ${CODE.slice(0, 3)}-${CODE.slice(3)}. Не споделяйте този код с други.</span></div>`) : '';
+            ? `<button type="button" class="cx" data-tap="notif"><strong>Messages · now</strong><span>Your WhatsApp code: ${CODE.slice(0, 3)}-${CODE.slice(3)}. Don't share this code with others.</span></button>`
+            : `<div class="cx am"><strong>СЪОБЩЕНИЯ · сега</strong><span>Вашият код за WhatsApp: ${CODE.slice(0, 3)}-${CODE.slice(3)}. Не споделяйте този код с други.</span></div>`) : '';
         const autofill = !ctx.code && p === 'ios'
-            ? `<div class="bze"><button type="button" data-tap="autofill"><small>From Messages</small><strong>${CODE}</strong></button></div>` : '';
-        return waScreen(p, `${notice}<div class="bbp${notice ? ' cfx' : ''}">
+            ? `<div class="ko"><button type="button" data-tap="autofill"><small>From Messages</small><strong>${CODE}</strong></button></div>` : '';
+        return waScreen(p, `${notice}<div class="cm${notice ? ' ns' : ''}">
             <h3>Проверка на номера ви</h3>
             <p>Изчакване за автоматично откриване на 6-цифрен код, изпратен по SMS на <strong>+44 ${NUMBER}</strong>.</p>
-            <div class="bie">${boxes}</div>
-            <p class="awf">Не получихте код?</p></div>${autofill}`, {keys: !ctx.code});
+            <div class="gp">${boxes}</div>
+            <p class="an">Не получихте код?</p></div>${autofill}`, {keys: !ctx.code});
     }
 
     function waPermission(p, what) {
@@ -252,30 +252,30 @@
             ? ['„WhatsApp“ иска достъп до контактите ви', 'За да виждате кои от приятелите ви ползват WhatsApp.', 'Разрешавате ли на WhatsApp достъп до контактите ви?']
             : ['„WhatsApp“ иска да ви изпраща известия', 'За да знаете кога пристига ново съобщение.', 'Разрешавате ли на WhatsApp да ви изпраща известия?'];
         const dialog = p === 'ios'
-            ? `<div class="azx ios"><p><strong>${text[0]}</strong></p><p class="awf">${text[1]}</p>
-                <div class="bcp"><button type="button" data-tap="deny">Don't Allow</button><button type="button" data-tap="allow">Allow</button></div></div>`
-            : `<div class="azx android"><p><strong>${text[2]}</strong></p>
-                <div class="bcp bhj"><button type="button" data-tap="allow">Allow</button><button type="button" data-tap="deny">Don't allow</button></div></div>`;
-        return waCode(p, {code: true}) + `<div class="bbx">${dialog}</div>`;
+            ? `<div class="az ios"><p><strong>${text[0]}</strong></p><p class="an">${text[1]}</p>
+                <div class="av"><button type="button" data-tap="deny">Don't Allow</button><button type="button" data-tap="allow">Allow</button></div></div>`
+            : `<div class="az android"><p><strong>${text[2]}</strong></p>
+                <div class="av zo"><button type="button" data-tap="allow">Allow</button><button type="button" data-tap="deny">Don't allow</button></div></div>`;
+        return waCode(p, {code: true}) + `<div class="aq">${dialog}</div>`;
     }
 
     function waProfile(p, ctx) {
-        return waScreen(p, `<div class="bbp">
+        return waScreen(p, `<div class="cm">
             <h3>Информация за профила</h3>
             <p>Моля, въведете името си и добавете профилна снимка, ако искате.</p>
-            <button type="button" class="cfh" data-tap="photo" aria-label="Add a profile photo">${ICON.camera}</button>
-            <label class="bwc"><span class="aod">Вашето име</span>
+            <button type="button" class="uk" data-tap="photo" aria-label="Add a profile photo">${ICON.camera}</button>
+            <label class="yu"><span class="j">Вашето име</span>
                 <input type="text" data-input="name" maxlength="25" placeholder="Type your name here" value="${esc(ctx.name || '')}" autocomplete="off"></label>
-            <button type="button" class="ato bcl" data-tap="next">Напред</button></div>`, {keys: true});
+            <button type="button" class="ac ds" data-tap="next">Напред</button></div>`, {keys: true});
     }
 
     function waChats(p, ctx) {
         const title = p === 'ios' ? 'Чатове' : 'WhatsApp';
-        return waScreen(p, `<div class="bbd ${p}"><strong>${title}</strong></div>
-            <div class="cff">${appIcon(WA_GREEN, ICON.chat)}
+        return waScreen(p, `<div class="db ${p}"><strong>${title}</strong></div>
+            <div class="uh">${appIcon(WA_GREEN, ICON.chat)}
             <h3>Всичко е готово${ctx.name ? ', ' + esc(ctx.name) : ''}!</h3>
             <p>Чатовете ви ще се появят тук. Докоснете бутона за нов чат, за да пишете на някого от контактите си.</p></div>
-            <span class="bwn" aria-hidden="true">+</span>`);
+            <span class="aab" aria-hidden="true">+</span>`);
     }
 
     const SCENARIOS = {
@@ -344,8 +344,8 @@
     const CODE_KEYS = PRACTICE_CODE.map(d => 'k' + d);
     const codeText = PRACTICE_CODE.join(' ');
 
-    const homeIndicator = p => p === 'android' ? '<div class="bfh"></div>' : '<div class="bfg"></div>';
-    const setIcon = (bg, letter) => `<span class="byh" style="background:${bg}">${letter}</span>`;
+    const homeIndicator = p => p === 'android' ? '<div class="cz"></div>' : '<div class="cy"></div>';
+    const setIcon = (bg, letter) => `<span class="uq" style="background:${bg}">${letter}</span>`;
 
     function settingsList(p, ctx) {
         if (p === 'ios') {
@@ -358,12 +358,12 @@
                  ['privacy', 'Поверителност и сигурност', '#3b82f6', '⟦hand⟧'], ['battery', 'Батерия', '#22c55e', '⟦battery-full⟧']],
                 [['apps', 'Приложения', '#6366f1', '⟦layout-grid⟧']],
             ];
-            const account = `<div class="ayf"><button type="button" class="atv account" data-tap="account">${setIcon('#94a3b8', 'M')}
-                <span class="bam"><strong>Margaret Smith</strong><small>Профил в Apple, iCloud и други</small></span><span class="bdo">›</span></button></div>`;
-            return `<div class="bdj ios">${statusBar(p)}<div class="bcn">
-                <div class="bil">Settings</div>${account}
-                ${groups.map(g => `<div class="ayf">${g.map(([id, label, bg, l]) =>
-                    `<button type="button" class="atv" data-tap="${id}">${setIcon(bg, l)}<span>${label}</span><span class="bdo">›</span></button>`).join('')}</div>`).join('')}
+            const account = `<div class="ap"><button type="button" class="ad account" data-tap="account">${setIcon('#94a3b8', 'M')}
+                <span class="bk"><strong>Margaret Smith</strong><small>Профил в Apple, iCloud и други</small></span><span class="dd">›</span></button></div>`;
+            return `<div class="bt ios">${statusBar(p)}<div class="bj">
+                <div class="mi">Settings</div>${account}
+                ${groups.map(g => `<div class="ap">${g.map(([id, label, bg, l]) =>
+                    `<button type="button" class="ad" data-tap="${id}">${setIcon(bg, l)}<span>${label}</span><span class="dd">›</span></button>`).join('')}</div>`).join('')}
                 </div>${homeIndicator(p)}</div>`;
         }
         const rows = [['network', 'Мрежа и интернет', 'Мобилни данни, Wi-Fi, точка за достъп'], ['devices', 'Свързани устройства', 'Bluetooth, сдвояване'],
@@ -372,59 +372,59 @@
             ['accessibility', 'Достъпност', 'Екран, взаимодействие, звук'], ['security', 'Сигурност и поверителност', 'Сигурност на приложенията, заключване на устройството, разрешения'],
             ['location', 'Местоположение', 'Вкл.'], ['safety', 'Безопасност и спешни случаи', 'SOS при спешност, медицинска информация, сигнали'],
             ['google', 'Google', 'Услуги и предпочитания'], ['system', 'Система', 'Езици, час, обновления на софтуера']];
-        return `<div class="bdj android">${statusBar(p)}<div class="bcn">
-            <div class="bil">Settings</div>
-            <div class="cdn">${ICON.search}<span>Search Settings</span></div>
-            ${rows.map(([id, label, sub]) => `<button type="button" class="atv" data-tap="${id}">${setIcon('#e0e7ff', '<span class="bxm"></span>')}
-                <span class="bam"><strong>${label}</strong><small>${sub}</small></span></button>`).join('')}
+        return `<div class="bt android">${statusBar(p)}<div class="bj">
+            <div class="mi">Settings</div>
+            <div class="oq">${ICON.search}<span>Search Settings</span></div>
+            ${rows.map(([id, label, sub]) => `<button type="button" class="ad" data-tap="${id}">${setIcon('#e0e7ff', '<span class="abw"></span>')}
+                <span class="bk"><strong>${label}</strong><small>${sub}</small></span></button>`).join('')}
             </div>${homeIndicator(p)}</div>`;
     }
 
     function iosLockPage(ctx) {
         const title = ctx.touch ? 'Touch ID и код' : 'Face ID и код';
         const bio = ctx.touch
-            ? `<div class="bda">FINGERPRINTS</div><div class="ayf">
-                ${ctx.fingerDone ? '<div class="atv avo"><span>Пръст 1</span></div>' : ''}
-                <button type="button" class="atv link" data-tap="add-finger">Add a Fingerprint…</button></div>`
-            : `<div class="ayf">${ctx.faceDone
-                ? '<div class="atv avo"><span>Нулиране на Face ID</span></div><div class="atv avo"><span>Настройване на алтернативен външен вид</span></div>'
-                : '<button type="button" class="atv link" data-tap="setup-face">Set Up Face ID</button>'}</div>`;
+            ? `<div class="bn">FINGERPRINTS</div><div class="ap">
+                ${ctx.fingerDone ? '<div class="ad am"><span>Пръст 1</span></div>' : ''}
+                <button type="button" class="ad link" data-tap="add-finger">Add a Fingerprint…</button></div>`
+            : `<div class="ap">${ctx.faceDone
+                ? '<div class="ad am"><span>Нулиране на Face ID</span></div><div class="ad am"><span>Настройване на алтернативен външен вид</span></div>'
+                : '<button type="button" class="ad link" data-tap="setup-face">Set Up Face ID</button>'}</div>`;
         const unlockOn = ctx.touch ? ctx.fingerDone : ctx.faceDone;
-        return `<div class="bdj ios">${statusBar('ios')}<div class="bcn">
-            <div class="bev ios"><span class="bmv">‹ Settings</span><strong>${title}</strong></div>
-            <div class="bda">USE ${ctx.touch ? 'TOUCH ID' : 'FACE ID'} FOR:</div>
-            <div class="ayf"><div class="atv avo"><span>iPhone Unlock</span><span class="bgy${unlockOn ? ' on' : ''}"></span></div>
-                <div class="atv avo"><span>iTunes &amp; App Store</span><span class="bgy${unlockOn ? ' on' : ''}"></span></div></div>
+        return `<div class="bt ios">${statusBar('ios')}<div class="bj">
+            <div class="ej ios"><span class="iu">‹ Settings</span><strong>${title}</strong></div>
+            <div class="bn">USE ${ctx.touch ? 'TOUCH ID' : 'FACE ID'} FOR:</div>
+            <div class="ap"><div class="ad am"><span>iPhone Unlock</span><span class="ha${unlockOn ? ' on' : ''}"></span></div>
+                <div class="ad am"><span>iTunes &amp; App Store</span><span class="ha${unlockOn ? ' on' : ''}"></span></div></div>
             ${bio}
-            <div class="ayf">${ctx.passcodeSet
-                ? '<div class="atv avo"><span>Изключване на кода</span></div><div class="atv avo"><span>Промяна на кода</span></div>'
-                : '<button type="button" class="atv link" data-tap="passcode-on">Turn Passcode On</button>'}</div>
-            <div class="ayf"><button type="button" class="atv" data-tap="stolen"><span>Stolen Device Protection</span><span class="bcc">Off ›</span></button></div>
+            <div class="ap">${ctx.passcodeSet
+                ? '<div class="ad am"><span>Изключване на кода</span></div><div class="ad am"><span>Промяна на кода</span></div>'
+                : '<button type="button" class="ad link" data-tap="passcode-on">Turn Passcode On</button>'}</div>
+            <div class="ap"><button type="button" class="ad" data-tap="stolen"><span>Stolen Device Protection</span><span class="cu">Off ›</span></button></div>
             </div>${homeIndicator('ios')}</div>`;
     }
 
     function keypad(p) {
         const keys = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '', '0', ''];
-        return `<div class="bqe ${p}">${keys.map(k => k
-            ? `<button type="button" class="bzz" data-tap="k${k}" aria-label="${k}">${k}</button>`
+        return `<div class="xa ${p}">${keys.map(k => k
+            ? `<button type="button" class="sd" data-tap="k${k}" aria-label="${k}">${k}</button>`
             : '<span></span>').join('')}</div>`;
     }
 
     function codeScreen(p, ctx, title, sub, extra = '') {
         const filled = ctx.full ? 6 : (ctx.pos || 0);
         const dots = [0, 1, 2, 3, 4, 5].map(n => `<span class="${n < filled ? 'on' : ''}"></span>`).join('');
-        return `<div class="blp ${p}">${statusBar(p)}
-            <div class="bdb"><strong>${title}</strong><p>${sub}</p></div>
-            <div class="cbh" aria-label="${filled} of 6 digits entered">${dots}</div>
+        return `<div class="fb ${p}">${statusBar(p)}
+            <div class="ca"><strong>${title}</strong><p>${sub}</p></div>
+            <div class="pd" aria-label="${filled} of 6 digits entered">${dots}</div>
             ${extra}${keypad(p)}${homeIndicator(p)}</div>`;
     }
 
     function androidList(title, rows, back = true) {
-        return `<div class="bdj android">${statusBar('android')}<div class="bcn">
-            <div class="bev android">${back ? '<span class="bmv">←</span>' : ''}<strong>${title}</strong></div>
+        return `<div class="bt android">${statusBar('android')}<div class="bj">
+            <div class="ej android">${back ? '<span class="iu">←</span>' : ''}<strong>${title}</strong></div>
             ${rows.map(([id, label, sub]) => id
-                ? `<button type="button" class="atv" data-tap="${id}"><span class="bam"><strong>${label}</strong>${sub ? `<small>${sub}</small>` : ''}</span></button>`
-                : `<div class="atv avo"><span class="bam"><strong>${label}</strong>${sub ? `<small>${sub}</small>` : ''}</span></div>`).join('')}
+                ? `<button type="button" class="ad" data-tap="${id}"><span class="bk"><strong>${label}</strong>${sub ? `<small>${sub}</small>` : ''}</span></button>`
+                : `<div class="ad am"><span class="bk"><strong>${label}</strong>${sub ? `<small>${sub}</small>` : ''}</span></div>`).join('')}
             </div>${homeIndicator('android')}</div>`;
     }
 
@@ -439,10 +439,10 @@
     function faceScan(p, ctx, first) {
         const doneText = p === 'ios' ? (first ? 'Първото сканиране на Face ID приключи.' : 'Face ID вече е настроен.') : 'Лицето е добавено';
         const btn = p === 'ios' ? (first ? 'Продължи' : 'Готово') : 'Готово';
-        return `<div class="bhd ${p}">${statusBar(p)}
-            <div class="brm${ctx.busy ? ' bqr' : ' cem'}"><span class="scan-face">${UI.face}</span></div>
+        return `<div class="dg ${p}">${statusBar(p)}
+            <div class="la${ctx.busy ? ' aai' : ' tp'}"><span class="scan-face">${UI.face}</span></div>
             <p class="scan-text">${ctx.busy ? (p === 'ios' ? 'Движете бавно главата си, за да завършите кръга.' : 'Дръжте лицето си в кръга и бавно движете главата си.') : doneText}</p>
-            ${ctx.busy ? '' : `<button type="button" class="ato ${p === 'ios' ? 'auo' : 'avn'}" data-tap="${first ? 'continue' : 'done'}">${btn}</button>`}
+            ${ctx.busy ? '' : `<button type="button" class="ac ${p === 'ios' ? 'ae' : 'aj'}" data-tap="${first ? 'continue' : 'done'}">${btn}</button>`}
             ${homeIndicator(p)}</div>`;
     }
 
@@ -458,21 +458,21 @@
                      : (stage === 'grip' ? 'Отпуснете страните на върха на пръста си върху бутона Начало.' : 'Многократно повдигайте и отпускайте пръста си върху бутона Начало.'))
             : (ready ? 'Вече можете да ползвате отпечатъка си за отключване на телефона.' : 'Докоснете сензора, вдигнете пръста и го докоснете отново, докато отпечатъкът се запълни.');
         const sensor = p === 'ios'
-            ? '<button type="button" class="cdg" data-tap="sensor" aria-label="Home button (fingerprint sensor)"><span></span></button>'
-            : `<button type="button" class="cal" data-tap="sensor" aria-label="Fingerprint sensor">${UI.finger}</button>`;
-        return `<div class="bzc ${p}">${statusBar(p)}
-            <div class="bdb"><strong>${head}</strong><p>${sub}</p></div>
-            <div class="bxy" style="--fill:${ready ? 100 : pct}%"><span>${UI.finger}</span></div>
-            ${ready ? `<button type="button" class="ato ${p === 'ios' ? 'auo' : 'avn'}" data-tap="continue">${p === 'ios' ? 'Продължи' : 'Готово'}</button>` : sensor}
+            ? '<button type="button" class="mv" data-tap="sensor" aria-label="Home button (fingerprint sensor)"><span></span></button>'
+            : `<button type="button" class="jo" data-tap="sensor" aria-label="Fingerprint sensor">${UI.finger}</button>`;
+        return `<div class="ie ${p}">${statusBar(p)}
+            <div class="ca"><strong>${head}</strong><p>${sub}</p></div>
+            <div class="id" style="--fill:${ready ? 100 : pct}%"><span>${UI.finger}</span></div>
+            ${ready ? `<button type="button" class="ac ${p === 'ios' ? 'ae' : 'aj'}" data-tap="continue">${p === 'ios' ? 'Продължи' : 'Готово'}</button>` : sensor}
             ${p === 'ios' ? '' : homeIndicator(p)}</div>`;
     }
 
     function consent(p, title, text, agree) {
-        return `<div class="bhd ${p}">${statusBar(p)}
-            <div class="bdb"><strong>${title}</strong><p>${text}</p></div>
-            <div class="bnh">${UI.face}</div>
-            <button type="button" class="ato avn" data-tap="agree">${agree}</button>
-            <button type="button" class="avp and" data-tap="cancel">Cancel</button>
+        return `<div class="dg ${p}">${statusBar(p)}
+            <div class="ca"><strong>${title}</strong><p>${text}</p></div>
+            <div class="gf">${UI.face}</div>
+            <button type="button" class="ac aj" data-tap="agree">${agree}</button>
+            <button type="button" class="ag and" data-tap="cancel">Cancel</button>
             ${homeIndicator(p)}</div>`;
     }
 
@@ -526,7 +526,7 @@
                 {screen: c => iosLockPage(c), target: 'passcode-on',
                  say: 'Този телефон още няма код, така че всеки може да го отвори. <strong>Докоснете Включване на кода.</strong>',
                  hints: {stolen: 'Защитата на откраднато устройство е в урок 4. Първо включете кода.'}},
-                {screen: c => codeScreen(p, c, 'Задаване на код', 'Въведете код', '<p class="btt">Опции за кода</p>'), sequence: CODE_KEYS,
+                {screen: c => codeScreen(p, c, 'Задаване на код', 'Въведете код', '<p class="vk">Опции за кода</p>'), sequence: CODE_KEYS,
                  say: `Изберете 6 цифри, които ще запомните. За това упражнение <strong>въведете ${codeText}</strong>. <em>Моля, не въвеждайте тук истинския си код.</em>`,
                  hint: `Въведете ${codeText}, цифра по цифра.`},
                 {screen: c => codeScreen(p, c, 'Задаване на код', 'Въведете новия код отново'), sequence: CODE_KEYS,
@@ -549,11 +549,11 @@
             {screen: c => codeScreen(p, c, 'Изберете ПИН', 'ПИН трябва да е поне 4 цифри'), sequence: CODE_KEYS,
              say: `6 цифри са по-безопасни от 4. За това упражнение <strong>въведете ${codeText}</strong>. <em>Моля, не въвеждайте тук истинския си ПИН.</em>`,
              hint: `Въведете ${codeText}, цифра по цифра.`},
-            {screen: c => codeScreen(p, {...c, full: true}, 'Изберете ПИН', 'ПИН трябва да е поне 4 цифри', '<button type="button" class="ato avn ars" data-tap="next">Next</button>'),
+            {screen: c => codeScreen(p, {...c, full: true}, 'Изберете ПИН', 'ПИН трябва да е поне 4 цифри', '<button type="button" class="ac aj aun" data-tap="next">Next</button>'),
              target: 'next', say: '<strong>Докоснете Напред.</strong>'},
             {screen: c => codeScreen(p, c, 'Въведете ПИН кода отново', ''), sequence: CODE_KEYS,
              say: `Телефонът пита отново, за да се увери, че не сте сбъркали. <strong>Въведете ${codeText} отново.</strong>`, hint: `Въведете ${codeText} отново.`},
-            {screen: c => codeScreen(p, {...c, full: true}, 'Въведете ПИН кода отново', '', '<button type="button" class="ato avn ars" data-tap="confirm">Confirm</button>'),
+            {screen: c => codeScreen(p, {...c, full: true}, 'Въведете ПИН кода отново', '', '<button type="button" class="ac aj aun" data-tap="confirm">Confirm</button>'),
              target: 'confirm', say: '<strong>Докоснете Потвърждаване.</strong>', action: c => { c.passcodeSet = true; }},
             {screen: () => androidList('Известия на заключения екран', [['show-all', 'Показване на цялото съдържание на известията'], ['hide-sensitive', 'Скриване на поверително съдържание'], ['dont-show', 'Без показване на известия']], false),
              target: 'hide-sensitive',
@@ -573,9 +573,9 @@
                 ...openLockSettings(p, ctx),
                 enterExisting(p),
                 {screen: c => iosLockPage({...c, passcodeSet: true}), target: 'setup-face', say: '<strong>Докоснете Настройване на Face ID.</strong>'},
-                {screen: () => `<div class="bhd ios">${statusBar('ios')}<div class="bdb"><strong>Как да настроите Face ID</strong>
+                {screen: () => `<div class="dg ios">${statusBar('ios')}<div class="ca"><strong>Как да настроите Face ID</strong>
                     <p>Първо поставете лицето си в рамката на камерата. После движете главата си в кръг, за да се видят всички страни на лицето ви.</p></div>
-                    <div class="bnh">${UI.face}</div><button type="button" class="ato auo" data-tap="get-started">Начало</button>${homeIndicator('ios')}</div>`,
+                    <div class="gf">${UI.face}</div><button type="button" class="ac ae" data-tap="get-started">Начало</button>${homeIndicator('ios')}</div>`,
                  target: 'get-started',
                  say: 'Дръжте телефона пред лицето си, на една ръка разстояние, като за селфи. <strong>Докоснете Начало.</strong>'},
                 {screen: c => faceScan(p, c, true), wait: 2600, target: 'continue',
@@ -665,16 +665,16 @@
     const PHOTOS = [['🌻', 'Слънчогледи в градината', '#fde68a'], ['🐶', 'Кучето на дивана', '#fecaca'], ['🏖️', 'Ден на плажа', '#bae6fd'],
                     ['🎂', 'Рождена торта', '#fbcfe8'], ['🌅', 'Залез над морето', '#fed7aa'], ['🐈', 'Заспалата котка', '#ddd6fe']];
     const WA_PIN = ['3', '8', '2', '6', '0', '5'];  // practice two-step PIN
-    const avatar = (letter, bg = '#94a3b8') => `<span class="bjl" style="background:${bg}">${letter}</span>`;
-    const ticks = state => `<span class="cbz ${state || ''}" aria-label="${state === 'read' ? 'Прочетено' : state === 'sent' ? 'Изпратено' : 'Доставено'}">${state === 'sent' ? '⟦check⟧' : '⟦check-check⟧'}</span>`;
+    const avatar = (letter, bg = '#94a3b8') => `<span class="lh" style="background:${bg}">${letter}</span>`;
+    const ticks = state => `<span class="rt ${state || ''}" aria-label="${state === 'read' ? 'Прочетено' : state === 'sent' ? 'Изпратено' : 'Доставено'}">${state === 'sent' ? '⟦check⟧' : '⟦check-check⟧'}</span>`;
 
     function bubble(m) {
         const body = m.photo !== undefined
-            ? `<span class="cfy" style="background:${PHOTOS[m.photo][2]}" role="img" aria-label="${PHOTOS[m.photo][1]}">${PHOTOS[m.photo][0]}</span>${m.text ? `<span>${esc(m.text)}</span>` : ''}`
-            : m.voice ? '<span class="cfi">▶ <span class="bxk"></span> 0:04</span>'
+            ? `<span class="nu" style="background:${PHOTOS[m.photo][2]}" role="img" aria-label="${PHOTOS[m.photo][1]}">${PHOTOS[m.photo][0]}</span>${m.text ? `<span>${esc(m.text)}</span>` : ''}`
+            : m.voice ? '<span class="ul">▶ <span class="abl"></span> 0:04</span>'
             : `<span>${esc(m.text)}</span>`;
-        const who = m.from ? `<strong class="bwb">${m.from}</strong>` : '';
-        return `<div class="awc ${m.me ? 'me' : 'them'}">${who}${body}<small>${m.time || '10:2' + (m.n || 1)}${m.me ? ' ' + ticks(m.ticks) : ''}</small></div>`;
+        const who = m.from ? `<strong class="yt">${m.from}</strong>` : '';
+        return `<div class="al ${m.me ? 'me' : 'them'}">${who}${body}<small>${m.time || '10:2' + (m.n || 1)}${m.me ? ' ' + ticks(m.ticks) : ''}</small></div>`;
     }
 
     function waChatList(p, ctx) {
@@ -686,25 +686,25 @@
         ];
         const ios = p === 'ios';
         const top = ios
-            ? `<div class="bbd ios"><span class="bsg"><span></span><button type="button" class="bal" data-tap="new-chat" aria-label="New chat">${UI.pen}</button></span><strong>Chats</strong></div>`
-            : `<div class="bbd android"><strong>WhatsApp</strong><span class="cdd"><span class="bal" aria-hidden="true">${UI.camera}</span>
-                <button type="button" class="bal" data-tap="menu" aria-label="More options">${UI.dots}</button></span></div>`;
-        return `<div class="aut axn ph-${p} bfm">${statusBar(p)}${top}
-            <div class="bfb">${chats.map(c => `<button type="button" class="bau" data-tap="chat-${c.id}">${avatar(c.letter, c.bg)}
-                <span class="bap"><strong>${c.name}</strong><small>${esc(c.last)}</small></span>
-                <span class="caw"><small>${c.time}</small>${c.unread ? `<span class="cel">${c.unread}</span>` : ''}${c.muted ? '<span class="cfg" aria-label="Muted">⟦bell-off⟧</span>' : ''}</span></button>`).join('')}</div>
-            ${ios ? `<div class="bre"><span>${UI.updates}Updates</span><span>${UI.phone}Calls</span><span>${UI.people}Communities</span><span class="on">${UI.chat}Chats</span><button type="button" data-tap="tab-settings">${UI.gear}Settings</button></div>`
-                  : '<button type="button" class="bni" data-tap="new-chat" aria-label="New chat">+</button>'}
-            ${ctx.menuOpen ? `<div class="bbq"><span>New group</span><span>Linked devices</span><span>Starred</span><button type="button" data-tap="menu-settings">Settings</button></div>` : ''}
+            ? `<div class="db ios"><span class="rd"><span></span><button type="button" class="at" data-tap="new-chat" aria-label="New chat">${UI.pen}</button></span><strong>Chats</strong></div>`
+            : `<div class="db android"><strong>WhatsApp</strong><span class="ma"><span class="at" aria-hidden="true">${UI.camera}</span>
+                <button type="button" class="at" data-tap="menu" aria-label="More options">${UI.dots}</button></span></div>`;
+        return `<div class="ab fo ph-${p} ey">${statusBar(p)}${top}
+            <div class="el">${chats.map(c => `<button type="button" class="cv" data-tap="chat-${c.id}">${avatar(c.letter, c.bg)}
+                <span class="aw"><strong>${c.name}</strong><small>${esc(c.last)}</small></span>
+                <span class="lr"><small>${c.time}</small>${c.unread ? `<span class="re">${c.unread}</span>` : ''}${c.muted ? '<span class="uj" aria-label="Muted">⟦bell-off⟧</span>' : ''}</span></button>`).join('')}</div>
+            ${ios ? `<div class="nw"><span>${UI.updates}Updates</span><span>${UI.phone}Calls</span><span>${UI.people}Communities</span><span class="on">${UI.chat}Chats</span><button type="button" data-tap="tab-settings">${UI.gear}Settings</button></div>`
+                  : '<button type="button" class="gt" data-tap="new-chat" aria-label="New chat">+</button>'}
+            ${ctx.menuOpen ? `<div class="cn"><span>New group</span><span>Linked devices</span><span>Starred</span><button type="button" data-tap="menu-settings">Settings</button></div>` : ''}
             ${homeIndicator(p)}</div>`;
     }
 
     function waContacts(p) {
         const contacts = [['dave', 'Dave', '#38bdf8'], ['jean', 'Jean', '#a78bfa'], ['sarah', 'Sarah', '#f472b6'], ['tom', 'Tom', '#34d399']];
-        return `<div class="aut axn ph-${p} bfm">${statusBar(p)}
-            <div class="bbd ${p}"><strong>${p === 'ios' ? 'Нов чат' : 'Избор на контакт'}</strong></div>
-            <div class="bfb">${contacts.map(([id, name, bg]) => `<button type="button" class="bau" data-tap="contact-${id}">${avatar(name[0], bg)}
-                <span class="bap"><strong>${name}</strong><small>Hey there! I am using WhatsApp.</small></span></button>`).join('')}</div>
+        return `<div class="ab fo ph-${p} ey">${statusBar(p)}
+            <div class="db ${p}"><strong>${p === 'ios' ? 'Нов чат' : 'Избор на контакт'}</strong></div>
+            <div class="el">${contacts.map(([id, name, bg]) => `<button type="button" class="cv" data-tap="contact-${id}">${avatar(name[0], bg)}
+                <span class="aw"><strong>${name}</strong><small>Hey there! I am using WhatsApp.</small></span></button>`).join('')}</div>
             ${homeIndicator(p)}</div>`;
     }
 
@@ -713,72 +713,72 @@
         const [name, bg, sub] = people[who];
         const thread = (ctx.threads && ctx.threads[who]) || [];
         const bar = ctx.recording
-            ? `<div class="bhw btc"><span class="bvs"></span><span>0:04 Recording…</span><button type="button" class="ayx" data-tap="mic" aria-label="Send voice note">${UI.send}</button></div>`
-            : `<div class="bhw"><button type="button" class="bal" data-tap="attach" aria-label="${p === 'ios' ? 'Добавяне (плюс)' : 'Прикачване (кламер)'}">${p === 'ios' ? UI.plus : UI.clip}</button>
-                <label class="bmx"><span class="aod">Message</span><input type="text" data-input="msg" placeholder="Message" value="${esc((ctx.input && ctx.input.msg) || '')}" autocomplete="off"></label>
-                <button type="button" class="bal" data-tap="camera" aria-label="Camera">${UI.camera}</button>
-                <button type="button" class="ayx" data-tap="send" aria-label="Send">${UI.send}</button>
-                <button type="button" class="bnf" data-tap="mic" aria-label="Microphone (voice note)">${UI.mic}</button></div>`;
-        return `<div class="aut axn ph-${p} bwa">${statusBar(p)}
-            <div class="cdc"><span class="bvz">‹</span>${avatar(name[0] === '+' ? '?' : name[0], bg)}
-                <button type="button" class="cao" data-tap="group-info"><strong>${name}</strong><small>${sub}</small></button>
-                <button type="button" class="bal" data-tap="video" aria-label="Video call">${UI.video}</button>
-                <button type="button" class="bal" data-tap="voice" aria-label="Voice call">${UI.phone}</button></div>
-            ${who === 'unknown' ? `<div class="byb"><p>Този номер не е в контактите ви.</p><div><button type="button" data-tap="block">Блокиране</button><button type="button" data-tap="add-contact">Добавяне</button></div></div>` : ''}
-            <div class="ayu">${thread.map(bubble).join('')}</div>
+            ? `<div class="hy tc"><span class="yk"></span><span>0:04 Recording…</span><button type="button" class="bg" data-tap="mic" aria-label="Send voice note">${UI.send}</button></div>`
+            : `<div class="hy"><button type="button" class="at" data-tap="attach" aria-label="${p === 'ios' ? 'Добавяне (плюс)' : 'Прикачване (кламер)'}">${p === 'ios' ? UI.plus : UI.clip}</button>
+                <label class="iw"><span class="j">Message</span><input type="text" data-input="msg" placeholder="Message" value="${esc((ctx.input && ctx.input.msg) || '')}" autocomplete="off"></label>
+                <button type="button" class="at" data-tap="camera" aria-label="Camera">${UI.camera}</button>
+                <button type="button" class="bg" data-tap="send" aria-label="Send">${UI.send}</button>
+                <button type="button" class="wt" data-tap="mic" aria-label="Microphone (voice note)">${UI.mic}</button></div>`;
+        return `<div class="ab fo ph-${p} ys">${statusBar(p)}
+            <div class="lz"><span class="yr">‹</span>${avatar(name[0] === '+' ? '?' : name[0], bg)}
+                <button type="button" class="kp" data-tap="group-info"><strong>${name}</strong><small>${sub}</small></button>
+                <button type="button" class="at" data-tap="video" aria-label="Video call">${UI.video}</button>
+                <button type="button" class="at" data-tap="voice" aria-label="Voice call">${UI.phone}</button></div>
+            ${who === 'unknown' ? `<div class="mo"><p>Този номер не е в контактите ви.</p><div><button type="button" data-tap="block">Блокиране</button><button type="button" data-tap="add-contact">Добавяне</button></div></div>` : ''}
+            <div class="ar">${thread.map(bubble).join('')}</div>
             ${who === 'unknown' ? '' : bar}
-            ${ctx.sheet === 'attach' ? `<div class="avt"><div class="avs bky">
+            ${ctx.sheet === 'attach' ? `<div class="ak"><div class="ah fr">
                 <button type="button" data-tap="gallery"><span style="background:#7c3aed">⟦images⟧</span>${p === 'ios' ? 'Снимки' : 'Галерия'}</button>
                 <button type="button" data-tap="att-camera"><span style="background:#ec4899">⟦camera⟧</span>Camera</button>
                 <button type="button" data-tap="att-document"><span style="background:#6366f1">⟦file-text⟧</span>Document</button>
                 <button type="button" data-tap="att-location"><span style="background:#10b981">⟦map-pin⟧</span>Location</button></div></div>` : ''}
-            ${ctx.sheet === 'block' ? `<div class="bbx"><div class="azx ${p === 'ios' ? 'ios' : 'android'}">
-                <p><strong>Блокиране на +44 7700 900842?</strong></p><p class="awf">Блокираните контакти не могат да ви звънят или да ви пишат.</p>
-                <p class="awf">⟦square-check⟧ Докладване на WhatsApp</p>
-                <div class="bcp"><button type="button" data-tap="cancel">Отказ</button><button type="button" data-tap="confirm-block">Блокиране</button></div></div></div>` : ''}
+            ${ctx.sheet === 'block' ? `<div class="aq"><div class="az ${p === 'ios' ? 'ios' : 'android'}">
+                <p><strong>Блокиране на +44 7700 900842?</strong></p><p class="an">Блокираните контакти не могат да ви звънят или да ви пишат.</p>
+                <p class="an">⟦square-check⟧ Докладване на WhatsApp</p>
+                <div class="av"><button type="button" data-tap="cancel">Отказ</button><button type="button" data-tap="confirm-block">Блокиране</button></div></div></div>` : ''}
             ${homeIndicator(p)}</div>`;
     }
 
     function waGallery(p, ctx) {
         if (ctx.picked !== undefined) {
             const ph = PHOTOS[ctx.picked];
-            return `<div class="aut axn ph-${p} cdr">${statusBar(p)}
-                <div class="cfo" style="background:${ph[2]}" role="img" aria-label="${ph[1]}">${ph[0]}</div>
-                <div class="bhw"><label class="bmx"><span class="aod">Caption</span><input type="text" data-input="caption" placeholder="Add a caption…" autocomplete="off"></label>
-                <button type="button" class="ayx" data-tap="send-photo" aria-label="Send photo">${UI.send}</button></div>${homeIndicator(p)}</div>`;
+            return `<div class="ab fo ph-${p} ov">${statusBar(p)}
+                <div class="lf" style="background:${ph[2]}" role="img" aria-label="${ph[1]}">${ph[0]}</div>
+                <div class="hy"><label class="iw"><span class="j">Caption</span><input type="text" data-input="caption" placeholder="Add a caption…" autocomplete="off"></label>
+                <button type="button" class="bg" data-tap="send-photo" aria-label="Send photo">${UI.send}</button></div>${homeIndicator(p)}</div>`;
         }
-        return `<div class="aut axn ph-${p}">${statusBar(p)}
-            <div class="bbd ${p}"><strong>${p === 'ios' ? 'Скорошни' : 'Галерия'}</strong></div>
-            <div class="cdq">${PHOTOS.map((ph, n) => `<button type="button" data-tap="photo-${n}" style="background:${ph[2]}" aria-label="${ph[1]}">${ph[0]}</button>`).join('')}</div>
+        return `<div class="ab fo ph-${p}">${statusBar(p)}
+            <div class="db ${p}"><strong>${p === 'ios' ? 'Скорошни' : 'Галерия'}</strong></div>
+            <div class="ou">${PHOTOS.map((ph, n) => `<button type="button" data-tap="photo-${n}" style="background:${ph[2]}" aria-label="${ph[1]}">${ph[0]}</button>`).join('')}</div>
             ${homeIndicator(p)}</div>`;
     }
 
     function waCall(p, ctx) {
         if (ctx.busy) {
-            return `<div class="aut bin ph-${p}">${statusBar(p)}<div class="aza">${avatar('S', '#f472b6')}<strong>Sarah</strong><small>Звъни се…</small></div>
-                <div class="bkx"><span class="bhk" aria-hidden="true">${UI.hangup}</span></div>${homeIndicator(p)}</div>`;
+            return `<div class="ab mk ph-${p}">${statusBar(p)}<div class="ax">${avatar('S', '#f472b6')}<strong>Sarah</strong><small>Звъни се…</small></div>
+                <div class="dn"><span class="zq" aria-hidden="true">${UI.hangup}</span></div>${homeIndicator(p)}</div>`;
         }
-        return `<div class="aut bin ph-${p}">${statusBar(p)}
-            <div class="brv" role="img" aria-label="Sarah on video">👩</div>
-            <div class="cdx${ctx.flipped ? ' bux' : ''}" role="img" aria-label="Your camera">${ctx.flipped ? '🌿' : '🙂'}</div>
-            <div class="cdw"><strong>Sarah</strong><small>0:12</small></div>
-            <div class="bkx">
+        return `<div class="ab mk ph-${p}">${statusBar(p)}
+            <div class="qc" role="img" aria-label="Sarah on video">👩</div>
+            <div class="qb${ctx.flipped ? ' xp' : ''}" role="img" aria-label="Your camera">${ctx.flipped ? '🌿' : '🙂'}</div>
+            <div class="qa"><strong>Sarah</strong><small>0:12</small></div>
+            <div class="dn">
                 <button type="button" data-tap="flip" aria-label="Flip camera">${UI.flip}</button>
                 <button type="button" data-tap="video-off" aria-label="Turn camera off">${UI.video}</button>
                 <button type="button" data-tap="mute" class="${ctx.muted ? 'on' : ''}" aria-label="${ctx.muted ? 'Включване на звука' : 'Заглушаване'}">${ctx.muted ? UI.micOff : UI.mic}</button>
-                <button type="button" data-tap="end" class="bhk" aria-label="End call">${UI.hangup}</button></div>${homeIndicator(p)}</div>`;
+                <button type="button" data-tap="end" class="zq" aria-label="End call">${UI.hangup}</button></div>${homeIndicator(p)}</div>`;
     }
 
     function waGroupInfo(p, ctx) {
-        return `<div class="aut axn ph-${p} bfm">${statusBar(p)}
-            <div class="cap">${avatar('F', '#f59e0b')}<strong>Family</strong><small>Group · 4 members</small></div>
-            <div class="bfb">
-                <button type="button" class="bau" data-tap="mute-group"><span class="bap"><strong>Mute notifications</strong><small>${ctx.familyMuted ? 'Заглушен за 1 седмица' : 'Изкл.'}</small></span></button>
-                <button type="button" class="bau" data-tap="media"><span class="bap"><strong>Media, links and docs</strong></span></button>
-                <button type="button" class="bau bbv" data-tap="exit-group"><span class="bap"><strong>Exit group</strong></span></button>
-                <button type="button" class="bau bbv" data-tap="report-group"><span class="bap"><strong>Report group</strong></span></button>
+        return `<div class="ab fo ph-${p} ey">${statusBar(p)}
+            <div class="kq">${avatar('F', '#f59e0b')}<strong>Family</strong><small>Group · 4 members</small></div>
+            <div class="el">
+                <button type="button" class="cv" data-tap="mute-group"><span class="aw"><strong>Mute notifications</strong><small>${ctx.familyMuted ? 'Заглушен за 1 седмица' : 'Изкл.'}</small></span></button>
+                <button type="button" class="cv" data-tap="media"><span class="aw"><strong>Media, links and docs</strong></span></button>
+                <button type="button" class="cv dh" data-tap="exit-group"><span class="aw"><strong>Exit group</strong></span></button>
+                <button type="button" class="cv dh" data-tap="report-group"><span class="aw"><strong>Report group</strong></span></button>
             </div>
-            ${ctx.sheet === 'mute' ? `<div class="bbx"><div class="azx android boc"><p><strong>Заглушаване на известията за…</strong></p>
+            ${ctx.sheet === 'mute' ? `<div class="aq"><div class="az android le"><p><strong>Заглушаване на известията за…</strong></p>
                 <button type="button" data-tap="mute-8h">8 часа</button><button type="button" data-tap="mute-week">1 седмица</button><button type="button" data-tap="mute-always">Винаги</button></div></div>` : ''}
             ${homeIndicator(p)}</div>`;
     }
@@ -792,10 +792,10 @@
                 ['groups', 'Групи', ctx.groupsSetting || 'Всички'], ['blocked', 'Блокирани контакти', ctx.blocked ? '1' : 'Няма']]],
         };
         const [title, rows] = pages[page];
-        return `<div class="aut axn ph-${p} bfm">${statusBar(p)}
-            <div class="bbd ${p}"><strong>${title}</strong></div>
-            <div class="bfb">${rows.map(([id, label, sub]) => `<button type="button" class="bau" data-tap="${id}"><span class="bap"><strong>${label}</strong>${sub ? `<small>${sub}</small>` : ''}</span></button>`).join('')}</div>
-            ${ctx.sheet === 'groups' ? `<div class="bbx"><div class="azx android boc"><p><strong>Кой може да ме добавя в групи</strong></p>
+        return `<div class="ab fo ph-${p} ey">${statusBar(p)}
+            <div class="db ${p}"><strong>${title}</strong></div>
+            <div class="el">${rows.map(([id, label, sub]) => `<button type="button" class="cv" data-tap="${id}"><span class="aw"><strong>${label}</strong>${sub ? `<small>${sub}</small>` : ''}</span></button>`).join('')}</div>
+            ${ctx.sheet === 'groups' ? `<div class="aq"><div class="az android le"><p><strong>Кой може да ме добавя в групи</strong></p>
                 <button type="button" data-tap="groups-everyone">Всички</button><button type="button" data-tap="groups-contacts">Моите контакти</button>
                 <button type="button" data-tap="groups-except">Моите контакти освен…</button></div></div>` : ''}
             ${homeIndicator(p)}</div>`;
@@ -803,27 +803,27 @@
 
     function waTwoStep(p, ctx, stage) {
         if (stage === 'intro') {
-            return `<div class="aut axn ph-${p}">${statusBar(p)}<div class="bbp"><div class="bif">${appIcon(WA_GREEN, ICON.chat)}</div>
+            return `<div class="ab fo ph-${p}">${statusBar(p)}<div class="cm"><div class="gq">${appIcon(WA_GREEN, ICON.chat)}</div>
                 <h3>Потвърждаване в две стъпки</h3><p>За допълнителна сигурност включете потвърждаването в две стъпки, което ще изисква ПИН код, когато отново регистрирате телефонния си номер в WhatsApp.</p>
-                <button type="button" class="ato bcl" data-tap="turn-on">Включване</button></div>${homeIndicator(p)}</div>`;
+                <button type="button" class="ac ds" data-tap="turn-on">Включване</button></div>${homeIndicator(p)}</div>`;
         }
         if (stage === 'email') {
-            return `<div class="aut axn ph-${p}">${statusBar(p)}<div class="bbp"><h3>Добавете имейл адрес</h3>
+            return `<div class="ab fo ph-${p}">${statusBar(p)}<div class="cm"><h3>Добавете имейл адрес</h3>
                 <p>Добавете имейл адрес, за да можете да нулирате ПИН кода, ако го забравите.</p>
-                <div class="bnx avo">вашият имейл адрес</div>
-                <button type="button" class="ato bcl" data-tap="email-next">Напред</button>
-                <button type="button" class="avp axn" data-tap="skip">Пропускане</button></div>${homeIndicator(p)}</div>`;
+                <div class="jn am">вашият имейл адрес</div>
+                <button type="button" class="ac ds" data-tap="email-next">Напред</button>
+                <button type="button" class="ag fo" data-tap="skip">Пропускане</button></div>${homeIndicator(p)}</div>`;
         }
         if (stage === 'on') {
-            return `<div class="aut axn ph-${p}">${statusBar(p)}<div class="bbp"><div class="bif">${appIcon(WA_GREEN, ICON.chat)}</div>
+            return `<div class="ab fo ph-${p}">${statusBar(p)}<div class="cm"><div class="gq">${appIcon(WA_GREEN, ICON.chat)}</div>
                 <h3>Потвърждаването в две стъпки е включено</h3><p>Ще ви поискат ПИН кода, ако настроите WhatsApp на нов телефон.</p>
-                <button type="button" class="ato bcl" data-tap="done">Готово</button></div>${homeIndicator(p)}</div>`;
+                <button type="button" class="ac ds" data-tap="done">Готово</button></div>${homeIndicator(p)}</div>`;
         }
         const filled = ctx.pos || 0;
-        return `<div class="aut axn ph-${p} blp">${statusBar(p)}
-            <div class="bdb"><strong>${stage === 'pin' ? 'Създайте 6-цифрен ПИН' : 'Потвърдете ПИН кода си'}</strong>
+        return `<div class="ab fo ph-${p} fb">${statusBar(p)}
+            <div class="ca"><strong>${stage === 'pin' ? 'Създайте 6-цифрен ПИН' : 'Потвърдете ПИН кода си'}</strong>
             <p>${stage === 'pin' ? 'Ще ви трябва, за да настроите WhatsApp на нов телефон.' : 'Въведете същия ПИН отново.'}</p></div>
-            <div class="bie">${[0, 1, 2, 3, 4, 5].map(n => `<span>${n < filled ? '•' : ''}</span>`).join('')}</div>
+            <div class="gp">${[0, 1, 2, 3, 4, 5].map(n => `<span>${n < filled ? '•' : ''}</span>`).join('')}</div>
             ${keypad(p)}${homeIndicator(p)}</div>`;
     }
 
@@ -964,28 +964,28 @@
     // ======================================================================================
     // Shared building blocks for the bigger set of courses
     // ======================================================================================
-    const tog = on => `<span class="bgy${on ? ' on' : ''}"></span>`;
-    const backBtn = (p, label = 'Назад') => `<button type="button" class="bmo ${p}" data-tap="back">${p === 'ios' ? '‹ ' + label : '←'}</button>`;
+    const tog = on => `<span class="ha${on ? ' on' : ''}"></span>`;
+    const backBtn = (p, label = 'Назад') => `<button type="button" class="ff ${p}" data-tap="back">${p === 'ios' ? '‹ ' + label : '←'}</button>`;
 
     // A settings-style list page. rows: {id, label, sub, value, toggle (true/false), danger, caption}
     function list(p, title, rows, opts = {}) {
         const row = r => {
-            if (r.caption) return `<div class="bda">${r.caption}</div>`;
-            const right = r.toggle !== undefined ? tog(r.toggle) : (r.value !== undefined ? `<span class="bcc">${r.value}</span>` : (r.id && p === 'ios' ? '<span class="bdo">›</span>' : ''));
-            const text = `<span class="bam"><strong${r.danger ? ' class="bbv"' : ''}>${r.label}</strong>${r.sub ? `<small>${r.sub}</small>` : ''}</span>`;
-            return r.id ? `<button type="button" class="atv" data-tap="${r.id}">${text}${right}</button>` : `<div class="atv avo">${text}${right}</div>`;
+            if (r.caption) return `<div class="bn">${r.caption}</div>`;
+            const right = r.toggle !== undefined ? tog(r.toggle) : (r.value !== undefined ? `<span class="cu">${r.value}</span>` : (r.id && p === 'ios' ? '<span class="dd">›</span>' : ''));
+            const text = `<span class="bk"><strong${r.danger ? ' class="dh"' : ''}>${r.label}</strong>${r.sub ? `<small>${r.sub}</small>` : ''}</span>`;
+            return r.id ? `<button type="button" class="ad" data-tap="${r.id}">${text}${right}</button>` : `<div class="ad am">${text}${right}</div>`;
         };
         const body = p === 'ios'
             ? (() => {  // group rows between captions
                 const out = []; let group = [];
-                const flush = () => { if (group.length) out.push(`<div class="ayf">${group.join('')}</div>`); group = []; };
+                const flush = () => { if (group.length) out.push(`<div class="ap">${group.join('')}</div>`); group = []; };
                 rows.forEach(r => { if (r.caption) { flush(); out.push(row(r)); } else group.push(row(r)); });
                 flush();
                 return out.join('');
             })()
             : rows.map(row).join('');
-        return `<div class="bdj ${p}">${statusBar(p)}<div class="bcn">
-            <div class="bev ${p}">${opts.noBack ? '' : backBtn(p, opts.back || 'Назад')}<strong>${title}</strong></div>
+        return `<div class="bt ${p}">${statusBar(p)}<div class="bj">
+            <div class="ej ${p}">${opts.noBack ? '' : backBtn(p, opts.back || 'Назад')}<strong>${title}</strong></div>
             ${opts.top || ''}${body}${opts.bottom || ''}</div>
             ${opts.overlay || ''}${homeIndicator(p)}</div>`;
     }
@@ -993,16 +993,16 @@
     // A full-screen app page with a coloured header bar.
     function app(p, title, inner, opts = {}) {
         const light = ['#fff', '#f2f2f7', '#f8fafc'].includes(opts.color);
-        return `<div class="aut blo ph-${p}${light ? ' bwt' : ' bkq'}" style="--app:${opts.color || '#0a6cf2'}">${statusBar(p)}
-            <div class="bpv">${opts.back === false ? '' : '<button type="button" class="bto" data-tap="back" aria-label="Back">‹</button>'}<strong>${title}</strong>${opts.right || ''}</div>
-            <div class="brn">${inner}</div>${opts.overlay || ''}${homeIndicator(p)}</div>`;
+        return `<div class="ab hn ph-${p}${light ? ' aap' : ' ps'}" style="--app:${opts.color || '#0a6cf2'}">${statusBar(p)}
+            <div class="kt">${opts.back === false ? '' : '<button type="button" class="vf" data-tap="back" aria-label="Back">‹</button>'}<strong>${title}</strong>${opts.right || ''}</div>
+            <div class="mq">${inner}</div>${opts.overlay || ''}${homeIndicator(p)}</div>`;
     }
 
-    const dialog = (p, title, text, buttons) => `<div class="bbx"><div class="azx ${p === 'ios' ? 'ios' : 'android'}">
-        <p><strong>${title}</strong></p>${text ? `<p class="awf">${text}</p>` : ''}
-        <div class="bcp${buttons.length > 2 ? ' bhj' : ''}">${buttons.map(([id, label]) => `<button type="button" data-tap="${id}">${label}</button>`).join('')}</div></div></div>`;
+    const dialog = (p, title, text, buttons) => `<div class="aq"><div class="az ${p === 'ios' ? 'ios' : 'android'}">
+        <p><strong>${title}</strong></p>${text ? `<p class="an">${text}</p>` : ''}
+        <div class="av${buttons.length > 2 ? ' zo' : ''}">${buttons.map(([id, label]) => `<button type="button" data-tap="${id}">${label}</button>`).join('')}</div></div></div>`;
 
-    const field = (name, placeholder, ctx, type = 'text') => `<label class="bfs"><span class="aod">${placeholder}</span>
+    const field = (name, placeholder, ctx, type = 'text') => `<label class="dp"><span class="j">${placeholder}</span>
         <input type="${type}" data-input="${name}" placeholder="${placeholder}" value="${esc((ctx.input && ctx.input[name]) || '')}" autocomplete="off"></label>`;
     const typed = (c, name) => ((c.input && c.input[name]) || '').trim();
     const ICON2 = {
@@ -1014,7 +1014,7 @@
         find: LU('locate-fixed'),
         contacts: LU('contact'),
         video: LU('video'),
-        health: LU('heart-pulse', 'but'),
+        health: LU('heart-pulse', 'wr'),
     };
     const pill = ICON2;  // alias for readability below
 
@@ -1027,10 +1027,10 @@
     // ======================================================================================
     function textSizePage(p, ctx) {
         const size = 15 + 3 * ((ctx.size || 0) + (ctx.pos || 0));
-        const slider = `<div class="bwm"><p class="btj" style="font-size:${size}px">Приложенията, които поддържат Dynamic Type, ще се нагодят към предпочитания от вас размер за четене.</p>
-            <div class="cbk"><button type="button" data-tap="smaller" aria-label="Smaller text">A</button>
-            <span class="cfd"><span style="width:${Math.min(100, 30 + 18 * ((ctx.size || 0) + (ctx.pos || 0)))}%"></span></span>
-            <button type="button" data-tap="bigger" class="bcv" aria-label="Bigger text">A</button></div></div>`;
+        const slider = `<div class="aaa"><p class="tj" style="font-size:${size}px">Приложенията, които поддържат Dynamic Type, ще се нагодят към предпочитания от вас размер за четене.</p>
+            <div class="pl"><button type="button" data-tap="smaller" aria-label="Smaller text">A</button>
+            <span class="ug"><span style="width:${Math.min(100, 30 + 18 * ((ctx.size || 0) + (ctx.pos || 0)))}%"></span></span>
+            <button type="button" data-tap="bigger" class="kf" aria-label="Bigger text">A</button></div></div>`;
         if (p === 'ios') return list(p, 'Размер на текста', [], {top: slider, back: 'Екран'});
         return list(p, 'Размер на екрана и текста', [{caption: 'Размер на шрифта'}, {id: 'bold', label: 'Удебелен текст', toggle: !!ctx.bold}], {top: slider});
     }
@@ -1069,17 +1069,17 @@
         const dnd = !ctx.dndOff;
         const vol = Math.min(100, 30 + 20 * ((ctx.vol || 0) + (ctx.pos || 0)));
         const tiles = p === 'ios'
-            ? `<div class="buw"><span class="bbj on">⟦plane⟧</span><span class="bbj on bdv">Wi-Fi</span><span class="bbj on bdv">Bluetooth</span>
-                <button type="button" class="bbj anz${dnd ? ' на лилав фон' : ''}" data-tap="dnd">⟦moon⟧ ${dnd ? 'Не безпокойте' : 'Фокус'}</button>
-                <div class="cbg" aria-label="Volume"><span style="height:${vol}%"></span><em>⟦volume-2⟧</em></div>
-                <span class="bbj" aria-label="Torch">${UI.torch}</span><span class="bbj">⟦timer⟧</span></div>`
-            : `<div class="bvr"><span class="bfl on">Internet</span><span class="bfl on">Bluetooth</span>
-                <button type="button" class="bfl${dnd ? ' on' : ''}" data-tap="dnd">${dnd ? 'Не безпокойте · Вкл.' : 'Не безпокойте · Изкл.'}</button>
-                <span class="bfl">Torch</span></div>
-                <div class="cah" aria-label="Volume"><em>⟦bell⟧</em><span><span style="width:${vol}%"></span></span></div>`;
-        return `<div class="bmr ${p}">${statusBar(p)}${tiles}
-            <button type="button" class="bli" data-tap="vol-up" aria-label="Volume up button (on the side of the phone)">＋</button>
-            <button type="button" class="bjo" data-tap="close">${p === 'ios' ? 'Плъзнете нагоре, за да затворите' : 'Затвори'}</button>${homeIndicator(p)}</div>`;
+            ? `<div class="xo"><span class="cc on">⟦plane⟧</span><span class="cc on nx">Wi-Fi</span><span class="cc on nx">Bluetooth</span>
+                <button type="button" class="cc asr${dnd ? ' на лилав фон' : ''}" data-tap="dnd">⟦moon⟧ ${dnd ? 'Не безпокойте' : 'Фокус'}</button>
+                <div class="pb" aria-label="Volume"><span style="height:${vol}%"></span><em>⟦volume-2⟧</em></div>
+                <span class="cc" aria-label="Torch">${UI.torch}</span><span class="cc">⟦timer⟧</span></div>`
+            : `<div class="yj"><span class="ex on">Internet</span><span class="ex on">Bluetooth</span>
+                <button type="button" class="ex${dnd ? ' on' : ''}" data-tap="dnd">${dnd ? 'Не безпокойте · Вкл.' : 'Не безпокойте · Изкл.'}</button>
+                <span class="ex">Torch</span></div>
+                <div class="wl" aria-label="Volume"><em>⟦bell⟧</em><span><span style="width:${vol}%"></span></span></div>`;
+        return `<div class="hc ${p}">${statusBar(p)}${tiles}
+            <button type="button" class="gu" data-tap="vol-up" aria-label="Volume up button (on the side of the phone)">＋</button>
+            <button type="button" class="fv" data-tap="close">${p === 'ios' ? 'Плъзнете нагоре, за да затворите' : 'Затвори'}</button>${homeIndicator(p)}</div>`;
     }
 
     SCENARIOS['volume-dnd'] = (p) => withCtx([
@@ -1105,11 +1105,11 @@
 
     function magnifierScreen(p, ctx) {
         const zoom = 1 + 0.6 * ((ctx.zoom || 0) + (ctx.pos || 0));
-        return `<div class="cbb ${ctx.torch ? 'bxo' : ''}${ctx.frozen ? ' bod' : ''}">${statusBar(p)}
-            <div class="cbs"><div class="ced" style="font-size:${(7 * zoom).toFixed(1)}px"><strong>ПАРАЦЕТАМОЛ 500 mg</strong><br>Приемайте по 1-2 таблетки на всеки 4-6 часа.<br>Не приемайте повече от 8 таблетки за 24 часа.</div></div>
-            <div class="cda"><button type="button" data-tap="zoom-out" aria-label="Zoom out">−</button><span class="bsr"></span><button type="button" data-tap="zoom-in" aria-label="Zoom in">＋</button></div>
-            <div class="brk"><button type="button" data-tap="torch" aria-label="Torch" class="${ctx.torch ? 'on' : ''}">${UI.torch}</button>
-                <button type="button" class="cga" data-tap="freeze" aria-label="Freeze the picture"></button><span class="bsq"></span></div>
+        return `<div class="mz ${ctx.torch ? 'aby' : ''}${ctx.frozen ? ' ni' : ''}">${statusBar(p)}
+            <div class="rl"><div class="qn" style="font-size:${(7 * zoom).toFixed(1)}px"><strong>ПАРАЦЕТАМОЛ 500 mg</strong><br>Приемайте по 1-2 таблетки на всеки 4-6 часа.<br>Не приемайте повече от 8 таблетки за 24 часа.</div></div>
+            <div class="lu"><button type="button" data-tap="zoom-out" aria-label="Zoom out">−</button><span class="sp"></span><button type="button" data-tap="zoom-in" aria-label="Zoom in">＋</button></div>
+            <div class="ih"><button type="button" data-tap="torch" aria-label="Torch" class="${ctx.torch ? 'on' : ''}">${UI.torch}</button>
+                <button type="button" class="pi" data-tap="freeze" aria-label="Freeze the picture"></button><span class="so"></span></div>
             ${homeIndicator(p)}</div>`;
     }
 
@@ -1132,15 +1132,15 @@
     function chatKeyboard(p, ctx, opts = {}) {
         const listening = ctx.busy;
         const text = ctx.dictated ? 'Ще се видим на кафенцето в четвъртък' : '';
-        return `<div class="aut bca ph-${p}">${statusBar(p)}
-            <div class="bcj">${p === 'ios' ? '<span class="azu">‹</span>' : '<span class="azu">←</span>'}<strong>Jean</strong></div>
-            <div class="ayu"><div class="awc them"><span>Идваш ли в четвъртък? ☕</span><small>09:41</small></div></div>
-            <div class="azk"><button type="button" class="bfx" data-tap="box">${text ? esc(text) : '<span class="boh">Текстово съобщение</span>'}</button>
-                <button type="button" class="ayx" data-tap="send" aria-label="Send">${UI.send}</button></div>
-            ${opts.keys ? `<div class="blv cev">${listening ? '<p class="bsp">⟦mic⟧ Слушам… говорете</p>' : ''}
+        return `<div class="ab cr ph-${p}">${statusBar(p)}
+            <div class="bz">${p === 'ios' ? '<span class="be">‹</span>' : '<span class="be">←</span>'}<strong>Jean</strong></div>
+            <div class="ar"><div class="al them"><span>Идваш ли в четвъртък? ☕</span><small>09:41</small></div></div>
+            <div class="bl"><button type="button" class="fd" data-tap="box">${text ? esc(text) : '<span class="ev">Текстово съобщение</span>'}</button>
+                <button type="button" class="bg" data-tap="send" aria-label="Send">${UI.send}</button></div>
+            ${opts.keys ? `<div class="jd ty">${listening ? '<p class="sn">⟦mic⟧ Слушам… говорете</p>' : ''}
                 <div><span>q</span><span>w</span><span>e</span><span>r</span><span>t</span><span>y</span><span>u</span><span>i</span><span>o</span><span>p</span></div>
                 <div><span>a</span><span>s</span><span>d</span><span>f</span><span>g</span><span>h</span><span>j</span><span>k</span><span>l</span></div>
-                <div><span class="anz">space</span><button type="button" class="cci" data-tap="kb-mic" aria-label="Dictate (microphone)">${UI.mic}</button></div></div>` : ''}
+                <div><span class="asr">space</span><button type="button" class="xi" data-tap="kb-mic" aria-label="Dictate (microphone)">${UI.mic}</button></div></div>` : ''}
             ${homeIndicator(p)}</div>`;
     }
 
@@ -1206,21 +1206,21 @@
 
     function practiceBoard(p, ctx, task) {
         const navBar = p === 'ios'
-            ? '<button type="button" class="bhz" data-tap="home-bar" data-swipe="home" aria-label="Home bar (swipe up to go home)"></button>'
-            : '<div class="bmn"><button type="button" data-tap="nav-back" aria-label="Back">◁</button><button type="button" data-tap="home-pill" aria-label="Home">○</button><span>▢</span></div>';
+            ? '<button type="button" class="ck" data-tap="home-bar" data-swipe="home" aria-label="Home bar (swipe up to go home)"></button>'
+            : '<div class="ef"><button type="button" data-tap="nav-back" aria-label="Back">◁</button><button type="button" data-tap="home-pill" aria-label="Home">○</button><span>▢</span></div>';
         let inner = '';
-        if (task === 'tap') inner = '<button type="button" class="bqd" data-tap="star">⟦star⟧<br><span>Tap me</span></button>';
-        if (task === 'hold') inner = `<div class="bih"><button type="button" class="bpa" data-hold="flower" aria-label="Flower (press and hold)">🌷</button><p>Натиснете и задръжте цветето</p></div>`;
-        if (task === 'menu') inner = '<div class="bih"><span class="bpa">🌷</span><div class="bqc"><span>Копиране</span><span>Споделяне</span><span>Изтриване</span></div></div>';
+        if (task === 'tap') inner = '<button type="button" class="wz" data-tap="star">⟦star⟧<br><span>Tap me</span></button>';
+        if (task === 'hold') inner = `<div class="md"><button type="button" class="io" data-hold="flower" aria-label="Flower (press and hold)">🌷</button><p>Натиснете и задръжте цветето</p></div>`;
+        if (task === 'menu') inner = '<div class="md"><span class="io">🌷</span><div class="wy"><span>Копиране</span><span>Споделяне</span><span>Изтриване</span></div></div>';
         if (task === 'swipe') {
             const n = Math.min(SLIDES.length - 1, ctx.pos || 0);
-            inner = `<div class="bug" data-swipe="photo"><div class="buf" style="background:${SLIDES[n][1]}">${SLIDES[n][0]}</div>
-                <p class="ccb">${SLIDES.map((s, k) => `<span class="${k === n ? 'on' : ''}"></span>`).join('')}</p></div>
-                <button type="button" class="btg" data-tap="photo-left">Can't swipe? Tap here ›</button>`;
+            inner = `<div class="vy" data-swipe="photo"><div class="vx" style="background:${SLIDES[n][1]}">${SLIDES[n][0]}</div>
+                <p class="us">${SLIDES.map((s, k) => `<span class="${k === n ? 'on' : ''}"></span>`).join('')}</p></div>
+                <button type="button" class="tg" data-tap="photo-left">Can't swipe? Tap here ›</button>`;
         }
-        if (task === 'scroll') inner = `<div class="bzv">${ANIMALS.map(a => `<button type="button" data-tap="animal-${a.toLowerCase()}">${a}</button>`).join('')}</div>`;
-        if (task === 'page') inner = `<div class="bvd">${p === 'ios' ? '<button type="button" class="bmo ios" data-tap="nav-back">‹ Back</button>' : ''}<h3>Зебра</h3><p>Зебрите имат черни и бели райета. Няма две зебри с еднакъв шарен модел.</p></div>`;
-        return `<div class="bsw ${p}">${statusBar(p)}<div class="bvc">${inner}</div>${navBar}</div>`;
+        if (task === 'scroll') inner = `<div class="rz">${ANIMALS.map(a => `<button type="button" data-tap="animal-${a.toLowerCase()}">${a}</button>`).join('')}</div>`;
+        if (task === 'page') inner = `<div class="xv">${p === 'ios' ? '<button type="button" class="ff ios" data-tap="nav-back">‹ Back</button>' : ''}<h3>Зебра</h3><p>Зебрите имат черни и бели райета. Няма две зебри с еднакъв шарен модел.</p></div>`;
+        return `<div class="su ${p}">${statusBar(p)}<div class="xu">${inner}</div>${navBar}</div>`;
     }
 
     SCENARIOS['first-steps'] = (p) => withCtx([
@@ -1257,9 +1257,9 @@
             {caption: p === 'ios' ? 'МРЕЖИ' : 'Налични мрежи'},
             ...nets.filter(([id]) => !(ctx.wifiOk && id === 'bt-hub-7f2a')).map(([id, name]) => ({id: 'net-' + id, label: name, value: '⟦lock⟧'})),
         ], {back: 'Настройки',
-            overlay: ctx.joining ? `<div class="avt"><div class="avs"><p><strong>Въведете паролата за „BT-Hub-7F2A“</strong></p>
-                ${field('wifipass', 'Парола', ctx)}<button type="button" class="ato ${p === 'ios' ? 'auo' : 'avn'}" data-tap="join">${p === 'ios' ? 'Присъединяване' : 'Свързване'}</button>
-                <button type="button" class="avp" data-tap="cancel">Отказ</button></div></div>` : ''});
+            overlay: ctx.joining ? `<div class="ak"><div class="ah"><p><strong>Въведете паролата за „BT-Hub-7F2A“</strong></p>
+                ${field('wifipass', 'Парола', ctx)}<button type="button" class="ac ${p === 'ios' ? 'ae' : 'aj'}" data-tap="join">${p === 'ios' ? 'Присъединяване' : 'Свързване'}</button>
+                <button type="button" class="ag" data-tap="cancel">Отказ</button></div></div>` : ''});
     }
 
     SCENARIOS['wifi'] = (p) => withCtx([
@@ -1270,7 +1270,7 @@
                {screen: () => list(p, 'Мрежа и интернет', [{id: 'internet', label: 'Интернет', sub: 'Wi-Fi и мобилни данни'}, {id: 'sims', label: 'SIM карти'}, {id: 'hotspot', label: 'Точка за достъп и споделяне'}]),
                 target: 'internet', say: '<strong>Докоснете Интернет.</strong>'}]),
         {screen: c => wifiList(p, c), target: 'net-bt-hub-7f2a', action: c => { c.joining = true; },
-         say: 'Името и паролата на Wi-Fi обикновено са на стикер отзад на рутера ви (кутията със светлинките). Стикерът на този тренировъчен рутер гласи:<br><span class="bvu">Мрежа: <strong>BT-Hub-7F2A</strong><br>Парола: <strong>Green-Apple-42</strong></span><strong>Докоснете BT-Hub-7F2A.</strong>',
+         say: 'Името и паролата на Wi-Fi обикновено са на стикер отзад на рутера ви (кутията със светлинките). Стикерът на този тренировъчен рутер гласи:<br><span class="ym">Мрежа: <strong>BT-Hub-7F2A</strong><br>Парола: <strong>Green-Apple-42</strong></span><strong>Докоснете BT-Hub-7F2A.</strong>',
          hints: {'net-vm-neighbour': 'Това е Wi-Fi на съсед. Намерете името от стикера си: BT-Hub-7F2A.', 'net-sky-12345': 'Това е Wi-Fi на някой друг. Намерете името от стикера си: BT-Hub-7F2A.'}},
         {screen: c => wifiList(p, c), target: 'join', action: c => { c.joining = false; c.wifiOk = true; },
          require: c => typed(c, 'wifipass') === 'Green-Apple-42',
@@ -1284,9 +1284,9 @@
 
     function contactForm(p, ctx) {
         return list(p, p === 'ios' ? 'Нов контакт' : 'Създаване на контакт', [], {noBack: true,
-            top: `<div class="bzd"><span class="bjl bcv" style="background:#cbd5e1">⟦user⟧</span>
-                <span class="bok">First name</span>${field('fname', 'Малко име', ctx)}<span class="bok">Mobile number</span>${field('cnum', 'Мобилен номер', ctx, 'tel')}
-                <button type="button" class="ato ${p === 'ios' ? 'auo' : 'avn'}" data-tap="save">${p === 'ios' ? 'Готово' : 'Запазване'}</button></div>`});
+            top: `<div class="jf"><span class="lh kf" style="background:#cbd5e1">⟦user⟧</span>
+                <span class="gm">First name</span>${field('fname', 'Малко име', ctx)}<span class="gm">Mobile number</span>${field('cnum', 'Мобилен номер', ctx, 'tel')}
+                <button type="button" class="ac ${p === 'ios' ? 'ae' : 'aj'}" data-tap="save">${p === 'ios' ? 'Готово' : 'Запазване'}</button></div>`});
     }
     const contactCard = (p, ctx) => list(p, typed(ctx, 'fname') || 'Контакт', [
         {label: 'Мобилен', sub: typed(ctx, 'cnum')}, {id: 'favourite', label: p === 'ios' ? 'Добавяне в любими' : (ctx.fav ? '⟦star⟧ Любим' : '⟦star⟧ Добавяне в любими')},
@@ -1296,8 +1296,8 @@
         {screen: () => p === 'ios' ? home(p) : homeWith(p, [['contacts', 'Контакти', '#2563eb', ICON2.contacts]]), target: p === 'ios' ? 'phone' : 'contacts',
          say: p === 'ios' ? 'Когато запазите нечий номер, можете да му звъните по име. На iPhone контактите са в приложението <strong>Телефон</strong>. <strong>Докоснете Телефон.</strong>' : '<strong>Докоснете Контакти.</strong>'},
         {screen: () => p === 'ios'
-            ? app(p, 'Контакти', '<div class="bng"><span>Dave</span><span>Jean</span><span>Sarah</span></div>', {back: false, color: '#f2f2f7', right: '<button type="button" class="bai" data-tap="add" aria-label="Add contact">+</button>'})
-            : app(p, 'Контакти', '<div class="bng"><span>Dave</span><span>Jean</span><span>Sarah</span></div><button type="button" class="bni bdv" data-tap="add" aria-label="Create contact">+</button>', {back: false, color: '#fff'}),
+            ? app(p, 'Контакти', '<div class="fj"><span>Dave</span><span>Jean</span><span>Sarah</span></div>', {back: false, color: '#f2f2f7', right: '<button type="button" class="bi" data-tap="add" aria-label="Add contact">+</button>'})
+            : app(p, 'Контакти', '<div class="fj"><span>Dave</span><span>Jean</span><span>Sarah</span></div><button type="button" class="gt nx" data-tap="add" aria-label="Create contact">+</button>', {back: false, color: '#fff'}),
          target: 'add', say: p === 'ios' ? 'Това е списъкът ви с контакти. <strong>Докоснете +</strong> горе вдясно, за да добавите някого.' : 'Това е списъкът ви с контакти. <strong>Докоснете бутона +</strong>, за да добавите някого.'},
         {screen: c => contactForm(p, c), target: 'save', require: c => typed(c, 'fname').length > 0 && /\d{5,}/.test(typed(c, 'cnum').replace(/\s/g, '')),
          requireHint: 'Въведете малко име и тренировъчния номер 07700 900456, после докоснете ' + (p === 'ios' ? 'Готово.' : 'Запазване.'),
@@ -1311,20 +1311,20 @@
     ], {input: {}});
 
     function incoming(p) {
-        return `<div class="bak ${p}">${statusBar(p)}<div class="aza">${avatar('J', '#a78bfa')}<strong>Jean</strong><small>mobile</small></div>
-            <div class="baz"><button type="button" class="bbz" data-tap="decline" aria-label="Decline">${UI.hangup}</button><button type="button" class="bfy" data-tap="answer" aria-label="Answer">${UI.phone}</button></div>
-            <p class="bhr"><span>Decline</span><span>Answer</span></p>${homeIndicator(p)}</div>`;
+        return `<div class="as ${p}">${statusBar(p)}<div class="ax">${avatar('J', '#a78bfa')}<strong>Jean</strong><small>mobile</small></div>
+            <div class="ay"><button type="button" class="cq" data-tap="decline" aria-label="Decline">${UI.hangup}</button><button type="button" class="gd" data-tap="answer" aria-label="Answer">${UI.phone}</button></div>
+            <p class="dr"><span>Decline</span><span>Answer</span></p>${homeIndicator(p)}</div>`;
     }
     function inCall(p, ctx, who = 'Jean') {
-        return `<div class="bak ${p}">${statusBar(p)}<div class="aza">${avatar(who[0], '#a78bfa')}<strong>${who}</strong><small>${ctx.busy ? 'calling…' : '0:42'}</small></div>
-            <div class="brc"><button type="button" data-tap="mute">${UI.mic}<span>mute</span></button><button type="button" data-tap="keypad">${UI.keypad}<span>keypad</span></button>
+        return `<div class="as ${p}">${statusBar(p)}<div class="ax">${avatar(who[0], '#a78bfa')}<strong>${who}</strong><small>${ctx.busy ? 'calling…' : '0:42'}</small></div>
+            <div class="kg"><button type="button" data-tap="mute">${UI.mic}<span>mute</span></button><button type="button" data-tap="keypad">${UI.keypad}<span>keypad</span></button>
                 <button type="button" data-tap="speaker" class="${ctx.speaker ? 'on' : ''}">${UI.speaker}<span>speaker</span></button></div>
-            <div class="baz bka"><button type="button" class="bbz" data-tap="end" aria-label="End call">${UI.hangup}</button></div>${homeIndicator(p)}</div>`;
+            <div class="ay ja"><button type="button" class="cq" data-tap="end" aria-label="End call">${UI.hangup}</button></div>${homeIndicator(p)}</div>`;
     }
-    const recents = p => app(p, 'Скорошни', `<div class="awg">
-        <button type="button" class="aub biu" data-tap="call-dave"><strong>Dave</strong><small>mobile · missed</small><span>10:05</span></button>
-        <div class="aub"><strong>Jean</strong><small>mobile</small><span>09:41</span></div>
-        <div class="aub"><strong>01482 496000</strong><small>unknown</small><span>Yesterday</span></div></div>`, {back: false, color: '#f2f2f7'});
+    const recents = p => app(p, 'Скорошни', `<div class="ao">
+        <button type="button" class="af oi" data-tap="call-dave"><strong>Dave</strong><small>mobile · missed</small><span>10:05</span></button>
+        <div class="af"><strong>Jean</strong><small>mobile</small><span>09:41</span></div>
+        <div class="af"><strong>01482 496000</strong><small>unknown</small><span>Yesterday</span></div></div>`, {back: false, color: '#f2f2f7'});
 
     SCENARIOS['calls'] = (p) => withCtx([
         {screen: () => incoming(p), target: 'answer', say: 'Телефонът ви звъни: обажда се Jean. <strong>Докоснете зеления бутон, за да отговорите.</strong>' + (p === 'android' ? ' <em>При някои Android телефони вместо това плъзгате зеления бутон нагоре.</em>' : ' <em>Ако iPhone е заключен, вместо това плъзгате зеления бутон встрани.</em>'),
@@ -1342,19 +1342,19 @@
     ], {});
 
     function smsList(p) {
-        return app(p, 'Съобщения', `<div class="awg">
-            <button type="button" class="aub bbw" data-tap="open-dentist"><strong>Dentist</strong><small>Reminder: your appointment is on Tuesday at 10:30…</small><span>08:15</span></button>
-            <div class="aub"><strong>Jean</strong><small>See you Thursday!</small><span>Yesterday</span></div></div>`, {back: false, color: p === 'ios' ? '#f2f2f7' : '#fff'});
+        return app(p, 'Съобщения', `<div class="ao">
+            <button type="button" class="af dj" data-tap="open-dentist"><strong>Dentist</strong><small>Reminder: your appointment is on Tuesday at 10:30…</small><span>08:15</span></button>
+            <div class="af"><strong>Jean</strong><small>See you Thursday!</small><span>Yesterday</span></div></div>`, {back: false, color: p === 'ios' ? '#f2f2f7' : '#fff'});
     }
     function smsChat(p, ctx) {
-        const sent = ctx.replied ? `<div class="awc me bav"><span>${esc(ctx.reply || 'Y')}</span><small>08:20</small></div>` : '';
-        const old = ctx.deleted ? '' : `<button type="button" class="awc them bjc" data-hold="old-msg"><span>Последният ви преглед беше през март. Запишете се онлайн или ни се обадете.</span><small>преди 3 месеца</small></button>`;
-        return `<div class="aut bca ph-${p}">${statusBar(p)}
-            <div class="bcj">${p === 'ios' ? '<span class="azu">‹</span>' : '<span class="azu">←</span>'}<strong>Dentist</strong></div>
-            <div class="ayu">${old}<div class="awc them"><span>Reminder: your appointment is on Tuesday at 10:30. Reply Y to confirm.</span><small>08:15</small></div>${sent}</div>
-            <div class="azk">${field('reply', 'Текстово съобщение', ctx)}<button type="button" class="ayx" data-tap="send" aria-label="Send">${UI.send}</button></div>
-            ${ctx.menu ? `<div class="avt"><div class="avs"><button type="button" class="avp" data-tap="copy">Copy</button><button type="button" class="avp" data-tap="forward">Forward</button>
-                <button type="button" class="avp bbv" data-tap="delete">Delete</button></div></div>` : ''}
+        const sent = ctx.replied ? `<div class="al me gz"><span>${esc(ctx.reply || 'Y')}</span><small>08:20</small></div>` : '';
+        const old = ctx.deleted ? '' : `<button type="button" class="al them aag" data-hold="old-msg"><span>Последният ви преглед беше през март. Запишете се онлайн или ни се обадете.</span><small>преди 3 месеца</small></button>`;
+        return `<div class="ab cr ph-${p}">${statusBar(p)}
+            <div class="bz">${p === 'ios' ? '<span class="be">‹</span>' : '<span class="be">←</span>'}<strong>Dentist</strong></div>
+            <div class="ar">${old}<div class="al them"><span>Reminder: your appointment is on Tuesday at 10:30. Reply Y to confirm.</span><small>08:15</small></div>${sent}</div>
+            <div class="bl">${field('reply', 'Текстово съобщение', ctx)}<button type="button" class="bg" data-tap="send" aria-label="Send">${UI.send}</button></div>
+            ${ctx.menu ? `<div class="ak"><div class="ah"><button type="button" class="ag" data-tap="copy">Copy</button><button type="button" class="ag" data-tap="forward">Forward</button>
+                <button type="button" class="ag dh" data-tap="delete">Delete</button></div></div>` : ''}
             ${homeIndicator(p)}</div>`;
     }
 
@@ -1376,9 +1376,9 @@
 
     function batteryPage(p, ctx) {
         const saver = !!ctx.saver;
-        const apps = `<div class="bmq">${[['Facebook', 31], ['YouTube', 22], ['Карти', 15], ['WhatsApp', 9], ['Камера', 6]]
-            .map(([n, v]) => `<div><span>${n}</span><span class="bns"><span style="width:${v * 2.5}%"></span></span><span>${v}%</span></div>`).join('')}</div>`;
-        const head = `<div class="bnk"><span class="bmt${saver ? ' bwv' : ''}"><span style="width:23%"></span></span><strong>23%</strong></div>`;
+        const apps = `<div class="hb">${[['Facebook', 31], ['YouTube', 22], ['Карти', 15], ['WhatsApp', 9], ['Камера', 6]]
+            .map(([n, v]) => `<div><span>${n}</span><span class="je"><span style="width:${v * 2.5}%"></span></span><span>${v}%</span></div>`).join('')}</div>`;
+        const head = `<div class="hr"><span class="is${saver ? ' aar' : ''}"><span style="width:23%"></span></span><strong>23%</strong></div>`;
         return p === 'ios'
             ? list(p, 'Батерия', [{id: 'low-power', label: 'Режим на ниска мощност', toggle: saver, sub: 'Намалява дейността във фонов режим, докато можете да заредите напълно.'}, {caption: 'ИЗПОЛЗВАНЕ НА БАТЕРИЯТА ПО ПРИЛОЖЕНИЯ'}], {back: 'Настройки', top: head, bottom: apps})
             : list(p, 'Батерия', [{id: 'low-power', label: 'Икономия на батерията', toggle: saver, sub: 'Изключва някои функции, за да издържи батерията по-дълго.'}, {caption: 'Използване на батерията'}], {top: head, bottom: apps});
@@ -1399,12 +1399,12 @@
     // Course: Keeping your phone safe
     // ======================================================================================
     function recentsUnknown(p, ctx) {
-        const rows = ctx.blocked ? '' : `<div class="aub biu"><strong>07700 900842</strong><small>${p === 'ios' ? 'мобилен · 3 обаждания' : 'Подозиран спам · 3 обаждания'}</small>
-            <span>11:20</span><button type="button" class="cav" data-tap="info" aria-label="More info about 07700 900842">${UI.info}</button></div>`;
-        return app(p, 'Скорошни', `<div class="awg">${rows}<div class="aub"><strong>Jean</strong><small>мобилен</small><span>09:41</span></div>
-            <div class="aub"><strong>Dave</strong><small>мобилен</small><span>Вчера</span></div></div>`,
-            {back: false, color: p === 'ios' ? '#f2f2f7' : '#fff', right: p === 'android' ? '<button type="button" class="bai" data-tap="menu" aria-label="More options">⋮</button>' : '',
-             overlay: ctx.menuOpen ? '<div class="bbq"><span>Call history</span><button type="button" data-tap="phone-settings">Settings</button></div>' : ''});
+        const rows = ctx.blocked ? '' : `<div class="af oi"><strong>07700 900842</strong><small>${p === 'ios' ? 'мобилен · 3 обаждания' : 'Подозиран спам · 3 обаждания'}</small>
+            <span>11:20</span><button type="button" class="lq" data-tap="info" aria-label="More info about 07700 900842">${UI.info}</button></div>`;
+        return app(p, 'Скорошни', `<div class="ao">${rows}<div class="af"><strong>Jean</strong><small>мобилен</small><span>09:41</span></div>
+            <div class="af"><strong>Dave</strong><small>мобилен</small><span>Вчера</span></div></div>`,
+            {back: false, color: p === 'ios' ? '#f2f2f7' : '#fff', right: p === 'android' ? '<button type="button" class="bi" data-tap="menu" aria-label="More options">⋮</button>' : '',
+             overlay: ctx.menuOpen ? '<div class="cn"><span>Call history</span><button type="button" data-tap="phone-settings">Settings</button></div>' : ''});
     }
 
     SCENARIOS['block-calls'] = (p) => withCtx([
@@ -1440,23 +1440,23 @@
 
     function scamThread(p, ctx) {
         const SCAM = 'Royal Mail: пратката ви е задържана заради неплатена такса от £1.45. Платете сега, за да насрочите нова доставка: royalmail-redelivery-uk.com';
-        const toBox = ctx.forwarding ? `<div class="boe">До: ${field('fwdto', 'Номер', ctx, 'tel')}</div>` : '';
+        const toBox = ctx.forwarding ? `<div class="nj">До: ${field('fwdto', 'Номер', ctx, 'tel')}</div>` : '';
         const thread = ctx.forwarding
-            ? `<div class="awc me bav bxn"><span>${SCAM}</span></div>${ctx.sent7726 ? '<div class="awc them"><span>Благодарим ви. Моля, изпратете телефонния номер, от който е дошло измамното съобщение.</span><small>сега</small></div>' : ''}${ctx.sentNumber ? `<div class="awc me bav"><span>${esc(ctx.sentNumber)}</span></div><div class="awc them"><span>Благодарим ви, докладът ви е получен.</span></div>` : ''}`
-            : `<button type="button" class="awc them bjc" data-hold="scam-msg"><span>${SCAM}</span><small>10:12</small></button>`;
-        return `<div class="aut bca ph-${p}">${statusBar(p)}
-            <div class="bcj">${p === 'ios' ? '<span class="azu">‹</span>' : '<span class="azu">←</span>'}<strong>${ctx.forwarding ? (ctx.sent7726 ? '7726' : 'Ново съобщение') : '+44 7700 900911'}</strong></div>
-            ${toBox}<div class="ayu">${thread}</div>
-            ${ctx.sent7726 ? `<div class="azk">${field('reportnum', 'Текстово съобщение', ctx, 'tel')}<button type="button" class="ayx" data-tap="send2" aria-label="Send">${UI.send}</button></div>`
-                           : ctx.forwarding ? `<div class="azk"><span class="bfx"></span><button type="button" class="ayx" data-tap="send" aria-label="Send">${UI.send}</button></div>` : ''}
-            ${ctx.menu ? `<div class="avt"><div class="avs"><button type="button" class="avp" data-tap="copy">Copy</button>
-                <button type="button" class="avp" data-tap="forward">${p === 'ios' ? 'Още… после Препращане' : 'Препращане'}</button><button type="button" class="avp bbv" data-tap="delete">Delete</button></div></div>` : ''}
+            ? `<div class="al me gz abx"><span>${SCAM}</span></div>${ctx.sent7726 ? '<div class="al them"><span>Благодарим ви. Моля, изпратете телефонния номер, от който е дошло измамното съобщение.</span><small>сега</small></div>' : ''}${ctx.sentNumber ? `<div class="al me gz"><span>${esc(ctx.sentNumber)}</span></div><div class="al them"><span>Благодарим ви, докладът ви е получен.</span></div>` : ''}`
+            : `<button type="button" class="al them aag" data-hold="scam-msg"><span>${SCAM}</span><small>10:12</small></button>`;
+        return `<div class="ab cr ph-${p}">${statusBar(p)}
+            <div class="bz">${p === 'ios' ? '<span class="be">‹</span>' : '<span class="be">←</span>'}<strong>${ctx.forwarding ? (ctx.sent7726 ? '7726' : 'Ново съобщение') : '+44 7700 900911'}</strong></div>
+            ${toBox}<div class="ar">${thread}</div>
+            ${ctx.sent7726 ? `<div class="bl">${field('reportnum', 'Текстово съобщение', ctx, 'tel')}<button type="button" class="bg" data-tap="send2" aria-label="Send">${UI.send}</button></div>`
+                           : ctx.forwarding ? `<div class="bl"><span class="fd"></span><button type="button" class="bg" data-tap="send" aria-label="Send">${UI.send}</button></div>` : ''}
+            ${ctx.menu ? `<div class="ak"><div class="ah"><button type="button" class="ag" data-tap="copy">Copy</button>
+                <button type="button" class="ag" data-tap="forward">${p === 'ios' ? 'Още… после Препращане' : 'Препращане'}</button><button type="button" class="ag dh" data-tap="delete">Delete</button></div></div>` : ''}
             ${homeIndicator(p)}</div>`;
     }
 
     SCENARIOS['report-7726'] = (p) => withCtx([
         {screen: () => home(p), target: 'messages', say: 'Получихте измамно съобщение, което се представя за Royal Mail. Преди да го изтриете, докладвайте го, безплатно е. <strong>Отворете Съобщения.</strong>'},
-        {screen: () => app(p, 'Съобщения', '<div class="awg"><button type="button" class="aub bbw" data-tap="open-scam"><strong>+44 7700 900911</strong><small>Royal Mail: your parcel is on hold…</small><span>10:12</span></button></div>', {back: false, color: p === 'ios' ? '#f2f2f7' : '#fff'}),
+        {screen: () => app(p, 'Съобщения', '<div class="ao"><button type="button" class="af dj" data-tap="open-scam"><strong>+44 7700 900911</strong><small>Royal Mail: your parcel is on hold…</small><span>10:12</span></button></div>', {back: false, color: p === 'ios' ? '#f2f2f7' : '#fff'}),
          target: 'open-scam', say: '<strong>Докоснете съобщението</strong>, за да го отворите. Не докосвайте връзката в него!'},
         {screen: c => scamThread(p, c), target: 'scam-msg', action: c => { c.menu = true; },
          say: '<strong>Натиснете и задръжте съобщението</strong> (дръжте пръста си върху него), докато се появи меню. Не докосвайте връзката.', hint: 'Дръжте пръста си върху сивото облаче на съобщението секунда-две.'},
@@ -1480,50 +1480,50 @@
         {screen: c => settingsList(p, c), target: 'general', say: '<strong>Докоснете Общи.</strong>'},
         {screen: () => list(p, 'Общи', [{id: 'about', label: 'Информация'}, {id: 'software', label: 'Обновяване на софтуера', value: '1'}, {id: 'storage', label: 'Хранилище на iPhone'}], {back: 'Настройки'}), target: 'software', say: '<strong>Докоснете Обновяване на софтуера.</strong> Червената 1 значи, че има чакащо обновление.'},
         {screen: () => list(p, 'Обновяване на софтуера', [{id: 'auto', label: 'Автоматични обновления', value: 'Изкл.'}], {back: 'Общи',
-            bottom: '<div class="azs"><strong>Обновление на iOS</strong><p>Това обновление включва важни поправки за сигурността и се препоръчва за всички потребители.</p><button type="button" class="ato auo" data-tap="update-now">Обнови сега</button></div>'}),
+            bottom: '<div class="bd"><strong>Обновление на iOS</strong><p>Това обновление включва важни поправки за сигурността и се препоръчва за всички потребители.</p><button type="button" class="ac ae" data-tap="update-now">Обнови сега</button></div>'}),
          target: 'update-now', say: '<strong>Докоснете Обнови сега.</strong>', hints: {auto: 'Струва си да включите и автоматичните обновления след това. Първо докоснете Обнови сега.'}},
         {screen: c => codeScreen(p, c, 'Въведете код', ''), sequence: PRACTICE.map(d => 'k' + d), say: 'iPhone иска кода ви. <strong>Въведете тренировъчния код 4 7 1 9 3 6.</strong>', hint: 'Въведете 4 7 1 9 3 6.'},
-        {screen: c => list(p, 'Обновяване на софтуера', [], {back: 'Общи', bottom: `<div class="azs"><strong>${c.busy ? 'Изтегляне…' : 'Готово за инсталиране'}</strong><div class="bmi"><span class="${c.busy ? 'bje' : 'biy'}"></span></div>
-            ${c.busy ? '' : '<button type="button" class="ato auo" data-tap="install">Install Now</button>'}</div>`}),
+        {screen: c => list(p, 'Обновяване на софтуера', [], {back: 'Общи', bottom: `<div class="bd"><strong>${c.busy ? 'Изтегляне…' : 'Готово за инсталиране'}</strong><div class="js"><span class="${c.busy ? 'abn' : 'xf'}"></span></div>
+            ${c.busy ? '' : '<button type="button" class="ac ae" data-tap="install">Install Now</button>'}</div>`}),
          wait: 2400, target: 'install', say: 'Първо се изтегля, което може да отнеме няколко минути. После <strong>докоснете Инсталирай сега</strong>. Телефонът се рестартира, затова го направете, когато няма да ви трябва за 15 до 30 минути.'},
-        {screen: () => list(p, 'Обновяване на софтуера', [{id: 'auto', label: 'Автоматични обновления', value: 'Вкл.'}], {back: 'Общи', bottom: '<div class="azs"><strong>iPhone е обновен</strong></div>'}),
+        {screen: () => list(p, 'Обновяване на софтуера', [{id: 'auto', label: 'Автоматични обновления', value: 'Вкл.'}], {back: 'Общи', bottom: '<div class="bd"><strong>iPhone е обновен</strong></div>'}),
          question: {q: 'Струва ли си да включите автоматичните обновления?', options: [
             {t: 'Да, тогава се обновява през нощта, докато се зарежда', ok: true, why: 'Точно така. Настройки > Общи > Обновяване на софтуера > Автоматични обновления. Инсталира се през нощта, когато е на зарядно и на Wi-Fi.'},
             {t: 'Не, обновленията не са задължителни', why: 'Обновленията поправят пробойни в сигурността, които измамниците използват. Автоматичните обновления ви пазят, без да се налага да помните.'}]}},
-        {screen: () => list(p, 'Обновяване на софтуера', [], {bottom: '<div class="azs"><strong>iPhone е обновен ⟦check⟧</strong></div>'}), done: true, say: '<strong>Браво!</strong> Телефонът ви е обновен и защитен срещу най-новите проблеми.'},
+        {screen: () => list(p, 'Обновяване на софтуера', [], {bottom: '<div class="bd"><strong>iPhone е обновен ⟦check⟧</strong></div>'}), done: true, say: '<strong>Браво!</strong> Телефонът ви е обновен и защитен срещу най-новите проблеми.'},
     ] : [
         {screen: () => home(p), target: 'settings', say: 'Обновленията поправят проблеми със сигурността, затова са важни. Първо включете телефона на зарядно и се свържете с Wi-Fi. <strong>Докоснете Настройки.</strong>'},
         {screen: c => settingsList(p, c), target: 'system', say: 'Превъртете надолу и <strong>докоснете Система</strong>. <em>При Samsung е Обновяване на софтуера, близо до края.</em>'},
         {screen: () => list(p, 'Система', [{id: 'languages', label: 'Езици'}, {id: 'date', label: 'Дата и час'}, {id: 'software', label: 'Софтуерни обновления', sub: 'Има налично обновление'}]), target: 'software', say: '<strong>Докоснете Обновления на софтуера.</strong>'},
         {screen: () => list(p, 'Софтуерни обновления', [{id: 'system-update', label: 'Системно обновление', sub: 'Има налично обновление'}, {id: 'play-update', label: 'Системно обновление на Google Play'}]), target: 'system-update', say: '<strong>Докоснете Системно обновление.</strong>'},
-        {screen: () => list(p, 'Системно обновление', [], {bottom: '<div class="azs"><strong>Налично е системно обновление</strong><p>Включва важни поправки за сигурността.</p><button type="button" class="ato avn" data-tap="download">Изтегляне и инсталиране</button></div>'}),
+        {screen: () => list(p, 'Системно обновление', [], {bottom: '<div class="bd"><strong>Налично е системно обновление</strong><p>Включва важни поправки за сигурността.</p><button type="button" class="ac aj" data-tap="download">Изтегляне и инсталиране</button></div>'}),
          target: 'download', say: '<strong>Докоснете Изтегляне и инсталиране.</strong>'},
-        {screen: c => list(p, 'Системно обновление', [], {bottom: `<div class="azs"><strong>${c.busy ? 'Изтегляне и инсталиране…' : 'Рестартирайте, за да завършите'}</strong><div class="bmi"><span class="${c.busy ? 'bje' : 'biy'}"></span></div>
-            ${c.busy ? '' : '<button type="button" class="ato avn" data-tap="install">Restart now</button>'}</div>`}),
+        {screen: c => list(p, 'Системно обновление', [], {bottom: `<div class="bd"><strong>${c.busy ? 'Изтегляне и инсталиране…' : 'Рестартирайте, за да завършите'}</strong><div class="js"><span class="${c.busy ? 'abn' : 'xf'}"></span></div>
+            ${c.busy ? '' : '<button type="button" class="ac aj" data-tap="install">Restart now</button>'}</div>`}),
          wait: 2400, target: 'install', say: 'Изтегля се и се подготвя, което може да отнеме време. После <strong>докоснете Рестартиране сега</strong>. Телефонът се изключва и включва отново, което отнема няколко минути.'},
-        {screen: () => list(p, 'Системно обновление', [], {bottom: '<div class="azs"><strong>Системата ви е обновена</strong></div>'}),
+        {screen: () => list(p, 'Системно обновление', [], {bottom: '<div class="bd"><strong>Системата ви е обновена</strong></div>'}),
          question: {q: 'Телефонът ви не е получавал обновление от години. Какво може да значи това?', options: [
             {t: 'Може да е твърде стар, за да получава обновления за сигурност, и да е по-малко безопасен', ok: true, why: 'Да. По-старите телефони спират да получават обновления. Избягвайте банкирането през тях и помислете за подмяна, когато можете.'},
             {t: 'Работи отлично', why: 'Телефоните спират да получават обновления след няколко години, което оставя пробойните в сигурността неотстранени.'}]}},
-        {screen: () => list(p, 'Системно обновление', [], {bottom: '<div class="azs"><strong>Системата ви е обновена ⟦check⟧</strong></div>'}), done: true, say: '<strong>Браво!</strong> Телефонът ви е обновен и защитен срещу най-новите проблеми.'},
+        {screen: () => list(p, 'Системно обновление', [], {bottom: '<div class="bd"><strong>Системата ви е обновена ⟦check⟧</strong></div>'}), done: true, say: '<strong>Браво!</strong> Телефонът ви е обновен и защитен срещу най-новите проблеми.'},
     ], {});
 
     function medicalForm(p, ctx) {
-        const ec = ctx.ec ? '<div class="atv avo"><span>Sarah (дъщеря)</span><span class="bcc">07700 900333</span></div>' : '<button type="button" class="atv link" data-tap="add-ec">＋ add emergency contact</button>';
-        return list(p, p === 'ios' ? 'Medical ID' : 'Медицинска информация', [], {noBack: true, top: `<div class="cbu">
-            <label class="boy">Medical conditions</label>${field('conditions', 'напр. диабет тип 2', ctx)}
-            <label class="boy">Allergies &amp; reactions</label>${field('allergies', 'напр. пеницилин', ctx)}
-            <div class="bda">EMERGENCY CONTACTS</div><div class="ayf">${ec}</div>
-            ${p === 'ios' ? `<div class="ayf"><div class="atv avo"><span>Показване при заключен екран</span>${tog(true)}</div></div>` : ''}
-            <button type="button" class="ato ${p === 'ios' ? 'auo' : 'avn'}" data-tap="save">${p === 'ios' ? 'Готово' : 'Запазване'}</button></div>`,
-            overlay: ctx.picking ? `<div class="avt"><div class="avs"><p><strong>Изберете контакт</strong></p>
-                <button type="button" class="atv" data-tap="ec-sarah">Sarah</button><button type="button" class="atv" data-tap="ec-dave">Dave</button></div></div>` : ''});
+        const ec = ctx.ec ? '<div class="ad am"><span>Sarah (дъщеря)</span><span class="cu">07700 900333</span></div>' : '<button type="button" class="ad link" data-tap="add-ec">＋ add emergency contact</button>';
+        return list(p, p === 'ios' ? 'Medical ID' : 'Медицинска информация', [], {noBack: true, top: `<div class="ro">
+            <label class="il">Medical conditions</label>${field('conditions', 'напр. диабет тип 2', ctx)}
+            <label class="il">Allergies &amp; reactions</label>${field('allergies', 'напр. пеницилин', ctx)}
+            <div class="bn">EMERGENCY CONTACTS</div><div class="ap">${ec}</div>
+            ${p === 'ios' ? `<div class="ap"><div class="ad am"><span>Показване при заключен екран</span>${tog(true)}</div></div>` : ''}
+            <button type="button" class="ac ${p === 'ios' ? 'ae' : 'aj'}" data-tap="save">${p === 'ios' ? 'Готово' : 'Запазване'}</button></div>`,
+            overlay: ctx.picking ? `<div class="ak"><div class="ah"><p><strong>Изберете контакт</strong></p>
+                <button type="button" class="ad" data-tap="ec-sarah">Sarah</button><button type="button" class="ad" data-tap="ec-dave">Dave</button></div></div>` : ''});
     }
 
     SCENARIOS['medical-id'] = (p) => withCtx([
         ...(p === 'ios' ? [
             {screen: () => homeWith(p, [['health', 'Здраве', '#fff', ICON2.health]]), target: 'health', say: '<strong>Medical ID</strong> позволява на лекарите от бърза помощ да видят алергиите и спешния ви контакт, дори телефонът да е заключен. <strong>Отворете приложението Здраве.</strong>'},
-            {screen: () => app(p, 'Обобщение', '<p class="atu">Здравните ви данни се показват тук.</p>', {back: false, color: '#f2f2f7', right: '<button type="button" class="bai" data-tap="profile" aria-label="Your profile">⟦user⟧</button>'}),
+            {screen: () => app(p, 'Обобщение', '<p class="aa">Здравните ви данни се показват тук.</p>', {back: false, color: '#f2f2f7', right: '<button type="button" class="bi" data-tap="profile" aria-label="Your profile">⟦user⟧</button>'}),
              target: 'profile', say: '<strong>Докоснете снимката си</strong> горе вдясно.'},
             {screen: () => list(p, 'Margaret', [{id: 'details', label: 'Здравни данни'}, {id: 'medical', label: 'Medical ID'}], {back: 'Обобщение'}), target: 'medical', say: '<strong>Докоснете Medical ID.</strong>'},
         ] : [
@@ -1545,9 +1545,9 @@
     ], {input: {}});
 
     function findMap(p, ctx) {
-        return app(p, p === 'ios' ? 'Find My' : 'Find Hub', `<div class="bxp"><span class="bmu a"></span><span class="bmu b"></span><span class="map-pin">⟦smartphone⟧</span><span class="cee">Margaret's ${p === 'ios' ? 'iPhone' : 'phone'}</span></div>
-            <div class="cdz"><strong>Margaret's ${p === 'ios' ? 'iPhone' : 'phone'}</strong><small>Near Bridlington Promenade · 5 min ago</small>
-            <div class="cdy"><button type="button" data-tap="play-sound">${ctx.ringing ? '⟦bell-ring⟧ Възпроизвеждане на звук…' : '⟦volume-2⟧ Пускане на звук'}</button><button type="button" data-tap="directions">Directions</button>
+        return app(p, p === 'ios' ? 'Find My' : 'Find Hub', `<div class="abz"><span class="it a"></span><span class="it b"></span><span class="map-pin">⟦smartphone⟧</span><span class="qo">Margaret's ${p === 'ios' ? 'iPhone' : 'phone'}</span></div>
+            <div class="qi"><strong>Margaret's ${p === 'ios' ? 'iPhone' : 'phone'}</strong><small>Near Bridlington Promenade · 5 min ago</small>
+            <div class="qh"><button type="button" data-tap="play-sound">${ctx.ringing ? '⟦bell-ring⟧ Възпроизвеждане на звук…' : '⟦volume-2⟧ Пускане на звук'}</button><button type="button" data-tap="directions">Directions</button>
             <button type="button" data-tap="lost">${p === 'ios' ? 'Отбелязване като изгубен' : 'Защита на устройството'}</button></div></div>`, {back: false, color: '#fff'});
     }
 
@@ -1581,19 +1581,19 @@
     // ======================================================================================
     function cameraView(p, ctx, scene = 'garden') {
         const view = scene === 'qr'
-            ? `<div class="bnl bxw"><div class="brx"><strong>Безплатни съвети за техниката</strong>${UI.qr}<small>Сканирайте ме</small></div>
-                ${ctx.busy ? '' : `<button type="button" class="bvq" data-tap="qr-link">⟦globe⟧ jamesgartshore.co.uk</button>`}</div>`
-            : `<div class="bnl"><span class="buv">☀️</span><span class="brw">🌻🌷🌻</span></div>`;
-        return `<div class="bry">${statusBar(p)}${view}
-            <div class="bmy"><button type="button" class="bsj" data-tap="thumb" aria-label="Last photo">${ctx.taken ? '🌻' : ''}</button>
-            <button type="button" class="bjm" data-tap="shutter" aria-label="Take photo"></button><span class="cbn">${UI.flip}</span></div>${homeIndicator(p)}</div>`;
+            ? `<div class="hs aci"><div class="qe"><strong>Безплатни съвети за техниката</strong>${UI.qr}<small>Сканирайте ме</small></div>
+                ${ctx.busy ? '' : `<button type="button" class="yi" data-tap="qr-link">⟦globe⟧ jamesgartshore.co.uk</button>`}</div>`
+            : `<div class="hs"><span class="xn">☀️</span><span class="qd">🌻🌷🌻</span></div>`;
+        return `<div class="qf">${statusBar(p)}${view}
+            <div class="kj"><button type="button" class="sg" data-tap="thumb" aria-label="Last photo">${ctx.taken ? '🌻' : ''}</button>
+            <button type="button" class="dw" data-tap="shutter" aria-label="Take photo"></button><span class="rg">${UI.flip}</span></div>${homeIndicator(p)}</div>`;
     }
     function photoView(p, ctx) {
         const zoom = 1 + 0.5 * ((ctx.zoom || 0) + (ctx.pos || 0));
-        return `<div class="bsb">${statusBar(p)}<div class="bqm"><span style="transform:scale(${zoom})">🌻🌷🌻</span></div>
-            <div class="cch"><button type="button" data-tap="zoom-in" aria-label="Zoom in">${UI.plus}</button></div>
-            <div class="cag"><button type="button" data-tap="share" aria-label="Share">${UI.share}</button><button type="button" data-tap="favourite" aria-label="Favourite">${UI.heart}</button><button type="button" data-tap="delete" aria-label="Delete">${UI.bin}</button></div>
-            ${ctx.sheet === 'share' ? `<div class="avt"><div class="avs"><p><strong>Share with</strong></p><div class="bky">
+        return `<div class="qt">${statusBar(p)}<div class="yz"><span style="transform:scale(${zoom})">🌻🌷🌻</span></div>
+            <div class="uy"><button type="button" data-tap="zoom-in" aria-label="Zoom in">${UI.plus}</button></div>
+            <div class="wk"><button type="button" data-tap="share" aria-label="Share">${UI.share}</button><button type="button" data-tap="favourite" aria-label="Favourite">${UI.heart}</button><button type="button" data-tap="delete" aria-label="Delete">${UI.bin}</button></div>
+            ${ctx.sheet === 'share' ? `<div class="ak"><div class="ah"><p><strong>Share with</strong></p><div class="fr">
                 <button type="button" data-tap="share-messages"><span style="background:#22c55e">⟦message-circle⟧</span>Messages</button><button type="button" data-tap="share-mail"><span style="background:#3b82f6">⟦mail⟧</span>Mail</button>
                 <button type="button" data-tap="share-other"><span style="background:#94a3b8">⋯</span>More</button></div></div></div>` : ''}
             ${ctx.sheet === 'delete' ? dialog(p, 'Да изтриете ли тази снимка?', p === 'ios' ? 'Ще се пази в „Наскоро изтрити“ 30 дни.' : 'Ще бъде преместена в кошчето за известно време, преди да изчезне.', [['cancel', 'Отказ'], ['confirm-delete', 'Изтриване']]) : ''}
@@ -1611,10 +1611,10 @@
          say: 'Изберете как да я изпратите: Съобщения, имейл, WhatsApp и т.н. <strong>Докоснете Съобщения.</strong> (После бихте избрали на кого да я изпратите.)'},
         {screen: c => photoView(p, c), target: 'delete', action: c => { c.sheet = 'delete'; }, say: 'Изпратена! Сега, ако направите снимка, която не искате, <strong>докоснете кошчето</strong> ⟦trash-2⟧, за да я изтриете.'},
         {screen: c => photoView(p, c), target: 'confirm-delete', action: c => { c.sheet = null; }, say: 'Първо телефонът проверява. <strong>Докоснете Изтриване.</strong>'},
-        {screen: () => app(p, 'Снимки', '<p class="atu">Още няма снимки.</p>', {back: false, color: '#fff'}), question: {q: 'Изтрили сте снимка по погрешка! Какво можете да направите?', options: [
+        {screen: () => app(p, 'Снимки', '<p class="aa">Още няма снимки.</p>', {back: false, color: '#fff'}), question: {q: 'Изтрили сте снимка по погрешка! Какво можете да направите?', options: [
             {t: p === 'ios' ? 'Поглеждам в Албуми > Наскоро изтрити и я възстановявам' : 'Поглеждам в Кошчето (Библиотека > Кошче) и я възстановявам', ok: true, why: 'Да. Изтритите снимки се пазят известно време, обикновено около месец, така че можете да ги върнете.'},
             {t: 'Нищо, изчезнала е завинаги', why: 'Не се безпокойте! Пази се в „Наскоро изтрити“ (iPhone) или в Кошчето (Android) за известно време.'}]}},
-        {screen: () => app(p, 'Снимки', '<p class="atu">Всичко е готово.</p>', {back: false, color: '#fff'}), done: true, say: '<strong>Браво!</strong> Можете да правите снимки, да ги увеличавате, да ги споделяте и да ги изтривате.'},
+        {screen: () => app(p, 'Снимки', '<p class="aa">Всичко е готово.</p>', {back: false, color: '#fff'}), done: true, say: '<strong>Браво!</strong> Можете да правите снимки, да ги увеличавате, да ги споделяте и да ги изтривате.'},
     ], {});
 
     SCENARIOS['video-call'] = (p) => {
@@ -1622,19 +1622,19 @@
         return withCtx([
             {screen: () => homeWith(p, [['vcall', appName, p === 'ios' ? '#22c55e' : '#0ea5e9', ICON2.video]]), target: 'vcall',
              say: p === 'ios' ? 'Ако и близките ви имат iPhone, <strong>FaceTime</strong> прави безплатни видеообаждания. <strong>Докоснете FaceTime.</strong>' : '<strong>Google Meet</strong> прави безплатни видеообаждания от Android, а и към iPhone. <strong>Докоснете Google Meet.</strong>'},
-            {screen: () => app(p, appName, `<button type="button" class="ato ${p === 'ios' ? 'avn' : 'auo'}" data-tap="new-call">${p === 'ios' ? 'Нов FaceTime' : 'Ново'}</button><p class="atu">Скорошните обаждания се показват тук.</p>`, {back: false, color: '#fff'}),
+            {screen: () => app(p, appName, `<button type="button" class="ac ${p === 'ios' ? 'aj' : 'ae'}" data-tap="new-call">${p === 'ios' ? 'Нов FaceTime' : 'Ново'}</button><p class="aa">Скорошните обаждания се показват тук.</p>`, {back: false, color: '#fff'}),
              target: 'new-call', say: `<strong>Tap ${p === 'ios' ? 'Нов FaceTime' : 'Ново'}.</strong>`},
-            {screen: c => app(p, p === 'ios' ? 'Нов FaceTime' : 'Обаждане', `<div class="boe">To: ${field('callto', 'Име или номер', c)}</div>
-                <button type="button" class="ato ${p === 'ios' ? 'avn' : 'auo'}" data-tap="video-start">⟦video⟧ ${p === 'ios' ? 'FaceTime' : 'Видеообаждане'}</button>`, {color: '#fff'}),
+            {screen: c => app(p, p === 'ios' ? 'Нов FaceTime' : 'Обаждане', `<div class="nj">To: ${field('callto', 'Име или номер', c)}</div>
+                <button type="button" class="ac ${p === 'ios' ? 'aj' : 'ae'}" data-tap="video-start">⟦video⟧ ${p === 'ios' ? 'FaceTime' : 'Видеообаждане'}</button>`, {color: '#fff'}),
              target: 'video-start', require: c => typed(c, 'callto').toLowerCase().startsWith('sar'), requireHint: 'Първо напишете Sarah в полето „До“.',
              say: 'Въведете името на човек от контактите си. <strong>Напишете Sarah</strong>, после <strong>докоснете бутона за видео</strong>.'},
             {screen: c => waCall(p, c), wait: 2000, target: 'flip', action: c => { c.flipped = true; },
              say: 'Звъни и Sarah вдига. За да ѝ покажете градината, <strong>докоснете бутона за обръщане</strong> ⟦switch-camera⟧, за да ползвате камерата отзад.', hint: 'Изчакайте Sarah да вдигне, после докоснете ⟦switch-camera⟧.'},
             {screen: c => waCall(p, c), target: 'end', say: 'Когато приключите, <strong>докоснете червения бутон</strong>, за да затворите.'},
-            {screen: () => app(p, appName, '<p class="atu">Sarah · Видео · 3 мин</p>', {back: false, color: '#fff'}), question: {q: 'Приятелят ви има Android телефон, а вие iPhone. Можете ли пак да правите видеообаждане?', options: [
+            {screen: () => app(p, appName, '<p class="aa">Sarah · Видео · 3 мин</p>', {back: false, color: '#fff'}), question: {q: 'Приятелят ви има Android телефон, а вие iPhone. Можете ли пак да правите видеообаждане?', options: [
                 {t: 'Да, с WhatsApp или Google Meet, които работят и на двата', ok: true, why: 'Точно така. FaceTime е главно от iPhone към iPhone. WhatsApp и Google Meet работят и на двата вида.'},
                 {t: 'Не, никога', why: 'Можете: WhatsApp и Google Meet работят на двата вида телефони.'}]}},
-            {screen: () => app(p, appName, '<p class="atu">Всичко е готово.</p>', {back: false, color: '#fff'}), done: true, say: '<strong>Браво!</strong> Направихте видеообаждане и показахте гледката от задната камера.'},
+            {screen: () => app(p, appName, '<p class="aa">Всичко е готово.</p>', {back: false, color: '#fff'}), done: true, say: '<strong>Браво!</strong> Направихте видеообаждане и показахте гледката от задната камера.'},
         ], {input: {}});
     };
 
@@ -1644,30 +1644,30 @@
          say: 'Насочете камерата към кода и стойте неподвижно за момент. <strong>Връзка се появява на екрана</strong>: проверете дали изглежда като от кого очаквате, после <strong>докоснете я</strong>.',
          hints: {shutter: 'Не е нужно да правите снимка: просто насочете и изчакайте връзката да се появи, после докоснете връзката.'},
          hint: p === 'android' ? 'Изчакайте връзката да се появи, после я докоснете. Ако не се появи нищо, опитайте Google Lens.' : 'Изчакайте връзката да се появи, после я докоснете.'},
-        {screen: () => app(p, 'jamesgartshore.co.uk', '<div class="bpm"><h3>Безплатни съвети за техниката</h3><p>Съвети на разбираем език за телефони, компютри и безопасност в интернет.</p></div>', {color: '#f8fafc'}),
+        {screen: () => app(p, 'jamesgartshore.co.uk', '<div class="ke"><h3>Безплатни съвети за техниката</h3><p>Съвети на разбираем език за телефони, компютри и безопасност в интернет.</p></div>', {color: '#f8fafc'}),
          question: {q: 'Виждате стикер с QR код на машина за плащане на паркинг. Кой е най-безопасният начин да платите?', options: [
             {t: 'Ползвам официалното приложение на паркинга или самата машина, не залепен QR код', ok: true, why: 'Да. Измамниците лепят фалшиви QR кодове върху истинските, за да откраднат данни от карти. Проверете дали е стикер и ползвайте официалното приложение или табела.'},
             {t: 'Сканирам и плащам, по-бързо е', why: 'Фалшивите QR стикери по машините на паркингите са позната измама. Ползвайте официалното приложение или самата машина.'}]}},
-        {screen: () => app(p, 'jamesgartshore.co.uk', '<div class="bpm"><h3>Безплатни съвети за техниката</h3></div>', {color: '#f8fafc'}), done: true, say: '<strong>Браво!</strong> Можете да сканирате QR кодове с камерата си и знаете да проверявате първо връзката.'},
+        {screen: () => app(p, 'jamesgartshore.co.uk', '<div class="ke"><h3>Безплатни съвети за техниката</h3></div>', {color: '#f8fafc'}), done: true, say: '<strong>Браво!</strong> Можете да сканирате QR кодове с камерата си и знаете да проверявате първо връзката.'},
     ], {});
 
     function inbox(p, ctx) {
         const mails = [['sarah', 'Sarah', 'Снимки от неделя 📷', 'Здравей, мамо, ето снимките от обяда…'],
                        ['tv', 'TV Licensing', 'Лицензът ви е С ИЗТЕКЪЛ СРОК', 'Действайте сега, за да избегнете съдебно преследване. Обновете плащането си…'],
                        ['library', 'Bridlington Library', 'Книгите ви трябва да се върнат', 'Заглавията ви трябва да се върнат в петък.']].filter(m => !(ctx.junked && m[0] === 'tv'));
-        return app(p, p === 'ios' ? 'Входящи' : 'Основни', `<div class="awg">${mails.map(([id, from, subj, prev]) =>
-            `<button type="button" class="aub${ctx.read && ctx.read.includes(id) ? '' : ' bbw'}" data-tap="mail-${id}"><strong>${from}</strong><small><b>${subj}</b> ${prev}</small></button>`).join('')}</div>`,
+        return app(p, p === 'ios' ? 'Входящи' : 'Основни', `<div class="ao">${mails.map(([id, from, subj, prev]) =>
+            `<button type="button" class="af${ctx.read && ctx.read.includes(id) ? '' : ' dj'}" data-tap="mail-${id}"><strong>${from}</strong><small><b>${subj}</b> ${prev}</small></button>`).join('')}</div>`,
             {back: false, color: '#fff'});
     }
     function mailView(p, ctx, which) {
         if (which === 'sarah') {
             return app(p, '', `<div class="mail"><p><strong>Sarah</strong> · до мен</p><h3>Снимки от неделя 📷</h3><p>Здравей, мамо, ето снимките от обяда. Прекрасно беше да се видим! x</p>
-                <div class="bub">⟦image⟧ lunch.jpg</div>${ctx.replying ? `${field('mailreply', 'Напишете отговора си…', ctx)}<button type="button" class="ato auo" data-tap="send">Send</button>`
-                : '<button type="button" class="avp" data-tap="reply">↩ Reply</button>'}</div>`, {color: '#fff'});
+                <div class="vt">⟦image⟧ lunch.jpg</div>${ctx.replying ? `${field('mailreply', 'Напишете отговора си…', ctx)}<button type="button" class="ac ae" data-tap="send">Send</button>`
+                : '<button type="button" class="ag" data-tap="reply">↩ Reply</button>'}</div>`, {color: '#fff'});
         }
-        return app(p, '', `<div class="mail"><button type="button" class="bss" data-tap="sender"><strong>TV Licensing</strong> ${ctx.showSender ? '&lt;tvlicensing.renewals@outlook-mail.com&gt;' : '›'}</button>
+        return app(p, '', `<div class="mail"><button type="button" class="sq" data-tap="sender"><strong>TV Licensing</strong> ${ctx.showSender ? '&lt;tvlicensing.renewals@outlook-mail.com&gt;' : '›'}</button>
             <h3>Лицензът ви е С ИЗТЕКЪЛ СРОК</h3><p>Действайте сега, за да избегнете съдебно преследване. Обновете данните за плащане в рамките на 24 часа: <u>tv-licence-renew-uk.com</u></p>
-            ${ctx.showSender ? `<button type="button" class="ato bom" data-tap="junk">${p === 'ios' ? 'Преместване в спам' : '⋮ Докладване на фишинг'}</button>` : ''}</div>`, {color: '#fff'});
+            ${ctx.showSender ? `<button type="button" class="ac he" data-tap="junk">${p === 'ios' ? 'Преместване в спам' : '⋮ Докладване на фишинг'}</button>` : ''}</div>`, {color: '#fff'});
     }
 
     SCENARIOS['email'] = (p) => withCtx([
@@ -1676,7 +1676,7 @@
         {screen: c => mailView(p, c, 'sarah'), target: 'reply', action: c => { c.replying = true; }, say: 'За да отговорите, <strong>докоснете Отговор</strong> ↩.'},
         {screen: c => mailView(p, c, 'sarah'), target: 'send', require: c => typed(c, 'mailreply').length > 0, requireHint: 'Първо напишете кратък отговор, после докоснете Изпрати.',
          action: c => { c.replying = false; c.read = ['sarah']; }, say: '<strong>Напишете кратък отговор</strong> (например „Благодаря, прекрасни са!“) и <strong>докоснете Изпрати</strong>.'},
-        {screen: () => app(p, '', '<p class="atu">Изпратено ⟦check⟧</p><button type="button" class="avp" data-tap="back">‹ Назад към входящите</button>', {color: '#fff'}), target: 'back', say: '<strong>Докоснете Назад</strong>, за да се върнете във входящата си поща.'},
+        {screen: () => app(p, '', '<p class="aa">Изпратено ⟦check⟧</p><button type="button" class="ag" data-tap="back">‹ Назад към входящите</button>', {color: '#fff'}), target: 'back', say: '<strong>Докоснете Назад</strong>, за да се върнете във входящата си поща.'},
         {screen: c => inbox(p, c), target: 'mail-tv', say: 'Има тревожен имейл от „TV Licensing“. <strong>Отворете го</strong>, но не докосвайте нищо в него.'},
         {screen: c => mailView(p, c, 'tv'), target: 'sender', action: c => { c.showSender = true; },
          say: 'Измамните имейли често ползват истинско име, но фалшив адрес. <strong>Докоснете името на подателя</strong>, за да видите истинския имейл адрес.',
@@ -1694,9 +1694,9 @@
         const rows = [{id: 'fake1', name: 'NHS Appointment Booker', dev: 'HealthApps Ltd', ad: true, rating: '3.2', bg: '#38bdf8'},
                       {id: 'real', name: 'NHS App', dev: 'NHS England', rating: '4.8', bg: '#005EB8'},
                       {id: 'fake2', name: 'My NHS Records Free', dev: 'QuickDev Apps', rating: '2.9', bg: '#60a5fa'}];
-        return `<div class="aut ph-${p}">${statusBar(p)}<div class="bhp ars">${ICON.search}<span>nhs app</span></div>
-            <div class="bft">${rows.map(r => `<div class="bcd">${appIcon(r.bg, ICON2.heart)}<div class="bbu"><strong>${r.name}</strong><span>${r.dev}${r.ad ? ' <em class="big">Ad</em>' : ''}</span><span class="bjx">${r.rating} ⟦star⟧</span></div>
-            <button type="button" class="bar" data-tap="${r.id}-get">${btn}</button></div>`).join('')}</div></div>`;
+        return `<div class="ab ph-${p}">${statusBar(p)}<div class="cf aun">${ICON.search}<span>nhs app</span></div>
+            <div class="da">${rows.map(r => `<div class="dm">${appIcon(r.bg, ICON2.heart)}<div class="co"><strong>${r.name}</strong><span>${r.dev}${r.ad ? ' <em class="kr">Ad</em>' : ''}</span><span class="gy">${r.rating} ⟦star⟧</span></div>
+            <button type="button" class="cp" data-tap="${r.id}-get">${btn}</button></div>`).join('')}</div></div>`;
     }
 
     SCENARIOS['apps-safely'] = (p) => withCtx([
@@ -1724,27 +1724,27 @@
 
     function nhsScreen(p, ctx, page) {
         if (page === 'login') {
-            return app(p, 'NHS App', `<div class="boz"><p>Добре дошли отново.</p>
-                <button type="button" class="ato auo" data-tap="faceid">${p === 'ios' ? 'Вход с Face ID' : 'Вход с пръстов отпечатък'}</button>
-                <button type="button" class="avp" data-tap="password">Вход с имейл и парола</button></div>`, {back: false, color: NHS});
+            return app(p, 'NHS App', `<div class="im"><p>Добре дошли отново.</p>
+                <button type="button" class="ac ae" data-tap="faceid">${p === 'ios' ? 'Вход с Face ID' : 'Вход с пръстов отпечатък'}</button>
+                <button type="button" class="ag" data-tap="password">Вход с имейл и парола</button></div>`, {back: false, color: NHS});
         }
         if (page === 'home') {
             const tiles = [['prescriptions', '⟦pill⟧', 'Рецепти'], ['appointments', '⟦calendar⟧', 'Прегледи'], ['records', '⟦clipboard-list⟧', 'Вашето здраве'], ['messages', '⟦mail⟧', 'Съобщения']];
-            return app(p, 'NHS App', `<p class="atu">Good morning, Margaret</p><div class="bpq">${tiles.map(([id, ic, t]) => `<button type="button" data-tap="${id}"><span>${ic}</span>${t}</button>`).join('')}</div>`, {back: false, color: NHS});
+            return app(p, 'NHS App', `<p class="aa">Good morning, Margaret</p><div class="zm">${tiles.map(([id, ic, t]) => `<button type="button" data-tap="${id}"><span>${ic}</span>${t}</button>`).join('')}</div>`, {back: false, color: NHS});
         }
         if (page === 'prescriptions') {
-            return app(p, 'Рецепти', '<div class="awg"><button type="button" class="aub" data-tap="order"><strong>Поръчка на повторна рецепта</strong><small>Изберете лекарства, които вече са ви изписани</small></button><div class="aub"><strong>Вижте поръчките си</strong></div></div>', {color: NHS});
+            return app(p, 'Рецепти', '<div class="ao"><button type="button" class="af" data-tap="order"><strong>Поръчка на повторна рецепта</strong><small>Изберете лекарства, които вече са ви изписани</small></button><div class="af"><strong>Вижте поръчките си</strong></div></div>', {color: NHS});
         }
         if (page === 'choose') {
             const meds = [['med-1', 'Амлодипин таблетки 5 mg'], ['med-2', 'Аторвастатин таблетки 20 mg']];
-            return app(p, 'Изберете лекарства', `<div class="awg">${meds.map(([id, name]) => `<button type="button" class="aub check${(ctx.meds || []).includes(id) ? ' on' : ''}" data-tap="${id}"><span class="auy">${(ctx.meds || []).includes(id) ? '⟦check⟧' : ''}</span><strong>${name}</strong></button>`).join('')}</div>
-                <button type="button" class="ato auo" data-tap="continue">Continue</button>`, {color: NHS});
+            return app(p, 'Изберете лекарства', `<div class="ao">${meds.map(([id, name]) => `<button type="button" class="af check${(ctx.meds || []).includes(id) ? ' on' : ''}" data-tap="${id}"><span class="bfd">${(ctx.meds || []).includes(id) ? '⟦check⟧' : ''}</span><strong>${name}</strong></button>`).join('')}</div>
+                <button type="button" class="ac ae" data-tap="continue">Continue</button>`, {color: NHS});
         }
         if (page === 'confirm') {
-            return app(p, 'Потвърдете поръчката си', `<p class="atu">Амлодипин таблетки 5 mg<br>Вземане от: Вашата определена аптека</p><button type="button" class="ato auo" data-tap="confirm">Потвърждаване и поръчка</button>`, {color: NHS});
+            return app(p, 'Потвърдете поръчката си', `<p class="aa">Амлодипин таблетки 5 mg<br>Вземане от: Вашата определена аптека</p><button type="button" class="ac ae" data-tap="confirm">Потвърждаване и поръчка</button>`, {color: NHS});
         }
-        if (page === 'sent') return app(p, 'Поръчката е изпратена', '<p class="atu">⟦check⟧ Заявката ви за рецепта е изпратена до личния ви лекар. Обикновено отнема 2 до 3 работни дни.</p><button type="button" class="avp" data-tap="home">Към началото</button>', {color: NHS});
-        return app(p, 'Прегледи', '<div class="awg"><div class="aub"><strong>Преглед при личния лекар</strong><small>Във вторник в 10:30 · Кабинетът на личния ви лекар</small></div></div>', {color: NHS});
+        if (page === 'sent') return app(p, 'Поръчката е изпратена', '<p class="aa">⟦check⟧ Заявката ви за рецепта е изпратена до личния ви лекар. Обикновено отнема 2 до 3 работни дни.</p><button type="button" class="ag" data-tap="home">Към началото</button>', {color: NHS});
+        return app(p, 'Прегледи', '<div class="ao"><div class="af"><strong>Преглед при личния лекар</strong><small>Във вторник в 10:30 · Кабинетът на личния ви лекар</small></div></div>', {color: NHS});
     }
 
     SCENARIOS['nhs-app'] = (p) => withCtx([
@@ -1779,15 +1779,15 @@
 
     const BANK = '#0f766e';
     function bankScreen(p, ctx, page) {
-        if (page === 'login') return app(p, 'Practice Bank', `<div class="boz"><p>Log in</p><button type="button" class="ato avn" data-tap="faceid">${p === 'ios' ? 'Вход с Face ID' : 'Вход с пръстов отпечатък'}</button></div>`, {back: false, color: BANK});
-        if (page === 'accounts') return app(p, 'Вашите сметки', '<button type="button" class="bpd" data-tap="current"><span>Current account</span><strong>£1,284.50</strong></button><div class="bpd"><span>Savings</span><strong>£3,020.00</strong></div>', {back: false, color: BANK});
+        if (page === 'login') return app(p, 'Practice Bank', `<div class="im"><p>Log in</p><button type="button" class="ac aj" data-tap="faceid">${p === 'ios' ? 'Вход с Face ID' : 'Вход с пръстов отпечатък'}</button></div>`, {back: false, color: BANK});
+        if (page === 'accounts') return app(p, 'Вашите сметки', '<button type="button" class="jt" data-tap="current"><span>Current account</span><strong>£1,284.50</strong></button><div class="jt"><span>Savings</span><strong>£3,020.00</strong></div>', {back: false, color: BANK});
         if (page === 'txns') {
             const t = [['txn-tesco', 'Tesco Stores', '−£42.18', 'Днес'], ['txn-gift', 'GIFTCARDS-ONLINE.COM', '−£249.00', 'Днес'], ['txn-pension', 'State Pension', '+£921.60', 'Вчера'], ['txn-water', 'Yorkshire Water DD', '−£38.00', 'Пон']];
-            return app(p, 'Разплащателна сметка', `<p class="atu">Balance <strong>£1,284.50</strong></p><div class="awg">${t.map(([id, n, a, d]) => `<button type="button" class="aub" data-tap="${id}"><strong>${n}</strong><small>${d}</small><span class="${a[0] === '+' ? 'bxv' : ''}">${a}</span></button>`).join('')}</div>`, {color: BANK});
+            return app(p, 'Разплащателна сметка', `<p class="aa">Balance <strong>£1,284.50</strong></p><div class="ao">${t.map(([id, n, a, d]) => `<button type="button" class="af" data-tap="${id}"><strong>${n}</strong><small>${d}</small><span class="${a[0] === '+' ? 'ach' : ''}">${a}</span></button>`).join('')}</div>`, {color: BANK});
         }
-        if (page === 'gift') return app(p, 'Плащане', `<div class="cdk"><span class="bsa">−£249.00</span><strong>GIFTCARDS-ONLINE.COM</strong><small>Днес, 03:12 · Карта с краища на 4421</small></div>
-            <div class="awg"><button type="button" class="aub" data-tap="freeze"><strong>⟦snowflake⟧ Блокиране на картата</strong><small>${ctx.frozen ? 'Картата е блокирана ⟦check⟧' : 'Спрете плащанията веднага'}</small>${tog(!!ctx.frozen)}</button>
-            <button type="button" class="aub" data-tap="report"><strong>Докладване на това плащане</strong><small>Не го разпознавате? Кажете ни</small></button></div>`, {color: BANK});
+        if (page === 'gift') return app(p, 'Плащане', `<div class="om"><span class="qp">−£249.00</span><strong>GIFTCARDS-ONLINE.COM</strong><small>Днес, 03:12 · Карта с краища на 4421</small></div>
+            <div class="ao"><button type="button" class="af" data-tap="freeze"><strong>⟦snowflake⟧ Блокиране на картата</strong><small>${ctx.frozen ? 'Картата е блокирана ⟦check⟧' : 'Спрете плащанията веднага'}</small>${tog(!!ctx.frozen)}</button>
+            <button type="button" class="af" data-tap="report"><strong>Докладване на това плащане</strong><small>Не го разпознавате? Кажете ни</small></button></div>`, {color: BANK});
         return '';
     }
 
@@ -1810,17 +1810,17 @@
 
     function walletScreen(p, ctx, page) {
         const color = '#111827';
-        const card = `<div class="bhv${ctx.added ? '' : ' bws'}"><strong>Practice Bank</strong><span>•••• 4421</span><small>ДЕБИТНА</small></div>`;
-        if (page === 'empty') return app(p, p === 'ios' ? 'Портфейл' : 'Google Wallet', `<p class="atu">Добавете карта, за да плащате в магазините с телефона си.</p><button type="button" class="ato auo" data-tap="add">${p === 'ios' ? '＋ Добавяне на карта' : '＋ Добавяне в Портфейл'}</button>`, {back: false, color});
-        if (page === 'scan') return app(p, 'Добавяне на карта', `<div class="cct">${ctx.busy ? '<span class="btd"></span>' : ''}${card}</div>
-            <p class="atu">${ctx.busy ? 'Дръжте картата си в рамката…' : 'Картата е намерена ⟦check⟧'}</p>${ctx.busy ? '' : '<button type="button" class="ato auo" data-tap="next">Next</button>'}`, {color});
-        if (page === 'verify') return app(p, 'Потвърждаване на картата', `<p class="atu">Банката ви трябва да провери, че сте вие. Изберете как да получите код:</p><div class="awg">
-            <button type="button" class="aub" data-tap="verify-text"><strong>Текстово съобщение</strong><small>на ••••• •••123</small></button><button type="button" class="aub" data-tap="verify-call"><strong>Обадете се на банката си</strong></button></div>`, {color});
-        if (page === 'code') return app(p, 'Въведете код', `<div class="bde avo"><strong>Съобщения · сега</strong><span>Practice Bank: вашият код за Портфейл е 529173. Никога не го споделяйте.</span></div>
-            <div class="bie">${[...'529173'].map((d, n) => `<span>${n < (ctx.pos || 0) ? d : ''}</span>`).join('')}</div>${keypad(p)}`, {color});
-        if (page === 'ready') return app(p, p === 'ios' ? 'Портфейл' : 'Google Wallet', `${card}<p class="atu">⟦check⟧ Картата ви е готова за ползване.</p>`, {back: false, color});
-        return `<div class="bzi">${statusBar(p)}${card}<p class="cew">${ctx.busy ? (p === 'ios' ? 'Доближете до четеца…' : 'Доближете до четеца…') : '⟦check⟧ Готово'}</p>
-            <div class="bjz">⟦credit-card⟧ £4.20</div>${p === 'ios' ? `<button type="button" class="bli bqt" data-tap="side" aria-label="Side button">${UI.power}</button>` : ''}${homeIndicator(p)}</div>`;
+        const card = `<div class="fk${ctx.added ? '' : ' aao'}"><strong>Practice Bank</strong><span>•••• 4421</span><small>ДЕБИТНА</small></div>`;
+        if (page === 'empty') return app(p, p === 'ios' ? 'Портфейл' : 'Google Wallet', `<p class="aa">Добавете карта, за да плащате в магазините с телефона си.</p><button type="button" class="ac ae" data-tap="add">${p === 'ios' ? '＋ Добавяне на карта' : '＋ Добавяне в Портфейл'}</button>`, {back: false, color});
+        if (page === 'scan') return app(p, 'Добавяне на карта', `<div class="iz">${ctx.busy ? '<span class="td"></span>' : ''}${card}</div>
+            <p class="aa">${ctx.busy ? 'Дръжте картата си в рамката…' : 'Картата е намерена ⟦check⟧'}</p>${ctx.busy ? '' : '<button type="button" class="ac ae" data-tap="next">Next</button>'}`, {color});
+        if (page === 'verify') return app(p, 'Потвърждаване на картата', `<p class="aa">Банката ви трябва да провери, че сте вие. Изберете как да получите код:</p><div class="ao">
+            <button type="button" class="af" data-tap="verify-text"><strong>Текстово съобщение</strong><small>на ••••• •••123</small></button><button type="button" class="af" data-tap="verify-call"><strong>Обадете се на банката си</strong></button></div>`, {color});
+        if (page === 'code') return app(p, 'Въведете код', `<div class="cx am"><strong>Съобщения · сега</strong><span>Practice Bank: вашият код за Портфейл е 529173. Никога не го споделяйте.</span></div>
+            <div class="gp">${[...'529173'].map((d, n) => `<span>${n < (ctx.pos || 0) ? d : ''}</span>`).join('')}</div>${keypad(p)}`, {color});
+        if (page === 'ready') return app(p, p === 'ios' ? 'Портфейл' : 'Google Wallet', `${card}<p class="aa">⟦check⟧ Картата ви е готова за ползване.</p>`, {back: false, color});
+        return `<div class="lx">${statusBar(p)}${card}<p class="tz">${ctx.busy ? (p === 'ios' ? 'Доближете до четеца…' : 'Доближете до четеца…') : '⟦check⟧ Готово'}</p>
+            <div class="iy">⟦credit-card⟧ £4.20</div>${p === 'ios' ? `<button type="button" class="gu aay" data-tap="side" aria-label="Side button">${UI.power}</button>` : ''}${homeIndicator(p)}</div>`;
     }
 
     SCENARIOS['contactless'] = (p) => withCtx([
@@ -1848,11 +1848,11 @@
         const steps = _cl(p);
         const ready = steps.find(s => s.target === 'home-go');
         const readyScreen = ready.screen;
-        ready.screen = c => readyScreen(c).replace('<div class="bhv', '<button type="button" data-tap="home-go" class="cfu"><div class="bhv').replace('<small>ДЕБИТНА</small></div>', '<small>ДЕБИТНА</small></div></button>');
+        ready.screen = c => readyScreen(c).replace('<div class="fk', '<button type="button" data-tap="home-go" class="nn"><div class="fk').replace('<small>ДЕБИТНА</small></div>', '<small>ДЕБИТНА</small></div></button>');
         const pay = steps.find(s => s.target === 'pay-now');
         if (pay) {
             const payScreen = pay.screen;
-            pay.screen = c => payScreen({...c, busy: true}).replace('<div class="bjz">', '<button type="button" class="bjz" data-tap="pay-now">').replace('£4.20</div>', '£4.20</button>');
+            pay.screen = c => payScreen({...c, busy: true}).replace('<div class="iy">', '<button type="button" class="iy" data-tap="pay-now">').replace('£4.20</div>', '£4.20</button>');
         }
         const iosPay = steps.find(s => s.sequence && s.sequence[0] === 'side');
         if (iosPay) { const sc = iosPay.screen; iosPay.screen = c => sc({...c, busy: true}); }
@@ -1862,25 +1862,25 @@
     function trainScreen(p, ctx, page) {
         const color = '#7c2d12';
         if (page === 'plan') {
-            return app(p, 'Practice Rail', `<div class="bzu"><div><small>From</small><strong>Bridlington</strong></div>
+            return app(p, 'Practice Rail', `<div class="ry"><div><small>From</small><strong>Bridlington</strong></div>
                 <button type="button" data-tap="to"><small>To</small><strong>${ctx.dest || 'Изберете гара'}</strong></button>
                 <div><small>When</small><strong>Today, leaving after 10:30</strong></div>
                 <button type="button" data-tap="railcard"><small>Railcard</small><strong>${ctx.railcard ? 'Senior Railcard ⟦check⟧' : 'Добавяне на railcard'}</strong></button></div>
-                <button type="button" class="ato avn" data-tap="search">Find trains</button>`, {back: false, color,
-                overlay: ctx.picking === 'to' ? `<div class="avt"><div class="avs"><p><strong>Изберете гара</strong></p>${['Hull', 'Scarborough', 'Driffield'].map(s => `<button type="button" class="atv" data-tap="st-${s.toLowerCase()}">${s}</button>`).join('')}</div></div>`
-                    : ctx.picking === 'railcard' ? `<div class="avt"><div class="avs"><p><strong>Добавяне на railcard</strong></p>${[['rc-senior', 'Senior Railcard (60+)'], ['rc-two', 'Two Together Railcard'], ['rc-none', 'Без railcard']].map(([id, t]) => `<button type="button" class="atv" data-tap="${id}">${t}</button>`).join('')}</div></div>` : ''});
+                <button type="button" class="ac aj" data-tap="search">Find trains</button>`, {back: false, color,
+                overlay: ctx.picking === 'to' ? `<div class="ak"><div class="ah"><p><strong>Изберете гара</strong></p>${['Hull', 'Scarborough', 'Driffield'].map(s => `<button type="button" class="ad" data-tap="st-${s.toLowerCase()}">${s}</button>`).join('')}</div></div>`
+                    : ctx.picking === 'railcard' ? `<div class="ak"><div class="ah"><p><strong>Добавяне на railcard</strong></p>${[['rc-senior', 'Senior Railcard (60+)'], ['rc-two', 'Two Together Railcard'], ['rc-none', 'Без railcard']].map(([id, t]) => `<button type="button" class="ad" data-tap="${id}">${t}</button>`).join('')}</div></div>` : ''});
         }
         if (page === 'results') {
             const trains = [['t-1045', '10:45', '11:32', 'Директен'], ['t-1145', '11:45', '12:32', 'Директен'], ['t-1245', '12:45', '13:32', 'Директен']];
-            return app(p, 'Bridlington → Hull', `<div class="awg">${trains.map(([id, dep, arr, ch]) => `<button type="button" class="aub" data-tap="${id}"><strong>${dep} → ${arr}</strong><small>${ch} · 47 min</small><span>£7.40</span></button>`).join('')}</div>
-                <p class="atu bsd">Цените са измислени за това упражнение. Приложена е отстъпката за railcard.</p>`, {color});
+            return app(p, 'Bridlington → Hull', `<div class="ao">${trains.map(([id, dep, arr, ch]) => `<button type="button" class="af" data-tap="${id}"><strong>${dep} → ${arr}</strong><small>${ch} · 47 min</small><span>£7.40</span></button>`).join('')}</div>
+                <p class="aa qz">Цените са измислени за това упражнение. Приложена е отстъпката за railcard.</p>`, {color});
         }
         if (page === 'tickets') {
-            return app(p, '10:45 → 11:32', `<div class="awg"><button type="button" class="aub" data-tap="single"><strong>Off-Peak билет в една посока</strong><span>£7.40</span></button>
-                <button type="button" class="aub" data-tap="return"><strong>Off-Peak билет отиване и връщане за деня</strong><small>Връщане днес</small><span>£9.85</span></button></div>
-                <button type="button" class="ato ${p === 'ios' ? 'auo' : 'avn'}" data-tap="pay">${p === 'ios' ? ' Pay' : 'G Pay'}</button>`, {color});
+            return app(p, '10:45 → 11:32', `<div class="ao"><button type="button" class="af" data-tap="single"><strong>Off-Peak билет в една посока</strong><span>£7.40</span></button>
+                <button type="button" class="af" data-tap="return"><strong>Off-Peak билет отиване и връщане за деня</strong><small>Връщане днес</small><span>£9.85</span></button></div>
+                <button type="button" class="ac ${p === 'ios' ? 'ae' : 'aj'}" data-tap="pay">${p === 'ios' ? ' Pay' : 'G Pay'}</button>`, {color});
         }
-        return app(p, 'Вашият билет', `<div class="bqp"><strong>Off-Peak билет отиване и връщане за деня</strong><span>Bridlington ⇄ Hull</span><span>Днес · Senior Railcard</span>
+        return app(p, 'Вашият билет', `<div class="zc"><strong>Off-Peak билет отиване и връщане за деня</strong><span>Bridlington ⇄ Hull</span><span>Днес · Senior Railcard</span>
             ${UI.qr}<small>Сканирайте това на бариерата или го покажете на кондуктора.</small></div>`, {back: false, color});
     }
 
@@ -1906,8 +1906,8 @@
     // ---------- Engine ----------
     // The iPhone home bar / Android home button, as something you can tap (or swipe up on the iPhone).
     const navHome = p => p === 'ios'
-        ? '<button type="button" class="bhz" data-tap="home-bar" data-swipe="home" aria-label="Home bar (swipe up to go home)"></button>'
-        : '<div class="bmn"><button type="button" data-tap="nav-back" aria-label="Back">◁</button><button type="button" data-tap="home-pill" aria-label="Home">○</button><span>▢</span></div>';
+        ? '<button type="button" class="ck" data-tap="home-bar" data-swipe="home" aria-label="Home bar (swipe up to go home)"></button>'
+        : '<div class="ef"><button type="button" data-tap="nav-back" aria-label="Back">◁</button><button type="button" data-tap="home-pill" aria-label="Home">○</button><span>▢</span></div>';
 
     // ======================================================================================
     // Course: Everyday phone skills
@@ -1917,25 +1917,25 @@
     // Android: power, then volume up and down, all on the right.
     function edgeButtons(p) {
         return p === 'ios'
-            ? `<button type="button" class="azr left bbt" data-tap="vol-up" aria-label="Volume up button">+</button>
-               <button type="button" class="azr left bhi" data-tap="vol-down" aria-label="Volume down button">−</button>
-               <button type="button" class="azr right bbt" data-tap="side" aria-label="Side button">${UI.power}</button>`
-            : `<button type="button" class="azr right bqv" data-tap="power" aria-label="Power button">${UI.power}</button>
-               <button type="button" class="azr right bbt" data-tap="vol-up" aria-label="Volume up button">+</button>
-               <button type="button" class="azr right bhi" data-tap="vol-down" aria-label="Volume down button">−</button>`;
+            ? `<button type="button" class="bb left oc" data-tap="vol-up" aria-label="Volume up button">+</button>
+               <button type="button" class="bb left zn" data-tap="vol-down" aria-label="Volume down button">−</button>
+               <button type="button" class="bb right oc" data-tap="side" aria-label="Side button">${UI.power}</button>`
+            : `<button type="button" class="bb right abs" data-tap="power" aria-label="Power button">${UI.power}</button>
+               <button type="button" class="bb right oc" data-tap="vol-up" aria-label="Volume up button">+</button>
+               <button type="button" class="bb right zn" data-tap="vol-down" aria-label="Volume down button">−</button>`;
     }
 
-    const busTable = `<div class="cbm"><strong>Автобус 121: Bridlington – Hull</strong><small>Само примерни часове</small>
-        <table class="cbf"><tr><th>Bridlington</th><th>Driffield</th><th>Hull</th></tr>
+    const busTable = `<div class="rf"><strong>Автобус 121: Bridlington – Hull</strong><small>Само примерни часове</small>
+        <table class="pa"><tr><th>Bridlington</th><th>Driffield</th><th>Hull</th></tr>
         <tr><td>09:15</td><td>09:45</td><td>10:40</td></tr><tr><td>10:15</td><td>10:45</td><td>11:40</td></tr>
         <tr><td>11:15</td><td>11:45</td><td>12:40</td></tr><tr><td>12:15</td><td>12:45</td><td>13:40</td></tr></table></div>`;
 
     function shotScreen(p, ctx) {
         const thumb = ctx.shot && !ctx.saved
-            ? `<button type="button" class="bqz" data-tap="thumb" aria-label="Screenshot preview"><span class="bte"></span></button>
-               ${p === 'android' ? '<div class="cdb"><button type="button" data-tap="shot-share">Share</button><button type="button" data-tap="shot-edit">Edit</button></div>' : ''}` : '';
-        const sheet = ctx.shareSheet ? `<div class="avt"><div class="avs"><p><strong>Share screenshot</strong></p>
-            <div class="cej"><button type="button" data-tap="share-sarah">${avatar('S', '#f472b6')}<span>Sarah</span></button>
+            ? `<button type="button" class="or" data-tap="thumb" aria-label="Screenshot preview"><span class="te"></span></button>
+               ${p === 'android' ? '<div class="ly"><button type="button" data-tap="shot-share">Share</button><button type="button" data-tap="shot-edit">Edit</button></div>' : ''}` : '';
+        const sheet = ctx.shareSheet ? `<div class="ak"><div class="ah"><p><strong>Share screenshot</strong></p>
+            <div class="qw"><button type="button" data-tap="share-sarah">${avatar('S', '#f472b6')}<span>Sarah</span></button>
             <button type="button" data-tap="share-jean">${avatar('J', '#a78bfa')}<span>Jean</span></button>
             <button type="button" data-tap="share-email">${avatar('@', '#3b82f6')}<span>Email</span></button></div></div></div>` : '';
         return app(p, 'Часове на автобусите', busTable, {back: false, color: '#fff',
@@ -1943,14 +1943,14 @@
     }
 
     function shotEditor(p, ctx) {
-        const sheet = ctx.doneSheet ? `<div class="avt"><div class="avs">
-            <button type="button" class="avp" data-tap="save-photos">Save to Photos</button>
-            <button type="button" class="avp" data-tap="save-files">Save to Files</button>
-            <button type="button" class="avp bbv" data-tap="delete-shot">Delete Screenshot</button></div></div>` : '';
-        return `<div class="aut shot-edit ph-${p}">${statusBar(p)}
-            <div class="cbx"><button type="button" data-tap="done">Done</button><span>Screenshot</span><button type="button" data-tap="share" aria-label="Share">${UI.share}</button></div>
-            <div class="cfv">${busTable}</div>
-            <div class="cdo" aria-hidden="true"><span></span><span></span><span></span><span></span></div>${sheet}${homeIndicator(p)}</div>`;
+        const sheet = ctx.doneSheet ? `<div class="ak"><div class="ah">
+            <button type="button" class="ag" data-tap="save-photos">Save to Photos</button>
+            <button type="button" class="ag" data-tap="save-files">Save to Files</button>
+            <button type="button" class="ag dh" data-tap="delete-shot">Delete Screenshot</button></div></div>` : '';
+        return `<div class="ab shot-edit ph-${p}">${statusBar(p)}
+            <div class="rr"><button type="button" data-tap="done">Done</button><span>Screenshot</span><button type="button" data-tap="share" aria-label="Share">${UI.share}</button></div>
+            <div class="np">${busTable}</div>
+            <div class="os" aria-hidden="true"><span></span><span></span><span></span><span></span></div>${sheet}${homeIndicator(p)}</div>`;
     }
 
     SCENARIOS['screenshot'] = (p) => withCtx([
@@ -1983,33 +1983,33 @@
     // ---------- Copy and paste ----------
     const ADDRESS = '8 Harbour View, Bridlington';
     function copyChat(p, ctx) {
-        const menu = ctx.copyMenu ? `<div class="avt"><div class="avs">
-            <button type="button" class="avp" data-tap="reply">Reply</button>
-            <button type="button" class="avp" data-tap="copy">Copy</button>
-            <button type="button" class="avp" data-tap="forward">Forward</button></div></div>` : '';
-        return `<div class="aut bca ph-${p}">${statusBar(p)}
-            <div class="bcj"><span class="azu">${p === 'ios' ? '‹' : '←'}</span><strong>Sarah</strong></div>
-            <div class="ayu"><div class="awc them"><span>Lunch on Sunday at Jean's new flat 😊</span><small>10:02</small></div>
-                <button type="button" class="awc them${ctx.copied ? ' bwf' : ''}" data-hold="address"><span>Here's her address: ${ADDRESS}</span><small>10:03</small></button></div>
-            <div class="azk"><span class="bfx">Text message</span></div>${menu}${navHome(p)}</div>`;
+        const menu = ctx.copyMenu ? `<div class="ak"><div class="ah">
+            <button type="button" class="ag" data-tap="reply">Reply</button>
+            <button type="button" class="ag" data-tap="copy">Copy</button>
+            <button type="button" class="ag" data-tap="forward">Forward</button></div></div>` : '';
+        return `<div class="ab cr ph-${p}">${statusBar(p)}
+            <div class="bz"><span class="be">${p === 'ios' ? '‹' : '←'}</span><strong>Sarah</strong></div>
+            <div class="ar"><div class="al them"><span>Lunch on Sunday at Jean's new flat 😊</span><small>10:02</small></div>
+                <button type="button" class="al them${ctx.copied ? ' zp' : ''}" data-hold="address"><span>Here's her address: ${ADDRESS}</span><small>10:03</small></button></div>
+            <div class="bl"><span class="fd">Text message</span></div>${menu}${navHome(p)}</div>`;
     }
 
     function mapsScreen(p, ctx) {
         const searchText = ctx.pasted ? ADDRESS : (ctx.place || '');
-        const box = `<button type="button" class="bht" data-hold="search-box" data-tap="search-tap">${ICON.search}<span>${searchText || 'Търсене в Карти'}</span></button>`;
-        const bubble = ctx.pasteBubble && !ctx.pasted ? '<button type="button" class="cft" data-tap="paste">Paste</button>' : '';
-        const results = ctx.pasted && !ctx.pinned ? `<div class="bot"><button type="button" class="aub" data-tap="result"><strong>${ADDRESS}</strong><small>Address · 0.8 miles</small></button></div>` : '';
-        const card = ctx.pinned ? `<div class="bbc"><strong>${ADDRESS}</strong><small>0.8 miles · 4 min by car</small>
-            <button type="button" class="ato auo" data-tap="directions">Directions</button></div>` : '';
-        return `<div class="aut bfu ph-${p}">${statusBar(p)}
-            <div class="bfp">${ctx.pinned ? '<span class="bdy" aria-hidden="true"></span>' : ''}<span class="bce" aria-hidden="true"></span></div>
-            <div class="bds">${box}${bubble}</div>${results}${card}${homeIndicator(p)}</div>`;
+        const box = `<button type="button" class="eo" data-hold="search-box" data-tap="search-tap">${ICON.search}<span>${searchText || 'Търсене в Карти'}</span></button>`;
+        const bubble = ctx.pasteBubble && !ctx.pasted ? '<button type="button" class="nm" data-tap="paste">Paste</button>' : '';
+        const results = ctx.pasted && !ctx.pinned ? `<div class="hm"><button type="button" class="af" data-tap="result"><strong>${ADDRESS}</strong><small>Address · 0.8 miles</small></button></div>` : '';
+        const card = ctx.pinned ? `<div class="cb"><strong>${ADDRESS}</strong><small>0.8 miles · 4 min by car</small>
+            <button type="button" class="ac ae" data-tap="directions">Directions</button></div>` : '';
+        return `<div class="ab dz ph-${p}">${statusBar(p)}
+            <div class="fu">${ctx.pinned ? '<span class="if" aria-hidden="true"></span>' : ''}<span class="ee" aria-hidden="true"></span></div>
+            <div class="eg">${box}${bubble}</div>${results}${card}${homeIndicator(p)}</div>`;
     }
 
     SCENARIOS['copy-paste'] = (p) => withCtx([
         {screen: () => home(p), target: 'messages', say: 'Sarah ви е пратила адрес. Копирането му спестява въвеждането наново. <strong>Отворете Съобщения.</strong>'},
-        {screen: () => app(p, 'Съобщения', `<div class="awg"><button type="button" class="aub bbw" data-tap="open-sarah"><strong>Sarah</strong><small>Here's her address: ${ADDRESS}</small><span>10:03</span></button>
-            <div class="aub"><strong>Jean</strong><small>See you Thursday!</small><span>Yesterday</span></div></div>`, {back: false, color: p === 'ios' ? '#f2f2f7' : '#fff'}),
+        {screen: () => app(p, 'Съобщения', `<div class="ao"><button type="button" class="af dj" data-tap="open-sarah"><strong>Sarah</strong><small>Here's her address: ${ADDRESS}</small><span>10:03</span></button>
+            <div class="af"><strong>Jean</strong><small>See you Thursday!</small><span>Yesterday</span></div></div>`, {back: false, color: p === 'ios' ? '#f2f2f7' : '#fff'}),
          target: 'open-sarah', say: '<strong>Докоснете съобщението на Sarah.</strong>'},
         {screen: c => copyChat(p, c), target: 'address', action: c => { c.copyMenu = true; },
          say: '<strong>Натиснете и задръжте съобщението с адреса</strong> (дръжте пръста си върху него секунда-две), докато се появи меню.', hint: 'Дръжте пръста си върху второто съобщение, докато се появи меню.'},
@@ -2035,8 +2035,8 @@
     // ---------- Storage full ----------
     function storagePage(p, ctx) {
         const used = ctx.cleaned ? (p === 'ios' ? '54.1' : '50.9') : (p === 'ios' ? '61.4' : '58.2');
-        const bar = `<div class="bgw"><strong>${p === 'ios' ? 'iPhone' : 'Хранилище'}</strong><span>${used} GB of 64 GB used</span>
-            <div class="bid"><span style="width:38%;background:#f59e0b"></span><span style="width:${ctx.cleaned ? 26 : 34}%;background:#22c55e"></span><span style="width:${ctx.cleaned ? 16 : 22}%;background:#8b5cf6"></span></div>
+        const bar = `<div class="eb"><strong>${p === 'ios' ? 'iPhone' : 'Хранилище'}</strong><span>${used} GB of 64 GB used</span>
+            <div class="fq"><span style="width:38%;background:#f59e0b"></span><span style="width:${ctx.cleaned ? 26 : 34}%;background:#22c55e"></span><span style="width:${ctx.cleaned ? 16 : 22}%;background:#8b5cf6"></span></div>
             <small><i style="background:#f59e0b"></i>Photos <i style="background:#22c55e"></i>WhatsApp <i style="background:#8b5cf6"></i>Apps</small></div>`;
         if (p === 'ios') {
             return list(p, 'Хранилище на iPhone', [{caption: 'ПРЕПОРЪКИ'},
@@ -2045,33 +2045,33 @@
             {back: 'Общи', top: bar});
         }
         return list(p, 'Хранилище', [{label: 'Снимки и видеоклипове', value: '21,3 GB'}, {label: 'Приложения', value: ctx.cleaned ? '18,4 GB' : '25,2 GB', sub: 'Включително WhatsApp'}, {label: 'Документи и други', value: '4,1 GB'},
-            {label: 'Система', value: '7,6 GB'}], {top: bar + (ctx.junked ? '<p class="atu">⟦check⟧ Изчистени са 1,1 GB ненужни файлове</p>' : '<button type="button" class="ato avn" data-tap="free-up">Освобождаване на място</button>')});
+            {label: 'Система', value: '7,6 GB'}], {top: bar + (ctx.junked ? '<p class="aa">⟦check⟧ Изчистени са 1,1 GB ненужни файлове</p>' : '<button type="button" class="ac aj" data-tap="free-up">Освобождаване на място</button>')});
     }
 
     function waStorage(p, ctx, page) {
         const color = p === 'ios' ? '#f2f2f7' : WA_GREEN;
         if (page === 'settings') {
-            return app(p, 'Настройки', `<div class="awg">${[['account', 'Профил'], ['privacy', 'Поверителност'], ['chats', 'Чатове'], ['notifications', 'Известия'], ['storage', 'Хранилище и данни'], ['help', 'Помощ']]
-                .map(([id, t]) => `<button type="button" class="aub" data-tap="wa-${id}"><strong>${t}</strong></button>`).join('')}</div>`, {back: false, color});
+            return app(p, 'Настройки', `<div class="ao">${[['account', 'Профил'], ['privacy', 'Поверителност'], ['chats', 'Чатове'], ['notifications', 'Известия'], ['storage', 'Хранилище и данни'], ['help', 'Помощ']]
+                .map(([id, t]) => `<button type="button" class="af" data-tap="wa-${id}"><strong>${t}</strong></button>`).join('')}</div>`, {back: false, color});
         }
         if (page === 'data') {
-            return app(p, 'Хранилище и данни', `<div class="awg"><button type="button" class="aub" data-tap="manage"><strong>Manage storage</strong><small>${ctx.cleaned ? '7,6 GB' : '14,8 GB'}</small></button>
-                <div class="aub"><strong>Network usage</strong><small>1.2 GB sent · 3.4 GB received</small></div>
-                <div class="aub"><strong>Media auto-download</strong><small>Photos, audio, videos on Wi-Fi</small></div></div>`, {color});
+            return app(p, 'Хранилище и данни', `<div class="ao"><button type="button" class="af" data-tap="manage"><strong>Manage storage</strong><small>${ctx.cleaned ? '7,6 GB' : '14,8 GB'}</small></button>
+                <div class="af"><strong>Network usage</strong><small>1.2 GB sent · 3.4 GB received</small></div>
+                <div class="af"><strong>Media auto-download</strong><small>Photos, audio, videos on Wi-Fi</small></div></div>`, {color});
         }
         if (page === 'manage') {
-            return app(p, 'Управление на хранилището', `<div class="bgw"><span>WhatsApp ползва ${ctx.cleaned ? '7.6' : '14.8'} GB</span>
-                <div class="bid"><span style="width:${ctx.cleaned ? 30 : 58}%;background:${WA_GREEN}"></span></div></div>
-                <div class="awg">${ctx.cleaned ? '<div class="aub"><strong>По-големи от 5 MB</strong><small>Няма какво да се прегледа</small></div>'
-                    : '<button type="button" class="aub" data-tap="large"><strong>Larger than 5 MB</strong><small>23 items · 7.2 GB</small></button>'}
-                <div class="aub"><strong>Препратени много пъти</strong><small>112 елемента · 0,9 GB</small></div>
-                <div class="bda">ЧАТОВЕ</div><div class="aub"><strong>Семейство</strong><small>3,1 GB</small></div><div class="aub"><strong>Bridlington Walkers</strong><small>1,8 GB</small></div></div>`, {color});
+            return app(p, 'Управление на хранилището', `<div class="eb"><span>WhatsApp ползва ${ctx.cleaned ? '7.6' : '14.8'} GB</span>
+                <div class="fq"><span style="width:${ctx.cleaned ? 30 : 58}%;background:${WA_GREEN}"></span></div></div>
+                <div class="ao">${ctx.cleaned ? '<div class="af"><strong>По-големи от 5 MB</strong><small>Няма какво да се прегледа</small></div>'
+                    : '<button type="button" class="af" data-tap="large"><strong>Larger than 5 MB</strong><small>23 items · 7.2 GB</small></button>'}
+                <div class="af"><strong>Препратени много пъти</strong><small>112 елемента · 0,9 GB</small></div>
+                <div class="bn">ЧАТОВЕ</div><div class="af"><strong>Семейство</strong><small>3,1 GB</small></div><div class="af"><strong>Bridlington Walkers</strong><small>1,8 GB</small></div></div>`, {color});
         }
         // the large files
-        const tiles = ['🎬', '🎬', '🐶', '🎂', '🎬', '🌅', '🎬', '🏖️', '🎬'].map((e, n) => `<span class="bzl${ctx.selected ? ' on' : ''}">${e}<small>${[412, 380, 96, 210, 655, 88, 301, 120, 540][n]} MB</small></span>`).join('');
-        return app(p, 'По-големи от 5 MB', `<div class="bsl">${tiles}</div>
-            <div class="ceq">${ctx.selected ? '<span>23 selected</span><button type="button" class="ato bom" data-tap="delete-files">Delete</button>'
-                : '<button type="button" class="avp" data-tap="select-all">Select all</button>'}</div>`,
+        const tiles = ['🎬', '🎬', '🐶', '🎂', '🎬', '🌅', '🎬', '🏖️', '🎬'].map((e, n) => `<span class="nh${ctx.selected ? ' on' : ''}">${e}<small>${[412, 380, 96, 210, 655, 88, 301, 120, 540][n]} MB</small></span>`).join('');
+        return app(p, 'По-големи от 5 MB', `<div class="si">${tiles}</div>
+            <div class="tt">${ctx.selected ? '<span>23 selected</span><button type="button" class="ac he" data-tap="delete-files">Delete</button>'
+                : '<button type="button" class="ag" data-tap="select-all">Select all</button>'}</div>`,
             {color, overlay: ctx.confirm ? dialog(p, 'Да изтриете ли 23 елемента?', 'Ще бъдат изтрити от WhatsApp. Снимките, вече запазени в галерията на телефона ви, остават там.', [['cancel', 'Отказ'], ['confirm-delete', 'Изтриване']]) : ''});
     }
 
@@ -2087,8 +2087,8 @@
         ] : [
             {screen: c => settingsList(p, c), target: 'storage', say: '<strong>Докоснете Хранилище.</strong> <em>При Samsung е Батерия и грижа за устройството, после Хранилище.</em>'},
             {screen: c => storagePage(p, c), target: 'free-up', say: 'Цветната лента показва какво заема мястото. <strong>Докоснете Освобождаване на място.</strong>'},
-            {screen: () => app(p, 'Файлове', `<div class="bma"><strong>Изтриване на ненужни файлове</strong><small>1,1 GB временни файлове от приложения</small><button type="button" class="ato avn" data-tap="clean">Изчистване</button></div>
-                <div class="bma"><strong>Изтриване на стари екранни снимки</strong><small>214 MB</small><span class="awf">Изберете и освободете място</span></div>`, {color: '#fff'}),
+            {screen: () => app(p, 'Файлове', `<div class="fx"><strong>Изтриване на ненужни файлове</strong><small>1,1 GB временни файлове от приложения</small><button type="button" class="ac aj" data-tap="clean">Изчистване</button></div>
+                <div class="fx"><strong>Изтриване на стари екранни снимки</strong><small>214 MB</small><span class="an">Изберете и освободете място</span></div>`, {color: '#fff'}),
              target: 'clean', action: c => { c.junked = true; }, say: 'Ненужните файлове са безопасни за изтриване: това са временни файлове, които приложенията не използват. <strong>Докоснете Изчистване.</strong>'},
         ]),
         {screen: c => storagePage(p, c), question: {q: 'WhatsApp ползва 14,8 GB. Какво го пълни?', options: [
@@ -2116,29 +2116,29 @@
             .map(([id, t]) => `<button type="button" data-tap="tab-${id}" class="${page === id ? 'on' : ''}">${t}</button>`).join('');
         let inner;
         if (page === 'world') {
-            inner = `<div class="bej"><span><small>Днес</small><strong>Лондон</strong></span><em>${NOW.zone('Europe/London')}</em></div>
-                <div class="bej"><span><small>Австралия</small><strong>Сидни</strong></span><em>${NOW.zone('Australia/Sydney')}</em></div>`;
+            inner = `<div class="ec"><span><small>Днес</small><strong>Лондон</strong></span><em>${NOW.zone('Europe/London')}</em></div>
+                <div class="ec"><span><small>Австралия</small><strong>Сидни</strong></span><em>${NOW.zone('Australia/Sydney')}</em></div>`;
         } else {
-            const mine = ctx.alarmSaved ? `<div class="bej"><span><em>08:00</em><small>${esc(ctx.alarmLabel || 'Хапчета')}, every day</small></span>${tog(true)}</div>` : '';
-            inner = `<div class="bej off"><span><em>07:00</em><small>Будилник</small></span>${tog(false)}</div>${mine}`;
+            const mine = ctx.alarmSaved ? `<div class="ec"><span><em>08:00</em><small>${esc(ctx.alarmLabel || 'Хапчета')}, every day</small></span>${tog(true)}</div>` : '';
+            inner = `<div class="ec off"><span><em>07:00</em><small>Будилник</small></span>${tog(false)}</div>${mine}`;
         }
-        const add = page === 'alarms' ? `<button type="button" class="bai" data-tap="add" aria-label="Add alarm">${UI.plus}</button>` : '';
-        return `<div class="aut bnm ph-${p}">${statusBar(p)}<div class="bzq"><strong>${page === 'world' ? (p === 'ios' ? 'Световен часовник' : 'Часовник') : (p === 'ios' ? 'Будилници' : 'Будилник')}</strong>${add}</div>
-            <div class="bts">${inner}</div><div class="bne">${tabs}</div>${homeIndicator(p)}</div>`;
+        const add = page === 'alarms' ? `<button type="button" class="bi" data-tap="add" aria-label="Add alarm">${UI.plus}</button>` : '';
+        return `<div class="ab ht ph-${p}">${statusBar(p)}<div class="pq"><strong>${page === 'world' ? (p === 'ios' ? 'Световен часовник' : 'Часовник') : (p === 'ios' ? 'Будилници' : 'Будилник')}</strong>${add}</div>
+            <div class="vj">${inner}</div><div class="pr">${tabs}</div>${homeIndicator(p)}</div>`;
     }
 
     function alarmEdit(p, ctx) {
         const times = ['07:00', '08:00', '09:00'].map(t => `<button type="button" data-tap="t-${t.slice(0, 2)}" class="${ctx.alarmTime === t ? 'on' : ''}">${t}</button>`).join('');
-        const sheet = ctx.repeatPick ? `<div class="avt"><div class="avs"><p><strong>Repeat</strong></p>
-            <button type="button" class="atv" data-tap="never">Never</button><button type="button" class="atv" data-tap="weekdays">Weekdays</button>
-            <button type="button" class="atv" data-tap="every-day">Every day</button></div></div>` : '';
-        return `<div class="aut bnm ph-${p}">${statusBar(p)}
-            <div class="bzb"><button type="button" data-tap="cancel">Cancel</button><strong>Add Alarm</strong><button type="button" data-tap="save" class="save">Save</button></div>
-            <div class="bya">${times}</div>
-            <div class="byd">
-                <button type="button" class="atv" data-tap="repeat"><span>Repeat</span><span class="bcc">${ctx.repeat || 'Никога'} ›</span></button>
-                <div class="atv avo"><span>Label</span>${field('alarmlabel', 'Будилник', ctx)}</div>
-                <div class="atv avo"><span>Snooze</span>${tog(true)}</div></div>${sheet}${homeIndicator(p)}</div>`;
+        const sheet = ctx.repeatPick ? `<div class="ak"><div class="ah"><p><strong>Repeat</strong></p>
+            <button type="button" class="ad" data-tap="never">Never</button><button type="button" class="ad" data-tap="weekdays">Weekdays</button>
+            <button type="button" class="ad" data-tap="every-day">Every day</button></div></div>` : '';
+        return `<div class="ab ht ph-${p}">${statusBar(p)}
+            <div class="ic"><button type="button" data-tap="cancel">Cancel</button><strong>Add Alarm</strong><button type="button" data-tap="save" class="save">Save</button></div>
+            <div class="mn">${times}</div>
+            <div class="ny">
+                <button type="button" class="ad" data-tap="repeat"><span>Repeat</span><span class="cu">${ctx.repeat || 'Никога'} ›</span></button>
+                <div class="ad am"><span>Label</span>${field('alarmlabel', 'Будилник', ctx)}</div>
+                <div class="ad am"><span>Snooze</span>${tog(true)}</div></div>${sheet}${homeIndicator(p)}</div>`;
     }
 
     SCENARIOS['alarms'] = (p) => withCtx([
@@ -2210,23 +2210,23 @@
     // ======================================================================================
     // Course: Apps, accounts and privacy
     // ======================================================================================
-    const badAd = `<div class="cad"><button type="button" class="bxc" data-tap="ad-close" aria-label="Close advert">⟦x⟧</button>
+    const badAd = `<div class="vd"><button type="button" class="abc" data-tap="ad-close" aria-label="Close advert">⟦x⟧</button>
         <strong>🎉 ПОЗДРАВЛЕНИЯ! 🎉</strong><p>Избрани сте да спечелите ваучер за пазаруване от £500!</p>
-        <button type="button" class="btn" data-tap="claim">ВЗЕМЕТЕ СЕГА</button><small>Реклама</small></div>`;
+        <button type="button" class="vc" data-tap="claim">ВЗЕМЕТЕ СЕГА</button><small>Реклама</small></div>`;
 
     function appInfo(p, ctx) {
         const locked = !ctx.adminOff;
-        return list(p, 'Информация за приложението', [], {top: `<div class="ccy">${appIcon('#64748b', ICON.settings)}<strong>System Service</strong><small>Версия 1.0.3</small></div>
-            <div class="can"><button type="button" data-tap="open">Отваряне</button>
-            <button type="button" data-tap="uninstall" class="${locked ? 'bxg' : ''}">Деинсталиране</button>
+        return list(p, 'Информация за приложението', [], {top: `<div class="ls">${appIcon('#64748b', ICON.settings)}<strong>System Service</strong><small>Версия 1.0.3</small></div>
+            <div class="kn"><button type="button" data-tap="open">Отваряне</button>
+            <button type="button" data-tap="uninstall" class="${locked ? 'abg' : ''}">Деинсталиране</button>
             <button type="button" data-tap="force-stop">Принудително спиране</button></div>
-            <div class="atv avo"><span class="bam"><strong>Батерия</strong><small>38% използване от последното пълно зареждане</small></span></div>
-            <div class="atv avo"><span class="bam"><strong>Разрешения</strong><small>Показване върху други приложения, администратор на устройството</small></span></div>`,
+            <div class="ad am"><span class="bk"><strong>Батерия</strong><small>38% използване от последното пълно зареждане</small></span></div>
+            <div class="ad am"><span class="bk"><strong>Разрешения</strong><small>Показване върху други приложения, администратор на устройството</small></span></div>`,
             overlay: ctx.confirmUninstall ? dialog(p, 'System Service', 'Искате ли да деинсталирате това приложение?', [['cancel', 'Отказ'], ['confirm-uninstall', 'OK']]) : ''});
     }
 
     function iosNotifHome(ctx) {
-        return home('ios') + (ctx.calGone ? '' : `<button type="button" class="bde" data-tap="notif"><strong>КАЛЕНДАР · сега</strong>
+        return home('ios') + (ctx.calGone ? '' : `<button type="button" class="cx" data-tap="notif"><strong>КАЛЕНДАР · сега</strong>
             <span>⚠️ iPhone може да е заразен! Докоснете тук, за да го почистите сега.</span></button>`);
     }
 
@@ -2236,10 +2236,10 @@
          hints: {claim: 'Никога не докосвайте самата реклама. Потърсете малкото ⟦x⟧ в ъгъла.'}, hint: '⟦x⟧ е малко, в горния десен ъгъл на рекламата.'},
         {screen: () => home(p), target: 'settings', say: 'Вредните приложения работят постоянно, затова харчат много батерия. Така ги откривате. <strong>Докоснете Настройки.</strong>'},
         {screen: c => settingsList(p, c), target: 'battery', say: '<strong>Докоснете Батерия.</strong> <em>При Samsung е Батерия и грижа за устройството, после Батерия.</em>'},
-        {screen: () => list(p, 'Батерия', [{id: 'usage', label: 'Използване на батерията', sub: 'Преглед на използването от последното пълно зареждане'}, {label: 'Икономия на батерията', toggle: false}], {top: '<div class="bnk"><span class="bmt"><span style="width:41%"></span></span><strong>41%</strong></div>'}),
+        {screen: () => list(p, 'Батерия', [{id: 'usage', label: 'Използване на батерията', sub: 'Преглед на използването от последното пълно зареждане'}, {label: 'Икономия на батерията', toggle: false}], {top: '<div class="hr"><span class="is"><span style="width:41%"></span></span><strong>41%</strong></div>'}),
          target: 'usage', say: '<strong>Докоснете Използване на батерията.</strong> <em>При някои Samsung докоснете графиката или Преглед на подробности.</em>'},
-        {screen: () => list(p, 'Използване на батерията', [], {top: `<div class="bmq">${[['System Service', 38], ['Екран', 21], ['WhatsApp', 12], ['YouTube', 8], ['Камера', 4]]
-            .map(([n, v]) => `<div><span>${n}</span><span class="bns"><span style="width:${v * 2.5}%"></span></span><span>${v}%</span></div>`).join('')}</div>`}),
+        {screen: () => list(p, 'Използване на батерията', [], {top: `<div class="hb">${[['System Service', 38], ['Екран', 21], ['WhatsApp', 12], ['YouTube', 8], ['Камера', 4]]
+            .map(([n, v]) => `<div><span>${n}</span><span class="je"><span style="width:${v * 2.5}%"></span></span><span>${v}%</span></div>`).join('')}</div>`}),
          question: {q: 'Кое от тези изглежда не на място?', options: [
             {t: 'System Service: никога не сте го ползвали, а харчи най-много батерия', ok: true, why: 'Да. Вредните приложения си дават скучни имена като „System Service“ или „Keyboard Settings“, за да не ги забележите. Запишете си името му.'},
             {t: 'Екран', why: 'Екранът винаги харчи много батерия; това е нормално. Странното е „System Service“, което никога не сте ползвали.'},
@@ -2265,11 +2265,11 @@
          say: 'Обратно в System Service, <strong>Деинсталиране</strong> вече работи. <strong>Докоснете Деинсталиране.</strong>', hints: {'force-stop': 'Вече е спряно. Докоснете Деинсталиране.'}},
         {screen: c => appInfo(p, c), target: 'confirm-uninstall', action: c => { c.confirmUninstall = false; c.removed = true; }, say: '<strong>Докоснете OK.</strong>'},
         {screen: () => home(p), target: 'store', say: 'Изчезна! Накрая накарайте Google да провери за нещо друго. <strong>Отворете Play Магазин.</strong>'},
-        {screen: c => app(p, 'Play Защита', `<div class="bna"><span class="boi" aria-hidden="true">⟦shield-check⟧</span><strong>${c.scanned ? 'Не са намерени вредни приложения' : 'Сканиране на телефона'}</strong>
-            <small>${c.scanned ? 'Проверено току-що' : 'Последно сканиране: преди 3 седмици'}</small>${c.scanned ? '' : '<button type="button" class="ato avn" data-tap="scan">Scan</button>'}</div>`, {color: '#fff'}),
+        {screen: c => app(p, 'Play Защита', `<div class="kl"><span class="ew" aria-hidden="true">⟦shield-check⟧</span><strong>${c.scanned ? 'Не са намерени вредни приложения' : 'Сканиране на телефона'}</strong>
+            <small>${c.scanned ? 'Проверено току-що' : 'Последно сканиране: преди 3 седмици'}</small>${c.scanned ? '' : '<button type="button" class="ac aj" data-tap="scan">Scan</button>'}</div>`, {color: '#fff'}),
          target: 'scan', action: c => { c.scanned = true; },
          say: 'В Play Магазин докоснете <strong>снимката на профила си</strong> (горе вдясно), после <strong>Play Защита</strong>. Тук е отворено. <strong>Докоснете Сканиране.</strong>'},
-        {screen: () => app(p, 'Play Защита', '<div class="bna"><span class="boi" aria-hidden="true">⟦shield-check⟧</span><strong>Не са намерени вредни приложения</strong><small>Проверено току-що</small></div>', {color: '#fff'}), done: true,
+        {screen: () => app(p, 'Play Защита', '<div class="kl"><span class="ew" aria-hidden="true">⟦shield-check⟧</span><strong>Не са намерени вредни приложения</strong><small>Проверено току-що</small></div>', {color: '#fff'}), done: true,
          say: '<strong>Браво!</strong> Намерихте вредното приложение по използването на батерията, отнехте му специалното разрешение, деинсталирахте го и проверихте телефона си. За да ги избягвате: инсталирайте приложения само от Play Магазин и се пазете от безплатни приложения „фенерче“, „чистачи“ и „ускорители“.'},
     ] : [
         {screen: c => iosNotifHome(c),
@@ -2327,11 +2327,11 @@
              target: 'subscriptions', say: '<strong>Докоснете Абонаменти.</strong>'},
         ] : [
             {screen: () => home(p), target: 'store', say: 'Безплатните пробни периоди често се превръщат в платени планове, без да забележите. Нека проверим. <strong>Отворете Play Магазин.</strong>'},
-            {screen: c => app(p, 'Play Магазин', `<div class="bbk"><span>ПРЕПОРЪЧАНО ЗА ВАС</span><strong>Приложения за начало</strong></div>`,
-                {back: false, color: '#fff', right: `<button type="button" class="bai bee" data-tap="profile" aria-label="Your profile">M</button>`,
-                 overlay: c.menu ? `<div class="bbq"><span>margaret.smith@example.com</span><button type="button" data-tap="manage">Manage apps &amp; device</button><button type="button" data-tap="payments">Payments &amp; subscriptions</button><button type="button" data-tap="protect">Play Protect</button><button type="button" data-tap="settings">Settings</button></div>` : ''}),
+            {screen: c => app(p, 'Play Магазин', `<div class="ce"><span>ПРЕПОРЪЧАНО ЗА ВАС</span><strong>Приложения за начало</strong></div>`,
+                {back: false, color: '#fff', right: `<button type="button" class="bi lg" data-tap="profile" aria-label="Your profile">M</button>`,
+                 overlay: c.menu ? `<div class="cn"><span>margaret.smith@example.com</span><button type="button" data-tap="manage">Manage apps &amp; device</button><button type="button" data-tap="payments">Payments &amp; subscriptions</button><button type="button" data-tap="protect">Play Protect</button><button type="button" data-tap="settings">Settings</button></div>` : ''}),
              target: 'profile', action: c => { c.menu = true; }, say: '<strong>Докоснете снимката на профила си,</strong> кръглата буква горе вдясно.'},
-            {screen: c => app(p, 'Play Магазин', '', {back: false, color: '#fff', overlay: `<div class="bbq"><span>margaret.smith@example.com</span><button type="button" data-tap="manage">Manage apps &amp; device</button><button type="button" data-tap="payments">Payments &amp; subscriptions</button><button type="button" data-tap="protect">Play Protect</button><button type="button" data-tap="settings">Settings</button></div>`}),
+            {screen: c => app(p, 'Play Магазин', '', {back: false, color: '#fff', overlay: `<div class="cn"><span>margaret.smith@example.com</span><button type="button" data-tap="manage">Manage apps &amp; device</button><button type="button" data-tap="payments">Payments &amp; subscriptions</button><button type="button" data-tap="protect">Play Protect</button><button type="button" data-tap="settings">Settings</button></div>`}),
              target: 'payments', say: '<strong>Докоснете Плащания и абонаменти.</strong>'},
             {screen: () => list(p, 'Плащания и абонаменти', [{id: 'methods', label: 'Методи на плащане'}, {id: 'subscriptions', label: 'Абонаменти', sub: 'Управление на абонаментите ви'}, {id: 'budget', label: 'Бюджет и история'}]),
              target: 'subscriptions', say: '<strong>Докоснете Абонаменти.</strong>'},
@@ -2349,7 +2349,7 @@
     ], {});
 
     // ---------- Turning off AI features ----------
-    const geminiApp = ['gemini', 'Gemini', 'linear-gradient(135deg,#4f8cf7,#a78bfa)', '<span class="bdq">⟦sparkles⟧</span>'];
+    const geminiApp = ['gemini', 'Gemini', 'linear-gradient(135deg,#4f8cf7,#a78bfa)', '<span class="dv">⟦sparkles⟧</span>'];
     SCENARIOS['ai-settings'] = (p) => withCtx(p === 'ios' ? [
         {screen: () => home(p), target: 'settings', say: 'По-новите iPhone имат <strong>Apple Intelligence</strong>: ИИ, който пише, обобщава и редактира вместо вас. Можете да го изключите. <strong>Докоснете Настройки.</strong>'},
         {screen: c => settingsList(p, c), target: 'ai', say: '<strong>Докоснете Apple Intelligence и Siri.</strong>', hint: 'Намира се в третата група, под Достъпност.'},
@@ -2378,29 +2378,29 @@
         {screen: () => list(p, 'Приложения по подразбиране', [{label: 'Приложение за браузър', sub: 'Chrome'}, {id: 'assistant', label: 'Приложение за дигитален асистент', sub: 'Gemini'}, {label: 'Приложение за телефон', sub: 'Телефон'}, {label: 'Приложение за SMS', sub: 'Съобщения'}]),
          target: 'assistant', say: '<strong>Докоснете Приложение за дигитален асистент.</strong>'},
         {screen: c => list(p, 'Приложение за дигитален асистент', [{id: 'assistant-app', label: 'Приложение за дигитален асистент по подразбиране', sub: c.noAssist ? 'Няма' : 'Gemini'}, {label: 'Ползване на текст от екрана', toggle: !c.noAssist}],
-            {overlay: c.pick ? `<div class="avt"><div class="avs"><p><strong>Приложение за дигитален асистент по подразбиране</strong></p><button type="button" class="atv" data-tap="assist-gemini">Gemini</button><button type="button" class="atv" data-tap="assist-none">Няма</button></div></div>` : ''}),
+            {overlay: c.pick ? `<div class="ak"><div class="ah"><p><strong>Приложение за дигитален асистент по подразбиране</strong></p><button type="button" class="ad" data-tap="assist-gemini">Gemini</button><button type="button" class="ad" data-tap="assist-none">Няма</button></div></div>` : ''}),
          target: 'assistant-app', action: c => { c.pick = true; }, say: '<strong>Докоснете Приложение за дигитален асистент по подразбиране.</strong>'},
         {screen: c => list(p, 'Приложение за дигитален асистент', [{label: 'Приложение за дигитален асистент по подразбиране', sub: 'Gemini'}],
-            {overlay: `<div class="avt"><div class="avs"><p><strong>Приложение за дигитален асистент по подразбиране</strong></p><button type="button" class="atv" data-tap="assist-gemini">Gemini</button><button type="button" class="atv" data-tap="assist-none">Няма</button></div></div>`}),
+            {overlay: `<div class="ak"><div class="ah"><p><strong>Приложение за дигитален асистент по подразбиране</strong></p><button type="button" class="ad" data-tap="assist-gemini">Gemini</button><button type="button" class="ad" data-tap="assist-none">Няма</button></div></div>`}),
          target: 'assist-none', action: c => { c.pick = false; c.noAssist = true; }, say: '<strong>Докоснете Няма.</strong> Gemini няма да изскача, когато задържите бутона за захранване.', hints: {'assist-gemini': 'Това запазва Gemini. Докоснете Няма.'}},
         {screen: () => homeWith(p, [geminiApp]), target: 'gemini', say: 'След това не позволявайте на Gemini да пази написаното от вас. <strong>Отворете приложението Gemini.</strong>'},
-        {screen: c => app(p, 'Gemini', '<p class="atu ceb">Здравейте, Margaret<br><small>С какво мога да ви помогна днес?</small></p>',
-            {back: false, color: '#fff', right: '<button type="button" class="bai bee" data-tap="profile" aria-label="Your profile">M</button>',
-             overlay: c.menu ? '<div class="bbq"><span>margaret.smith@example.com</span><button type="button" data-tap="activity">Gemini Apps Activity</button><button type="button" data-tap="settings">Settings</button><button type="button" data-tap="help">Help</button></div>' : ''}),
+        {screen: c => app(p, 'Gemini', '<p class="aa ql">Здравейте, Margaret<br><small>С какво мога да ви помогна днес?</small></p>',
+            {back: false, color: '#fff', right: '<button type="button" class="bi lg" data-tap="profile" aria-label="Your profile">M</button>',
+             overlay: c.menu ? '<div class="cn"><span>margaret.smith@example.com</span><button type="button" data-tap="activity">Gemini Apps Activity</button><button type="button" data-tap="settings">Settings</button><button type="button" data-tap="help">Help</button></div>' : ''}),
          target: 'profile', action: c => { c.menu = true; }, say: '<strong>Докоснете снимката на профила си</strong> горе вдясно.'},
-        {screen: () => app(p, 'Gemini', '', {back: false, color: '#fff', overlay: '<div class="bbq"><span>margaret.smith@example.com</span><button type="button" data-tap="activity">Gemini Apps Activity</button><button type="button" data-tap="settings">Settings</button><button type="button" data-tap="help">Help</button></div>'}),
+        {screen: () => app(p, 'Gemini', '', {back: false, color: '#fff', overlay: '<div class="cn"><span>margaret.smith@example.com</span><button type="button" data-tap="activity">Gemini Apps Activity</button><button type="button" data-tap="settings">Settings</button><button type="button" data-tap="help">Help</button></div>'}),
          target: 'activity', say: '<strong>Докоснете Активност в приложенията с Gemini.</strong> <em>При някои телефони се казва Запазване на активността.</em>'},
-        {screen: c => app(p, 'Активност в приложенията с Gemini', `<p class="atu"><strong>${c.actOff ? 'Изкл.' : 'Вкл.'}</strong><br>${c.actOff ? 'Чатовете ви вече не се запазват в профила ви и не се ползват за подобряване на ИИ на Google.' : 'Чатовете ви се запазват в профила ви в Google и може да бъдат преглеждани за подобряване на ИИ на Google.'}</p>
-            ${c.actOff ? '' : '<button type="button" class="ato avn" data-tap="turn-off">Turn off</button>'}`,
-            {color: '#fff', overlay: c.offSheet ? '<div class="avt"><div class="avs"><button type="button" class="atv" data-tap="off-only">Изключване</button><button type="button" class="atv" data-tap="off-delete">Изключване и изтриване на активността</button></div></div>' : ''}),
+        {screen: c => app(p, 'Активност в приложенията с Gemini', `<p class="aa"><strong>${c.actOff ? 'Изкл.' : 'Вкл.'}</strong><br>${c.actOff ? 'Чатовете ви вече не се запазват в профила ви и не се ползват за подобряване на ИИ на Google.' : 'Чатовете ви се запазват в профила ви в Google и може да бъдат преглеждани за подобряване на ИИ на Google.'}</p>
+            ${c.actOff ? '' : '<button type="button" class="ac aj" data-tap="turn-off">Turn off</button>'}`,
+            {color: '#fff', overlay: c.offSheet ? '<div class="ak"><div class="ah"><button type="button" class="ad" data-tap="off-only">Изключване</button><button type="button" class="ad" data-tap="off-delete">Изключване и изтриване на активността</button></div></div>' : ''}),
          target: 'turn-off', action: c => { c.offSheet = true; }, say: '<strong>Докоснете Изключване.</strong>'},
-        {screen: c => app(p, 'Активност в приложенията с Gemini', '<p class="atu"><strong>Вкл.</strong></p>', {color: '#fff', overlay: '<div class="avt"><div class="avs"><button type="button" class="atv" data-tap="off-only">Изключване</button><button type="button" class="atv" data-tap="off-delete">Изключване и изтриване на активността</button></div></div>'}),
+        {screen: c => app(p, 'Активност в приложенията с Gemini', '<p class="aa"><strong>Вкл.</strong></p>', {color: '#fff', overlay: '<div class="ak"><div class="ah"><button type="button" class="ad" data-tap="off-only">Изключване</button><button type="button" class="ad" data-tap="off-delete">Изключване и изтриване на активността</button></div></div>'}),
          target: 'off-delete', action: c => { c.offSheet = false; c.actOff = true; }, say: '<strong>Докоснете Изключване и изтриване на активността,</strong> за да изчистите и вече запазеното.', hints: {'off-only': 'Това спира запазването на нови чатове, но оставя старите. Докоснете Изключване и изтриване на активността.'}},
-        {screen: c => app(p, 'Активност в приложенията с Gemini', '<p class="atu"><strong>Изкл.</strong></p>', {color: '#fff'}),
+        {screen: c => app(p, 'Активност в приложенията с Gemini', '<p class="aa"><strong>Изкл.</strong></p>', {color: '#fff'}),
          question: {q: 'WhatsApp, Facebook и други приложения също имат чатове с ИИ. Кое е безопасното правило?', options: [
             {t: 'Никога не пиша лични данни (банка, здраве, пароли, адреси) в чат с ИИ', ok: true, why: 'Да. Написаното може да се съхранява и да се ползва за обучение на ИИ. Отнасяйте се като към разговор с непознат.'},
             {t: 'Чатовете с ИИ са лични, така че всичко е наред', why: 'Не са лични като телефонен разговор. Написаното може да се съхранява. Не пишете лични данни в тях.'}]}},
-        {screen: c => app(p, 'Активност в приложенията с Gemini', '<p class="atu"><strong>Изкл.</strong></p>', {color: '#fff'}), done: true,
+        {screen: c => app(p, 'Активност в приложенията с Gemini', '<p class="aa"><strong>Изкл.</strong></p>', {color: '#fff'}), done: true,
          say: '<strong>Браво!</strong> Gemini вече не изскача от бутона за захранване и не пази чатовете ви. При Samsung погледнете и в <strong>Настройки > Galaxy AI</strong>, където всяка функция има собствен превключвател.'},
     ], {});
 
@@ -2414,11 +2414,11 @@
             {id: 'recovery', label: 'Възстановяване на профила'}], {back: 'Профил в Apple'}),
          target: 'recovery', say: '<strong>Двуфакторното удостоверяване</strong> е Включено: добре. Това значи, че ново устройство се нуждае от код от телефона ви, преди да влезе. Сега <strong>докоснете Възстановяване на профила</strong>.'},
         {screen: c => list(p, 'Възстановяване на профила', [{caption: 'КОНТАКТ ЗА ВЪЗСТАНОВЯВАНЕ'}, c.recovery ? {label: 'Sarah', sub: 'Изчакване Sarah да приеме'} : {id: 'add-contact', label: 'Добавяне на контакт за възстановяване…', sub: 'Човек, на когото вярвате и който може да ви помогне да влезете отново в профила си.'}],
-            {back: 'Назад', overlay: c.pickContact ? `<div class="avt"><div class="avs"><p><strong>Изберете контакт за възстановяване</strong></p><button type="button" class="atv" data-tap="pick-sarah">Sarah (дъщеря)</button><button type="button" class="atv" data-tap="pick-dave">Dave</button></div></div>` : ''}),
+            {back: 'Назад', overlay: c.pickContact ? `<div class="ak"><div class="ah"><p><strong>Изберете контакт за възстановяване</strong></p><button type="button" class="ad" data-tap="pick-sarah">Sarah (дъщеря)</button><button type="button" class="ad" data-tap="pick-dave">Dave</button></div></div>` : ''}),
          target: 'add-contact', action: c => { c.pickContact = true; },
          say: 'Ако някога забравите паролата си, <strong>контактът за възстановяване</strong> може да ви получи код, който да ви помогне да влезете. Той не вижда данните ви. <strong>Докоснете Добавяне на контакт за възстановяване.</strong>'},
         {screen: c => list(p, 'Възстановяване на профила', [{caption: 'КОНТАКТ ЗА ВЪЗСТАНОВЯВАНЕ'}, {label: 'Добавяне на контакт за възстановяване…'}],
-            {back: 'Назад', overlay: `<div class="avt"><div class="avs"><p><strong>Изберете контакт за възстановяване</strong></p><button type="button" class="atv" data-tap="pick-sarah">Sarah (дъщеря)</button><button type="button" class="atv" data-tap="pick-dave">Dave</button></div></div>`}),
+            {back: 'Назад', overlay: `<div class="ak"><div class="ah"><p><strong>Изберете контакт за възстановяване</strong></p><button type="button" class="ad" data-tap="pick-sarah">Sarah (дъщеря)</button><button type="button" class="ad" data-tap="pick-dave">Dave</button></div></div>`}),
          target: 'pick-sarah', action: c => { c.pickContact = false; c.recovery = true; }, say: 'Изберете човек, на когото вярвате и който има iPhone. <strong>Докоснете Sarah.</strong>', hints: {'pick-dave': 'За това упражнение изберете Sarah.'}},
         {screen: c => list(p, 'Възстановяване на профила', [{caption: 'КОНТАКТ ЗА ВЪЗСТАНОВЯВАНЕ'}, {label: 'Sarah', sub: 'Изчакване Sarah да приеме'}], {back: 'Назад'}),
          question: {q: 'Някой се обажда и казва, че е от Apple. Моли ви да прочетете 6-цифрения код, който току-що се е появил на телефона ви. Какво правите?', options: [
@@ -2431,18 +2431,18 @@
         {screen: c => settingsList(p, c), target: 'google', say: '<strong>Докоснете Google.</strong>', hint: 'Google е близо до края на списъка.'},
         {screen: () => list(p, 'Google', [{id: 'manage', label: 'Управление на профила ви в Google', sub: 'margaret.smith@example.com'}, {id: 'backup', label: 'Резервно копие'}, {id: 'autofill', label: 'Автоматично попълване'}]),
          target: 'manage', say: '<strong>Докоснете Управление на профила ви в Google.</strong>'},
-        {screen: () => app(p, 'Профил в Google', `<div class="cae"><span class="on">Home</span><span>Personal info</span><span>Data &amp; privacy</span><button type="button" data-tap="tab-security">Security</button></div>
-            <p class="atu">Welcome, Margaret Smith</p>`, {color: '#fff'}),
+        {screen: () => app(p, 'Профил в Google', `<div class="vq"><span class="on">Home</span><span>Personal info</span><span>Data &amp; privacy</span><button type="button" data-tap="tab-security">Security</button></div>
+            <p class="aa">Welcome, Margaret Smith</p>`, {color: '#fff'}),
          target: 'tab-security', say: '<strong>Докоснете Сигурност</strong> най-горе.'},
         {screen: c => list(p, 'Сигурност', [{caption: 'Как влизате в Google'}, {id: '2sv', label: 'Потвърждаване в две стъпки', sub: c.twoOn ? 'Вкл.' : 'Изкл.'}, {label: 'Парола', sub: 'Последно променено преди 2 години'}, {label: 'Телефон за възстановяване', sub: '07700 900123'}]),
          target: '2sv', say: '<strong>Потвърждаването в две стъпки</strong> е изключено. Това значи, че влизането от ново устройство изисква и код, изпратен на телефона ви, така че откраднатата парола не стига. <strong>Докоснете го.</strong>'},
-        {screen: () => list(p, 'Потвърждаване в две стъпки', [], {top: '<p class="atu">Вашият телефонен номер: <strong>07700 900123</strong><br>Ще изпратим код по SMS на този номер, за да проверим, че е ваш.</p><button type="button" class="ato avn" data-tap="send-code">Изпращане на код</button>'}),
+        {screen: () => list(p, 'Потвърждаване в две стъпки', [], {top: '<p class="aa">Вашият телефонен номер: <strong>07700 900123</strong><br>Ще изпратим код по SMS на този номер, за да проверим, че е ваш.</p><button type="button" class="ac aj" data-tap="send-code">Изпращане на код</button>'}),
          target: 'send-code', say: '<strong>Докоснете Изпращане на код.</strong>'},
-        {screen: c => list(p, 'Потвърждаване в две стъпки', [], {top: `<div class="cdf"><strong>СЪОБЩЕНИЯ · сега</strong><span>G-382605 е вашият код за потвърждение от Google.</span></div>
-            <p class="atu">Въведете кода, който изпратихме по SMS на 07700 900123</p>${field('gcode', 'Въведете код', c, 'tel')}<button type="button" class="ato avn" data-tap="verify">Напред</button>`}),
+        {screen: c => list(p, 'Потвърждаване в две стъпки', [], {top: `<div class="mu"><strong>СЪОБЩЕНИЯ · сега</strong><span>G-382605 е вашият код за потвърждение от Google.</span></div>
+            <p class="aa">Въведете кода, който изпратихме по SMS на 07700 900123</p>${field('gcode', 'Въведете код', c, 'tel')}<button type="button" class="ac aj" data-tap="verify">Напред</button>`}),
          target: 'verify', require: c => typed(c, 'gcode').replace(/\D/g, '') === '382605', requireHint: 'Въведете 6-те цифри от съобщението: 382605.',
          say: 'Пристига съобщение с код. <strong>Въведете 382605 в полето</strong> и <strong>докоснете Напред</strong>. <em>(Това е тренировъчен код. Никога не въвеждайте истински код никъде другаде, освен там, където сами сте го поискали.)</em>'},
-        {screen: () => list(p, 'Потвърждаване в две стъпки', [], {top: '<p class="atu">Телефонният ви номер е проверен ⟦check⟧</p><button type="button" class="ato avn" data-tap="turn-on">Включване на потвърждаването в две стъпки</button>'}),
+        {screen: () => list(p, 'Потвърждаване в две стъпки', [], {top: '<p class="aa">Телефонният ви номер е проверен ⟦check⟧</p><button type="button" class="ac aj" data-tap="turn-on">Включване на потвърждаването в две стъпки</button>'}),
          target: 'turn-on', action: c => { c.twoOn = true; }, say: '<strong>Докоснете Включване на потвърждаването в две стъпки.</strong>'},
         {screen: c => list(p, 'Сигурност', [{caption: 'Как влизате в Google'}, {label: 'Потвърждаване в две стъпки', sub: 'Вкл. ⟦check⟧'}, {label: 'Телефон за възстановяване', sub: '07700 900123'}]),
          question: {q: 'Някой се обажда и казва, че е от Google. Моли ви да прочетете кода, който току-що е изпратен на телефона ви. Какво правите?', options: [
@@ -2456,20 +2456,20 @@
     const FB = '#1877f2';
     const fbApp = ['facebook', 'Facebook', FB, ICON.person];
     function fbScreen(p, ctx, page) {
-        const tabs = `<div class="brp"><button type="button" data-tap="tab-home" class="${page === 'feed' ? 'on' : ''}">Home</button>
+        const tabs = `<div class="pn"><button type="button" data-tap="tab-home" class="${page === 'feed' ? 'on' : ''}">Home</button>
             <button type="button" data-tap="tab-friends" class="${page === 'friends' ? 'on' : ''}">Friends${ctx.requestGone ? '' : ' <em>1</em>'}</button>
             <button type="button" data-tap="tab-menu" class="${page === 'menu' ? 'on' : ''}">Menu</button></div>`;
         let inner;
         if (page === 'feed') {
-            inner = `<div class="bmf"><strong>${avatar('J', '#a78bfa')} Jean Smith</strong><p>Прекрасна разходка по крайбрежната улица тази сутрин! 🌊</p><div class="bwg">🌅</div></div>
-                <div class="bmf"><strong>${avatar('B', '#f59e0b')} Bridlington Walkers</strong><p>Следваща разходка: събота, 10 ч., от пристанището.</p></div>`;
+            inner = `<div class="jp"><strong>${avatar('J', '#a78bfa')} Jean Smith</strong><p>Прекрасна разходка по крайбрежната улица тази сутрин! 🌊</p><div class="zr">🌅</div></div>
+                <div class="jp"><strong>${avatar('B', '#f59e0b')} Bridlington Walkers</strong><p>Следваща разходка: събота, 10 ч., от пристанището.</p></div>`;
         } else if (page === 'friends') {
-            inner = ctx.requestGone ? '<p class="atu">Няма нови покани за приятелство.</p>'
-                : `<p class="atu"><strong>Friend requests</strong></p><div class="brg">${avatar('J', '#a78bfa')}<span><strong>Jean Smith</strong><small>1 mutual friend · Joined 2 days ago</small>
-                    <span class="cas"><button type="button" class="ato auo" data-tap="confirm-jean">Confirm</button><button type="button" class="ato" data-tap="delete-jean">Delete</button></span></span></div>`;
+            inner = ctx.requestGone ? '<p class="aa">Няма нови покани за приятелство.</p>'
+                : `<p class="aa"><strong>Friend requests</strong></p><div class="qg">${avatar('J', '#a78bfa')}<span><strong>Jean Smith</strong><small>1 mutual friend · Joined 2 days ago</small>
+                    <span class="lm"><button type="button" class="ac ae" data-tap="confirm-jean">Confirm</button><button type="button" class="ac" data-tap="delete-jean">Delete</button></span></span></div>`;
         } else {
-            inner = `<div class="awg"><div class="aub"><strong>Margaret Smith</strong><small>Вижте профила си</small></div>
-                <button type="button" class="aub" data-tap="settings"><strong>Настройки и поверителност</strong></button><div class="aub"><strong>Помощ и поддръжка</strong></div></div>`;
+            inner = `<div class="ao"><div class="af"><strong>Margaret Smith</strong><small>Вижте профила си</small></div>
+                <button type="button" class="af" data-tap="settings"><strong>Настройки и поверителност</strong></button><div class="af"><strong>Помощ и поддръжка</strong></div></div>`;
         }
         return app(p, 'Facebook', inner + tabs, {back: false, color: '#fff'});
     }
@@ -2480,16 +2480,16 @@
         {screen: c => fbScreen(p, c, 'menu'), target: 'settings', say: '<strong>Докоснете Настройки и поверителност</strong>.'},
         {screen: c => list(p, 'Настройки', [{caption: 'Аудитория и видимост'}, {id: 'posts', label: 'Публикации', sub: 'Кой може да вижда бъдещите ви публикации: ' + (c.audience || 'Публично')}, {label: 'Подробности за профила'}, {label: 'Как хората ви намират и се свързват с вас'},
             {caption: 'Вашата активност'}, {label: 'Дневник на активността'}],
-            {overlay: c.audPick ? `<div class="avt"><div class="avs"><p><strong>Кой може да вижда бъдещите ви публикации?</strong></p>
-                <button type="button" class="atv" data-tap="aud-public">⟦globe⟧ Публично<small>Всеки във Facebook или извън него</small></button>
-                <button type="button" class="atv" data-tap="aud-friends">⟦users⟧ Приятели<small>Вашите приятели във Facebook</small></button>
-                <button type="button" class="atv" data-tap="aud-me">⟦lock⟧ Само аз</button></div></div>` : ''}),
+            {overlay: c.audPick ? `<div class="ak"><div class="ah"><p><strong>Кой може да вижда бъдещите ви публикации?</strong></p>
+                <button type="button" class="ad" data-tap="aud-public">⟦globe⟧ Публично<small>Всеки във Facebook или извън него</small></button>
+                <button type="button" class="ad" data-tap="aud-friends">⟦users⟧ Приятели<small>Вашите приятели във Facebook</small></button>
+                <button type="button" class="ad" data-tap="aud-me">⟦lock⟧ Само аз</button></div></div>` : ''}),
          target: 'posts', action: c => { c.audPick = true; }, say: 'Публикациите ви са <strong>Публични</strong>: всеки по света може да ги вижда. <strong>Докоснете Публикации.</strong>'},
         {screen: c => list(p, 'Настройки', [{caption: 'Аудитория и видимост'}, {label: 'Публикации', sub: 'Кой може да вижда бъдещите ви публикации: Публично'}],
-            {overlay: `<div class="avt"><div class="avs"><p><strong>Кой може да вижда бъдещите ви публикации?</strong></p>
-                <button type="button" class="atv" data-tap="aud-public">⟦globe⟧ Публично<small>Всеки във Facebook или извън него</small></button>
-                <button type="button" class="atv" data-tap="aud-friends">⟦users⟧ Приятели<small>Вашите приятели във Facebook</small></button>
-                <button type="button" class="atv" data-tap="aud-me">⟦lock⟧ Само аз</button></div></div>`}),
+            {overlay: `<div class="ak"><div class="ah"><p><strong>Кой може да вижда бъдещите ви публикации?</strong></p>
+                <button type="button" class="ad" data-tap="aud-public">⟦globe⟧ Публично<small>Всеки във Facebook или извън него</small></button>
+                <button type="button" class="ad" data-tap="aud-friends">⟦users⟧ Приятели<small>Вашите приятели във Facebook</small></button>
+                <button type="button" class="ad" data-tap="aud-me">⟦lock⟧ Само аз</button></div></div>`}),
          target: 'aud-friends', action: c => { c.audPick = false; c.audience = 'Приятели'; }, say: '<strong>Докоснете Приятели.</strong>',
          hints: {'aud-public': 'Публично е това, което беше. Докоснете Приятели.', 'aud-me': '„Само аз“ значи, че никой друг не вижда публикациите ви. Докоснете Приятели.'}},
         {screen: c => list(p, 'Настройки', [{caption: 'Аудитория и видимост'}, {label: 'Публикации', sub: 'Кой може да вижда бъдещите ви публикации: Приятели ⟦check⟧'}, {id: 'back-feed', label: '‹ Обратно към Facebook'}]),
@@ -2508,26 +2508,26 @@
     // Health, money and travel: bus directions with Maps
     // ======================================================================================
     function busMaps(p, ctx, page) {
-        const top = `<div class="bds"><button type="button" class="bht" data-tap="search">${ICON.search}<span>${ctx.place ? 'Hull Paragon Interchange' : 'Търсене тук'}</span></button></div>`;
+        const top = `<div class="eg"><button type="button" class="eo" data-tap="search">${ICON.search}<span>${ctx.place ? 'Hull Paragon Interchange' : 'Търсене тук'}</span></button></div>`;
         let card = '';
         if (page === 'suggest') {
-            card = `<div class="bot"><button type="button" class="aub" data-tap="place-hull"><strong>Hull Paragon Interchange</strong><small>Автобусна и жп гара, Hull</small></button>
-                <div class="aub"><strong>Hull Royal Infirmary</strong><small>Болница, Hull</small></div><div class="aub"><strong>Hull Minster</strong><small>Църква, Hull</small></div></div>`;
+            card = `<div class="hm"><button type="button" class="af" data-tap="place-hull"><strong>Hull Paragon Interchange</strong><small>Автобусна и жп гара, Hull</small></button>
+                <div class="af"><strong>Hull Royal Infirmary</strong><small>Болница, Hull</small></div><div class="af"><strong>Hull Minster</strong><small>Църква, Hull</small></div></div>`;
         } else if (page === 'place') {
-            card = '<div class="bbc"><strong>Hull Paragon Interchange</strong><small>Автобусна и жп гара · 25 мили</small><button type="button" class="ato auo" data-tap="directions">Упътвания</button></div>';
+            card = '<div class="cb"><strong>Hull Paragon Interchange</strong><small>Автобусна и жп гара · 25 мили</small><button type="button" class="ac ae" data-tap="directions">Упътвания</button></div>';
         } else if (page === 'modes' || page === 'routes') {
             const modes = [['car', '⟦car⟧ 40 min'], ['bus', '⟦bus⟧ 1 hr 25'], ['walk', '⟦footprints⟧ 8 hr']].map(([id, t]) =>
                 `<button type="button" data-tap="mode-${id}" class="${page === 'routes' && id === 'bus' ? 'on' : (page === 'modes' && id === 'car' ? 'on' : '')}">${t}</button>`).join('');
-            const routes = page === 'routes' ? `<button type="button" class="aub" data-tap="route-1"><strong>10:15 → 11:40</strong><small>⟦bus⟧ 121 · Leaves Bridlington Bus Station · <b class="biz">On time</b></small></button>
-                <div class="aub"><strong>11:15 → 12:40</strong><small>⟦bus⟧ 121 · Every hour</small></div>` : '<div class="aub"><strong>40 мин (25 мили)</strong><small>Най-бърз маршрут, по A614</small></div>';
-            card = `<div class="bbc anz"><div class="cbc">${modes}</div>${routes}</div>`;
+            const routes = page === 'routes' ? `<button type="button" class="af" data-tap="route-1"><strong>10:15 → 11:40</strong><small>⟦bus⟧ 121 · Leaves Bridlington Bus Station · <b class="xg">On time</b></small></button>
+                <div class="af"><strong>11:15 → 12:40</strong><small>⟦bus⟧ 121 · Every hour</small></div>` : '<div class="af"><strong>40 мин (25 мили)</strong><small>Най-бърз маршрут, по A614</small></div>';
+            card = `<div class="cb asr"><div class="nb">${modes}</div>${routes}</div>`;
         } else if (page === 'trip') {
-            card = `<div class="bbc anz"><strong>10:15 → 11:40</strong><ol class="bqu"><li>⟦footprints⟧ Пеша 4 мин до <strong>Bridlington Bus Station</strong>, перон 3</li>
-                <li>⟦bus⟧ <strong>121</strong> към Hull · 10:15 · <b class="biz">На време</b></li><li>Слезте на <strong>Hull Paragon Interchange</strong> (24 спирки)</li></ol>
-                <button type="button" class="ato auo" data-tap="start">Старт</button></div>`;
+            card = `<div class="cb asr"><strong>10:15 → 11:40</strong><ol class="aaz"><li>⟦footprints⟧ Пеша 4 мин до <strong>Bridlington Bus Station</strong>, перон 3</li>
+                <li>⟦bus⟧ <strong>121</strong> към Hull · 10:15 · <b class="xg">На време</b></li><li>Слезте на <strong>Hull Paragon Interchange</strong> (24 спирки)</li></ol>
+                <button type="button" class="ac ae" data-tap="start">Старт</button></div>`;
         }
-        return `<div class="aut bfu ph-${p}">${statusBar(p)}<div class="bfp">${page === 'place' || page === 'trip' ? '<span class="bdy" aria-hidden="true"></span>' : ''}<span class="bce" aria-hidden="true"></span>
-            ${page === 'modes' || page === 'routes' || page === 'trip' ? '<span class="bue" aria-hidden="true"></span>' : ''}</div>${page === 'map' || page === 'suggest' || page === 'place' ? top : ''}${card}${homeIndicator(p)}</div>`;
+        return `<div class="ab dz ph-${p}">${statusBar(p)}<div class="fu">${page === 'place' || page === 'trip' ? '<span class="if" aria-hidden="true"></span>' : ''}<span class="ee" aria-hidden="true"></span>
+            ${page === 'modes' || page === 'routes' || page === 'trip' ? '<span class="vw" aria-hidden="true"></span>' : ''}</div>${page === 'map' || page === 'suggest' || page === 'place' ? top : ''}${card}${homeIndicator(p)}</div>`;
     }
 
     SCENARIOS['bus-maps'] = (p) => withCtx([
@@ -2553,22 +2553,22 @@
     function dialer(p, shown, opts = {}) {
         const keys = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '*', '0', '#'];
         const id = k => 'k' + (k === '*' ? 'star' : k === '#' ? 'hash' : k);
-        return `<div class="aut cen ph-${p}">${statusBar(p)}
-            <div class="cfr">${esc(shown || '')}<span class="cdh"></span></div>
-            <div class="cbp">${keys.map(k => `<button type="button" data-tap="${id(k)}">${k}</button>`).join('')}</div>
-            <div class="cbi"><button type="button" class="bfy" data-tap="call" aria-label="Call">${UI.phone}</button></div>
+        return `<div class="ab tq ph-${p}">${statusBar(p)}
+            <div class="ne">${esc(shown || '')}<span class="oj"></span></div>
+            <div class="ri">${keys.map(k => `<button type="button" data-tap="${id(k)}">${k}</button>`).join('')}</div>
+            <div class="pg"><button type="button" class="gd" data-tap="call" aria-label="Call">${UI.phone}</button></div>
             ${opts.overlay || ''}${homeIndicator(p)}</div>`;
     }
     const dialKeys = s => [...s].map(k => 'k' + (k === '*' ? 'star' : k === '#' ? 'hash' : k));
 
     function lockScreen(p, notif, opts = {}) {
-        return `<div class="bvg ph-${p}">${statusBar(p)}<div class="cec"><small>${NOW.long()}</small>${NOW.time()}</div>
-            ${notif ? `<button type="button" class="cba" data-tap="${notif.id}"><strong>${notif.app} · now</strong><span><b>${notif.title}</b>${notif.text}</span></button>` : ''}
+        return `<div class="xy ph-${p}">${statusBar(p)}<div class="qm"><small>${NOW.long()}</small>${NOW.time()}</div>
+            ${notif ? `<button type="button" class="my" data-tap="${notif.id}"><strong>${notif.app} · now</strong><span><b>${notif.title}</b>${notif.text}</span></button>` : ''}
             ${opts.extra || ''}${homeIndicator(p)}</div>`;
     }
 
-    const sheet = (title, rows) => `<div class="avt"><div class="avs">${title ? `<p><strong>${title}</strong></p>` : ''}${rows.map(([id, label, sub]) =>
-        `<button type="button" class="atv" data-tap="${id}">${label}${sub ? `<small>${sub}</small>` : ''}</button>`).join('')}</div></div>`;
+    const sheet = (title, rows) => `<div class="ak"><div class="ah">${title ? `<p><strong>${title}</strong></p>` : ''}${rows.map(([id, label, sub]) =>
+        `<button type="button" class="ad" data-tap="${id}">${label}${sub ? `<small>${sub}</small>` : ''}</button>`).join('')}</div></div>`;
 
     // ======================================================================================
     // Course: In an emergency
@@ -2626,7 +2626,7 @@
             {screen: c => list(p, 'Безжични спешни сигнали', [{label: 'Разрешаване на сигнали', toggle: true}, {label: 'Екстремни заплахи', toggle: true}, {id: 'severe', label: 'Сериозни заплахи', toggle: !!c.severe}, {label: 'Тестови сигнали', toggle: false}]),
              target: 'severe', action: c => { c.severe = true; }, say: '<strong>Сериозните заплахи</strong> са изключени. <strong>Докоснете ги, за да ги включите.</strong>'},
         ]),
-        {screen: () => home(p) + `<div class="cbe"><strong>⟦triangle-alert⟧ Спешен сигнал: Сериозен</strong><p>Очаква се тежко наводнение близо до крайбрежната улица. Преместете се на по-високо място. Повече на gov.uk/alerts</p><button type="button" data-tap="ok">OK</button></div>`,
+        {screen: () => home(p) + `<div class="oz"><strong>⟦triangle-alert⟧ Спешен сигнал: Сериозен</strong><p>Очаква се тежко наводнение близо до крайбрежната улица. Преместете се на по-високо място. Повече на gov.uk/alerts</p><button type="button" data-tap="ok">OK</button></div>`,
          target: 'ok', say: 'Така изглежда един сигнал. Издава силен звук на сирена около 10 секунди, дори на тих режим. <strong>Докоснете OK.</strong> <em>(Само за упражнение.)</em>'},
         {screen: () => home(p), question: {q: 'Пристига сигнал, докато шофирате. Какво трябва да направите?', options: [
             {t: 'Спирам на безопасно място, преди да го прочета', ok: true, why: 'Да. Никога не четете телефона си, докато шофирате. Спрете безопасно, после прочетете.'},
@@ -2677,40 +2677,40 @@
         {screen: () => lockScreen(p, {id: 'alert', app: p === 'ios' ? 'FIND MY' : 'СИГНАЛ ЗА ПРОСЛЕДЯВАНЕ', title: p === 'ios' ? 'AirTag, намерен да се движи с вас' : 'Непознато проследяващо устройство пътува с вас',
             text: '<br>Собственикът му може да вижда местоположението на този предмет.'}),
          target: 'alert', say: 'Телефонът ви е забелязал проследяващо устройство, което не е ваше и се движи с вас. Без паника: често е на член на семейството по погрешка. <strong>Докоснете сигнала.</strong>'},
-        {screen: c => app(p, p === 'ios' ? 'Непознат AirTag' : 'Непознато проследяващо устройство', `<div class="bny"><span class="bce"></span><span class="bwz"></span></div>
-            <p class="atu">Виждано с вас от <strong>10:12</strong> днес, на 4 места.</p>
-            <button type="button" class="ato auo" data-tap="play">Пускане на звук</button>
-            <button type="button" class="avp" data-tap="learn">Научете повече за този ${p === 'ios' ? 'AirTag' : 'Проследяващо устройство'}</button>
-            <button type="button" class="avp" data-tap="disable">Инструкции за изключване</button>`, {color: '#fff'}),
+        {screen: c => app(p, p === 'ios' ? 'Непознат AirTag' : 'Непознато проследяващо устройство', `<div class="ky"><span class="ee"></span><span class="aav"></span></div>
+            <p class="aa">Виждано с вас от <strong>10:12</strong> днес, на 4 места.</p>
+            <button type="button" class="ac ae" data-tap="play">Пускане на звук</button>
+            <button type="button" class="ag" data-tap="learn">Научете повече за този ${p === 'ios' ? 'AirTag' : 'Проследяващо устройство'}</button>
+            <button type="button" class="ag" data-tap="disable">Инструкции за изключване</button>`, {color: '#fff'}),
          target: 'play', action: c => { c.played = true; }, say: 'Картата показва къде е било с вас. <strong>Докоснете Пускане на звук,</strong> за да го намерите.'},
-        {screen: () => app(p, p === 'ios' ? 'Непознат AirTag' : 'Непознато проследяващо устройство', '<p class="atu">⟦volume-2⟧ <strong>Възпроизвеждане на звук…</strong><br>Ослушайте се за цвърчащ звук.</p>', {color: '#fff'}),
+        {screen: () => app(p, p === 'ios' ? 'Непознат AirTag' : 'Непознато проследяващо устройство', '<p class="aa">⟦volume-2⟧ <strong>Възпроизвеждане на звук…</strong><br>Ослушайте се за цвърчащ звук.</p>', {color: '#fff'}),
          question: {q: 'Чувате слабо цвърчене. Къде трябва да потърсите?', options: [
             {t: 'В чанти, джобове на палто, в колата и в неща, които сте взели назаем', ok: true, why: 'Да. Проследяващите устройства са малки, колкото голяма монета, и често са пъхнати в хастар, джобове или коли.'},
             {t: 'Никъде, просто го игнорирам', why: 'Струва си да го намерите. Проверете чантите, джобовете и колата си: може да е просто на член на семейството.'}]}},
-        {screen: c => app(p, 'Проследяващото устройство е намерено', `<p class="atu">Доближете горната част на телефона до проследяващото устройство, за да видите повече за него.</p>
-            <div class="cfw" aria-hidden="true"></div><button type="button" class="ato auo" data-tap="scan">Доближете до устройството</button>`, {color: '#fff'}),
+        {screen: c => app(p, 'Проследяващото устройство е намерено', `<p class="aa">Доближете горната част на телефона до проследяващото устройство, за да видите повече за него.</p>
+            <div class="nr" aria-hidden="true"></div><button type="button" class="ac ae" data-tap="scan">Доближете до устройството</button>`, {color: '#fff'}),
          target: 'scan', say: 'Намерихте го в хастара на палтото си. <strong>Докоснете Доближете до устройството,</strong> за да видите на кого принадлежи.'},
-        {screen: () => app(p, 'За това проследяващо устройство', '<p class="atu"><strong>Не е в режим на изгубено</strong><br>Сериен номер: P4R7-ACT1CE<br>Данните за собственика се споделят само с полицията.</p>', {color: '#fff'}),
+        {screen: () => app(p, 'За това проследяващо устройство', '<p class="aa"><strong>Не е в режим на изгубено</strong><br>Сериен номер: P4R7-ACT1CE<br>Данните за собственика се споделят само с полицията.</p>', {color: '#fff'}),
          question: {q: 'Не е на член на семейството и се притеснявате, че някой го е скрил, за да ви следи. Какво правите?', options: [
             {t: 'Пазя го и го занасям в полицията (или звъня на 999, ако съм в опасност)', ok: true, why: 'Да. Не го изхвърляйте: полицията може да открие собственика му. National Stalking Helpline е на 0808 802 0300.'},
             {t: 'Хвърлям го в боклука', why: 'Може да е доказателство и полицията може да открие собственика. Пазете го и го занесете на полицията или звъннете на 999, ако сте в опасност.'}]}},
-        {screen: () => app(p, 'За това проследяващо устройство', '<p class="atu">Помощ: National Stalking Helpline 0808 802 0300<br>Domestic Abuse Helpline (24 часа) 0808 2000 247</p>', {color: '#fff'}), done: true,
+        {screen: () => app(p, 'За това проследяващо устройство', '<p class="aa">Помощ: National Stalking Helpline 0808 802 0300<br>Domestic Abuse Helpline (24 часа) 0808 2000 247</p>', {color: '#fff'}), done: true,
          say: '<strong>Браво!</strong> Знаете как да намерите проследяващо устройство и какво да направите. ' + (p === 'android' ? 'Проверете дали сигналите са включени в <strong>Настройки > Безопасност и спешни случаи > Сигнали за непознати проследяващи устройства</strong>.' : 'iPhone проверяват за проследяващи устройства автоматично.')},
     ], {});
 
-    const w3wApp = ['w3w', 'what3words', '#e11d48', '<span class="bdq">///</span>'];
+    const w3wApp = ['w3w', 'what3words', '#e11d48', '<span class="dv">///</span>'];
     SCENARIOS['lost-999'] = (p) => withCtx([
         {screen: () => homeWith(p, [w3wApp]), target: 'w3w',
          say: 'Намирате се на пътека по скала и някой е паднал. Няма адрес. Когато звъните на 999, повечето телефони изпращат местоположението ви автоматично, но три думи също помагат. <strong>Отворете what3words.</strong> <em>(Тренировъчна версия.)</em>'},
-        {screen: c => `<div class="aut bfu ph-${p}">${statusBar(p)}<div class="bfp bwr"><span class="bce"></span><span class="bse"></span></div>
-            <div class="bbc"><strong class="btk">///puffin.chalk.lantern</strong><small>Near Flamborough, East Riding (practice)</small>
-            <button type="button" class="ato auo" data-tap="got-it">I've got my 3 words</button></div>${homeIndicator(p)}</div>`,
+        {screen: c => `<div class="ab dz ph-${p}">${statusBar(p)}<div class="fu aan"><span class="ee"></span><span class="rb"></span></div>
+            <div class="cb"><strong class="tk">///puffin.chalk.lantern</strong><small>Near Flamborough, East Riding (practice)</small>
+            <button type="button" class="ac ae" data-tap="got-it">I've got my 3 words</button></div>${homeIndicator(p)}</div>`,
          target: 'got-it', say: 'Синята точка сте вие. Всеки квадрат от 3 метра има свои три думи. Вашите са <strong>puffin.chalk.lantern</strong>. Изчакайте за момент точката да се установи, после <strong>докоснете „Имам си 3-те думи“</strong>.'},
         {screen: () => home(p), target: 'phone', say: 'Сега звъннете на 999. <strong>Отворете приложението Телефон.</strong> <em>(Само за упражнение: никога не звъните на 999 за проба.)</em>'},
         {screen: c => dialer(p, '999'.slice(0, c.pos)), sequence: dialKeys('999'), say: '<strong>Въведете 999.</strong>'},
         {screen: () => dialer(p, '999'), target: 'call', say: '<strong>Докоснете зеления бутон за обаждане.</strong>'},
-        {screen: () => `<div class="bak ${p}">${statusBar(p)}<div class="aza">${avatar('9', '#dc2626')}<strong>999</strong><small>Спешно обаждане · 0:08</small></div>
-            <p class="bew">„Спешна помощ, коя служба? … Линейка. Какво е точното местоположение на спешния случай?“</p>${homeIndicator(p)}</div>`,
+        {screen: () => `<div class="as ${p}">${statusBar(p)}<div class="ax">${avatar('9', '#dc2626')}<strong>999</strong><small>Спешно обаждане · 0:08</small></div>
+            <p class="bq">„Спешна помощ, коя служба? … Линейка. Какво е точното местоположение на спешния случай?“</p>${homeIndicator(p)}</div>`,
          question: {q: 'Операторът пита къде сте. Какво казвате?', options: [
             {t: '„На пътеката по скалата съм. Адресът ми в what3words е puffin, chalk, lantern.“', ok: true, why: 'Да. Кажете къде сте със свои думи, после дайте трите думи. Преведете буква по буква всяка дума, ако поискат.'},
             {t: '„Не знам, някъде близо до морето“', why: 'Ще се опитат да ви намерят, но трите думи ви определят с точност до 3 метра. Прочетете ги от приложението.'}]}},
@@ -2724,8 +2724,8 @@
     // Course: Fixing common problems
     // ======================================================================================
     function frozen(p, ctx) {
-        if (ctx.booting) return `<div class="bvf">${ctx.busy ? `<span class="bsi">${p === 'ios' ? '' : '◉'}</span>` : ''}${homeIndicator(p)}</div>`;
-        return `<div class="aut bod ph-${p}">${statusBar(p)}<div class="cdi"><p>⟦hourglass⟧</p><p>Не отговаря</p></div>${edgeButtons(p)}${homeIndicator(p)}</div>`;
+        if (ctx.booting) return `<div class="xx">${ctx.busy ? `<span class="sf">${p === 'ios' ? '' : '◉'}</span>` : ''}${homeIndicator(p)}</div>`;
+        return `<div class="ab ni ph-${p}">${statusBar(p)}<div class="ok"><p>⟦hourglass⟧</p><p>Не отговаря</p></div>${edgeButtons(p)}${homeIndicator(p)}</div>`;
     }
     SCENARIOS['frozen-phone'] = (p) => withCtx([
         {screen: c => frozen(p, c), question: {q: 'Телефонът ви е забил: докосването не прави нищо и не се изключва по обичайния начин. Голям проблем ли е това?', options: [
@@ -2747,14 +2747,14 @@
 
     function quickPanel(p, ctx) {
         const plane = !!ctx.plane;
-        return `<div class="bmr ${p}">${statusBar(p)}<div class="bvp">
-            <button type="button" class="bez${plane ? ' on' : ''}" data-tap="airplane">⟦plane⟧ Airplane mode<small>${plane ? 'Вкл.' : 'Изкл.'}</small></button>
-            <span class="bez${plane ? '' : ' on'}">⟦signal⟧ Mobile data<small>${plane ? 'Изкл.' : (ctx.signal ? 'Вкл. · 4G' : 'Няма покритие')}</small></span>
-            <span class="bez on">Wi-Fi<small>${plane ? 'Изкл.' : 'Начало'}</small></span><span class="bez">⟦flashlight⟧ Torch<small>Off</small></span></div>
-            <button type="button" class="bjo" data-tap="close">${p === 'ios' ? 'Плъзнете нагоре, за да затворите' : 'Затвори'}</button>${homeIndicator(p)}</div>`;
+        return `<div class="hc ${p}">${statusBar(p)}<div class="yh">
+            <button type="button" class="ei${plane ? ' on' : ''}" data-tap="airplane">⟦plane⟧ Airplane mode<small>${plane ? 'Вкл.' : 'Изкл.'}</small></button>
+            <span class="ei${plane ? '' : ' on'}">⟦signal⟧ Mobile data<small>${plane ? 'Изкл.' : (ctx.signal ? 'Вкл. · 4G' : 'Няма покритие')}</small></span>
+            <span class="ei on">Wi-Fi<small>${plane ? 'Изкл.' : 'Начало'}</small></span><span class="ei">⟦flashlight⟧ Torch<small>Off</small></span></div>
+            <button type="button" class="fv" data-tap="close">${p === 'ios' ? 'Плъзнете нагоре, за да затворите' : 'Затвори'}</button>${homeIndicator(p)}</div>`;
     }
     SCENARIOS['airplane-reset'] = (p) => withCtx([
-        {screen: () => home(p, {pull: true}).replace('<span class="bff">', '<span class="bff"><span class="bwi">Няма покритие</span>'), target: 'pull-down',
+        {screen: () => home(p, {pull: true}).replace('<span class="cg">', '<span class="cg"><span class="zu">Няма покритие</span>'), target: 'pull-down',
          say: 'Телефонът ви показва <strong>Няма покритие</strong>, макар тази сутрин да работеше. Бързо решение е да включите и изключите самолетния режим, което го кара да се свърже отново. ' + (p === 'ios' ? '<strong>Плъзнете надолу от горния десен ъгъл</strong> (или докоснете лентата).' : '<strong>Плъзнете надолу от горния край</strong> (или докоснете лентата).')},
         {screen: c => quickPanel(p, c), target: 'airplane', action: c => { c.plane = true; }, say: '<strong>Докоснете Самолетен режим,</strong> за да го включите. Всичко безжично се изключва.'},
         {screen: c => quickPanel(p, c), wait: 1200, target: 'airplane', action: c => { c.plane = false; c.signal = true; }, say: 'Изчакайте около 10 секунди… после <strong>докоснете Самолетен режим отново,</strong> за да го изключите.'},
@@ -2764,9 +2764,9 @@
         {screen: c => quickPanel(p, c), done: true, say: '<strong>Браво!</strong> Ако самолетният режим не помогне, рестартирайте телефона. Още няма покритие? Проверете уебсайта на оператора си за проблеми във вашия район.'},
     ], {});
 
-    const bubbleApp = ['bubble', 'Bubble Pop', '#f472b6', '<span class="bdq">●</span>'];
+    const bubbleApp = ['bubble', 'Bubble Pop', '#f472b6', '<span class="dv">●</span>'];
     SCENARIOS['notifications'] = (p) => withCtx([
-        {screen: () => homeWith(p, [bubbleApp]) + '<button type="button" class="bde" data-tap="notif"><strong>BUBBLE POP · сега</strong><span>🎁 БЕЗПЛАТНИТЕ ви животи ви чакат! Върнете се и играйте! 🎉</span></button>',
+        {screen: () => homeWith(p, [bubbleApp]) + '<button type="button" class="cx" data-tap="notif"><strong>BUBBLE POP · сега</strong><span>🎁 БЕЗПЛАТНИТЕ ви животи ви чакат! Върнете се и играйте! 🎉</span></button>',
          target: 'settings', say: 'Една игра непрекъснато бръмчи с безсмислени съобщения. Можете да изключите известията на всяко приложение. <strong>Докоснете Настройки,</strong> не съобщението.', hints: {notif: 'Това отваря играта. Докоснете Настройки.'}},
         {screen: c => settingsList(p, c), target: 'notifications', say: '<strong>Докоснете Известия.</strong>'},
         {screen: () => p === 'ios'
@@ -2789,9 +2789,9 @@
     ], {});
 
     SCENARIOS['autocorrect'] = (p) => withCtx([
-        {screen: () => `<div class="aut bca ph-${p}">${statusBar(p)}<div class="bcj"><strong>Sarah</strong></div>
-            <div class="ayu"><div class="awc me bav"><span>Ще се видим в патешкия градински център x</span><small>10:20</small></div></div>
-            <div class="azk"><span class="bfx">Текстово съобщение</span></div>${homeIndicator(p)}</div>`,
+        {screen: () => `<div class="ab cr ph-${p}">${statusBar(p)}<div class="bz"><strong>Sarah</strong></div>
+            <div class="ar"><div class="al me gz"><span>Ще се видим в патешкия градински център x</span><small>10:20</small></div></div>
+            <div class="bl"><span class="fd">Текстово съобщение</span></div>${homeIndicator(p)}</div>`,
          question: {q: 'Написахте „Dunnington garden centre“ и телефонът го промени. Защо?', options: [
             {t: 'Автокорекцията е отгатнала грешна дума', ok: true, why: 'Да. Автокорекцията заменя думи, които не познава. Можете да я изключите или да я научите на нови думи.'},
             {t: 'Телефонът е развален', why: 'Това е просто автокорекция, която гадае. Можете да я изключите или да я научите на думи.'}]}},
@@ -2841,12 +2841,12 @@
     // Extra lessons for existing courses
     // ======================================================================================
     function scamCall(p, ctx) {
-        return `<div class="bak ${p}">${statusBar(p)}<div class="aza">${avatar('?', '#64748b')}<strong>07700 900555</strong><small>${ctx.answered ? '0:21' : 'mobile'}</small></div>
-            ${ctx.answered ? `<p class="bew">„${ctx.said || 'Бабо? Аз съм, Tom! Изгубих телефона си и съм в беда. Трябват ми £400 за глоба, днес. Моля те, не казвай на мама!'}“</p>
-            <div class="ccz"><button type="button" data-tap="ask-phrase">Поискайте семейната тайна фраза</button><button type="button" data-tap="send-money">Кажете, че ще изпратите парите</button></div>
-            <div class="baz bka"><button type="button" class="bbz" data-tap="end" aria-label="End call">${UI.hangup}</button></div>`
-            : `<div class="baz"><button type="button" class="bbz" data-tap="decline" aria-label="Decline">${UI.hangup}</button><button type="button" class="bfy" data-tap="answer" aria-label="Answer">${UI.phone}</button></div>
-            <p class="bhr"><span>Decline</span><span>Answer</span></p>`}${homeIndicator(p)}</div>`;
+        return `<div class="as ${p}">${statusBar(p)}<div class="ax">${avatar('?', '#64748b')}<strong>07700 900555</strong><small>${ctx.answered ? '0:21' : 'mobile'}</small></div>
+            ${ctx.answered ? `<p class="bq">„${ctx.said || 'Бабо? Аз съм, Tom! Изгубих телефона си и съм в беда. Трябват ми £400 за глоба, днес. Моля те, не казвай на мама!'}“</p>
+            <div class="lt"><button type="button" data-tap="ask-phrase">Поискайте семейната тайна фраза</button><button type="button" data-tap="send-money">Кажете, че ще изпратите парите</button></div>
+            <div class="ay ja"><button type="button" class="cq" data-tap="end" aria-label="End call">${UI.hangup}</button></div>`
+            : `<div class="ay"><button type="button" class="cq" data-tap="decline" aria-label="Decline">${UI.hangup}</button><button type="button" class="gd" data-tap="answer" aria-label="Answer">${UI.phone}</button></div>
+            <p class="dr"><span>Decline</span><span>Answer</span></p>`}${homeIndicator(p)}</div>`;
     }
     SCENARIOS['voice-clone'] = (p) => withCtx([
         {screen: c => scamCall(p, c), target: 'answer', action: c => { c.answered = true; }, say: 'Звъни непознат номер. <strong>Отговорете,</strong> за да упражните какво да правите.', hints: {decline: 'В истинския живот е нормално да отхвърлите! За това упражнение докоснете Отговор.'}},
@@ -2860,28 +2860,28 @@
         {screen: () => home(p), target: 'phone', say: 'Ако обаждането е за банковата ви сметка, можете да звъннете на <strong>159</strong>, за да се свържете безопасно със своята банка. <strong>Отворете приложението Телефон</strong>, за да упражните.'},
         {screen: c => dialer(p, '159'.slice(0, c.pos)), sequence: dialKeys('159'), say: '<strong>Въведете 159.</strong>'},
         {screen: () => dialer(p, '159'), target: 'call', say: '<strong>Докоснете зеления бутон за обаждане.</strong> <em>(Само за упражнение: нищо не се набира.)</em>'},
-        {screen: () => `<div class="bak ${p}">${statusBar(p)}<div class="aza">${avatar('£', '#0f766e')}<strong>159</strong><small>Stop Scams UK</small></div>
-            <p class="bew">„Добре дошли в 159. Моля, кажете името на банката си и ще ви свържем.“</p>${homeIndicator(p)}</div>`, done: true,
+        {screen: () => `<div class="as ${p}">${statusBar(p)}<div class="ax">${avatar('£', '#0f766e')}<strong>159</strong><small>Stop Scams UK</small></div>
+            <p class="bq">„Добре дошли в 159. Моля, кажете името на банката си и ще ви свържем.“</p>${homeIndicator(p)}</div>`, done: true,
          say: '<strong>Браво!</strong> 159 ви свързва с вашата истинска банка. Договорете тайна фраза със семейството си лично и никога не я публикувайте онлайн.'},
     ], {});
 
     SCENARIOS['new-phone'] = (p) => withCtx([
-        {screen: () => `<div class="bdt ph-${p}">${statusBar(p)}<h3>${p === 'ios' ? 'Здравейте' : 'Здравейте'}</h3><button type="button" class="ato auo" data-tap="start">${p === 'ios' ? 'Плъзнете нагоре, за да отворите' : 'Начало'}</button>${homeIndicator(p)}</div>`,
+        {screen: () => `<div class="fl ph-${p}">${statusBar(p)}<h3>${p === 'ios' ? 'Здравейте' : 'Здравейте'}</h3><button type="button" class="ac ae" data-tap="start">${p === 'ios' ? 'Плъзнете нагоре, за да отворите' : 'Начало'}</button>${homeIndicator(p)}</div>`,
          target: 'start', say: `Новият ви телефон е извън кутията и включен. Дръжте <strong>стария си телефон</strong> наблизо, зареден и на Wi-Fi. <strong>Докоснете ${p === 'ios' ? 'Плъзнете нагоре, за да отворите' : 'Начало'}.</strong>`},
-        {screen: () => list(p, p === 'ios' ? 'Бърз старт' : 'Копиране на приложения и данни', [], {noBack: true, top: `<p class="atu">${p === 'ios' ? 'Доближете стария си iPhone до този, за да го настроите с профила си в Apple.' : 'Копирайте приложенията, снимките, контактите и други от стария си телефон.'}</p>
-            <button type="button" class="ato ${p === 'ios' ? 'auo' : 'avn'}" data-tap="use-old">${p === 'ios' ? 'Продължете на стария си iPhone' : 'Ползване на старото ви устройство'}</button>
-            <button type="button" class="avp" data-tap="manual">Настройване ръчно вместо това</button>`}),
+        {screen: () => list(p, p === 'ios' ? 'Бърз старт' : 'Копиране на приложения и данни', [], {noBack: true, top: `<p class="aa">${p === 'ios' ? 'Доближете стария си iPhone до този, за да го настроите с профила си в Apple.' : 'Копирайте приложенията, снимките, контактите и други от стария си телефон.'}</p>
+            <button type="button" class="ac ${p === 'ios' ? 'ae' : 'aj'}" data-tap="use-old">${p === 'ios' ? 'Продължете на стария си iPhone' : 'Ползване на старото ви устройство'}</button>
+            <button type="button" class="ag" data-tap="manual">Настройване ръчно вместо това</button>`}),
          target: 'use-old', say: 'Копирането от стария телефон спестява настройването на всичко наново. <strong>Докоснете ' + (p === 'ios' ? 'Продължете на стария си iPhone' : 'Ползване на старото ви устройство') + '.</strong>', hints: {manual: 'Можете, но копирането е много по-лесно. Докоснете другия бутон.'}},
-        {screen: () => `<div class="aut ph-${p} ccx">${statusBar(p)}<p class="atu">На <strong>стария</strong> ви телефон се появява съобщение. Насочете камерата му към тази шарка.</p>
-            <div class="bwx" aria-hidden="true"></div><button type="button" class="ato auo" data-tap="scanned">Старият телефон я сканира</button>${homeIndicator(p)}</div>`,
+        {screen: () => `<div class="ab ph-${p} ks">${statusBar(p)}<p class="aa">На <strong>стария</strong> ви телефон се появява съобщение. Насочете камерата му към тази шарка.</p>
+            <div class="aat" aria-hidden="true"></div><button type="button" class="ac ae" data-tap="scanned">Старият телефон я сканира</button>${homeIndicator(p)}</div>`,
          target: 'scanned', say: 'На стария телефон докоснете Продължи, после го дръжте над тази шарка, за да я види камерата. Тук <strong>докоснете „Старият телефон я сканира“</strong>.'},
         {screen: c => codeScreen(p, c, 'Въведете кода на стария си телефон', 'Така настройките се копират безопасно.'), sequence: CODE_KEYS,
          say: `Въведете кода на стария си телефон. За упражнение ползвайте <strong>${codeText}</strong>.`, hint: `Въведете тренировъчния код ${codeText}.`},
-        {screen: () => list(p, 'Прехвърляне на данните ви', [], {noBack: true, top: `<p class="atu">Изберете какво да пренесете:</p>
-            <div class="atv avo"><span>Снимки и видеоклипове</span>${tog(true)}</div><div class="atv avo"><span>Контакти и съобщения</span>${tog(true)}</div><div class="atv avo"><span>Приложения</span>${tog(true)}</div>
-            <button type="button" class="ato auo" data-tap="transfer">Продължи</button>`}),
+        {screen: () => list(p, 'Прехвърляне на данните ви', [], {noBack: true, top: `<p class="aa">Изберете какво да пренесете:</p>
+            <div class="ad am"><span>Снимки и видеоклипове</span>${tog(true)}</div><div class="ad am"><span>Контакти и съобщения</span>${tog(true)}</div><div class="ad am"><span>Приложения</span>${tog(true)}</div>
+            <button type="button" class="ac ae" data-tap="transfer">Продължи</button>`}),
          target: 'transfer', say: 'Всичко е отметнато. <strong>Докоснете Продължи.</strong> Дръжте двата телефона близо един до друг и на зарядно.'},
-        {screen: c => list(p, 'Прехвърляне…', [], {noBack: true, top: `<div class="bgw"><span>${c.busy ? 'Остават около 25 минути' : 'Прехвърлянето приключи ⟦check⟧'}</span><div class="bid"><span style="width:${c.busy ? 35 : 100}%;background:#22c55e"></span></div></div>`}), wait: 1500,
+        {screen: c => list(p, 'Прехвърляне…', [], {noBack: true, top: `<div class="eb"><span>${c.busy ? 'Остават около 25 минути' : 'Прехвърлянето приключи ⟦check⟧'}</span><div class="fq"><span style="width:${c.busy ? 35 : 100}%;background:#22c55e"></span></div></div>`}), wait: 1500,
          question: {q: 'Прехвърлянето приключи. Какво да направите със стария телефон?', options: [
             {t: 'Пазя го една седмица, за да проверя дали нищо не липсва, после го изтривам както трябва, преди да го продам или рециклирам', ok: true, why: 'Да. Първо проверете дали снимките, WhatsApp и банковите ви приложения работят на новия телефон. Следващият урок показва как да изтриете стария.'},
             {t: 'Изхвърлям го веднага в боклука', why: 'Все още има цялата ви информация! Проверете дали новият телефон има всичко, после изтрийте стария както трябва.'}]}},
@@ -2916,25 +2916,25 @@
         ]),
         {screen: () => list(p, 'Нулиране', [], {noBack: true, overlay: dialog(p, p === 'ios' ? 'Да изтриете ли този iPhone?' : 'Да изтриете ли всички данни?', 'Всички снимки, съобщения и приложения ще бъдат изтрити.', [['cancel', 'Отказ'], ['confirm-erase', p === 'ios' ? 'Изтриване' : 'Изтриване на всички данни']])}),
          target: 'confirm-erase', say: 'Правете това само когато снимките ви са в безопасност на новия ви телефон или имат резервно копие. <strong>Докоснете ' + (p === 'ios' ? 'Изтриване' : 'Изтриване на всички данни') + '.</strong> <em>(Упражнение: нищо не се изтрива.)</em>'},
-        {screen: () => `<div class="bdt ph-${p}">${statusBar(p)}<h3>${p === 'ios' ? 'Здравейте' : 'Здравейте'}</h3><p class="atu">Готов за следващия си собственик</p>${homeIndicator(p)}</div>`,
+        {screen: () => `<div class="fl ph-${p}">${statusBar(p)}<h3>${p === 'ios' ? 'Здравейте' : 'Здравейте'}</h3><p class="aa">Готов за следващия си собственик</p>${homeIndicator(p)}</div>`,
          question: {q: 'Още едно нещо, преди да го предадете?', options: [
             {t: 'Извадете SIM картата (и картата с памет, ако има)', ok: true, why: 'Да. На SIM картата е телефонният ви номер. Извадете я с малкия инструмент или с кламер.'},
             {t: 'Нищо друго', why: 'Извадете SIM картата и картата с памет, ако има. Номерът ви е на SIM картата.'}]}},
-        {screen: () => `<div class="bdt ph-${p}">${statusBar(p)}<h3>${p === 'ios' ? 'Здравейте' : 'Здравейте'}</h3><p class="atu">Готов за следващия си собственик</p>${homeIndicator(p)}</div>`, done: true,
+        {screen: () => `<div class="fl ph-${p}">${statusBar(p)}<h3>${p === 'ios' ? 'Здравейте' : 'Здравейте'}</h3><p class="aa">Готов за следващия си собственик</p>${homeIndicator(p)}</div>`, done: true,
          say: '<strong>Браво!</strong> Излезте от профила, изтрийте данните, извадете SIM картата: в този ред. Екранът „Здравейте“ значи, че е готов за някой друг.'},
     ], {});
 
     function assistantOverlay(p, ctx) {
         const name = p === 'ios' ? 'Siri' : 'Google';
         if (!ctx.listening) return '';
-        const result = ctx.reminder ? `<div class="bnj"><strong>Напомняне</strong><span>Обади се на Sarah</span><small>Днес в 15:00</small></div>`
-            : ctx.weather ? '<div class="bnj"><strong>Bridlington</strong><span>⟦cloud-sun⟧ 12°, по-късно превалявания</span><small>Макс. 14° · Мин. 8°</small></div>' : '';
-        return `<div class="bxd ${p}"><p class="bsh">${result ? '' : `${name} слуша… какво искате да кажете?`}</p>${result}
-            <div class="cdv">${[['say-remind', '„Напомни ми да се обадя на Sarah в 3“'], ['say-weather', '„Какво е времето днес?“'], ['say-joke', '„Поръчай ми пица“']].map(([id, t]) => `<button type="button" data-tap="${id}">${t}</button>`).join('')}</div>
-            <span class="btp" aria-hidden="true"></span></div>`;
+        const result = ctx.reminder ? `<div class="hq"><strong>Напомняне</strong><span>Обади се на Sarah</span><small>Днес в 15:00</small></div>`
+            : ctx.weather ? '<div class="hq"><strong>Bridlington</strong><span>⟦cloud-sun⟧ 12°, по-късно превалявания</span><small>Макс. 14° · Мин. 8°</small></div>' : '';
+        return `<div class="abd ${p}"><p class="se">${result ? '' : `${name} слуша… какво искате да кажете?`}</p>${result}
+            <div class="pw">${[['say-remind', '„Напомни ми да се обадя на Sarah в 3“'], ['say-weather', '„Какво е времето днес?“'], ['say-joke', '„Поръчай ми пица“']].map(([id, t]) => `<button type="button" data-tap="${id}">${t}</button>`).join('')}</div>
+            <span class="vg" aria-hidden="true"></span></div>`;
     }
     SCENARIOS['voice-assistant'] = (p) => withCtx([
-        {screen: c => home(p) + `<button type="button" class="azr right bbt" data-hold="side" aria-label="${p === 'ios' ? 'Страничен бутон (натиснете и задръжте)' : 'Бутон за захранване (натиснете и задръжте)'}">${UI.power}</button>`,
+        {screen: c => home(p) + `<button type="button" class="bb right oc" data-hold="side" aria-label="${p === 'ios' ? 'Страничен бутон (натиснете и задръжте)' : 'Бутон за захранване (натиснете и задръжте)'}">${UI.power}</button>`,
          target: 'side', action: c => { c.listening = true; },
          say: p === 'ios' ? '<strong>Siri</strong> върши неща, когато поискате на глас. <strong>Натиснете и задръжте страничния бутон</strong> (отдясно), докато се появи Siri. Можете и просто да кажете „Siri“ или „Hey Siri“.'
                           : 'Телефонът ви може да върши неща, когато поискате на глас. <strong>Натиснете и задръжте бутона за захранване</strong> (отдясно), докато се появи асистентът. Можете и да кажете „Hey Google“.',
@@ -2950,14 +2950,14 @@
     ], {});
 
     function cameraLens(p, ctx) {
-        const menu = ctx.subject === 'menu' ? `<div class="cay">${[['lens-text', 'Текст'], ['lens-translate', 'Превод'], ['lens-search', 'Търсене']].map(([id, t]) => `<button type="button" data-tap="${id}" class="${ctx.translated && id === 'lens-translate' ? 'on' : ''}">${t}</button>`).join('')}</div>` : '';
+        const menu = ctx.subject === 'menu' ? `<div class="mw">${[['lens-text', 'Текст'], ['lens-translate', 'Превод'], ['lens-search', 'Търсене']].map(([id, t]) => `<button type="button" data-tap="${id}" class="${ctx.translated && id === 'lens-translate' ? 'on' : ''}">${t}</button>`).join('')}</div>` : '';
         const subject = ctx.subject === 'menu'
-            ? `<div class="bmb menu"><strong>${ctx.translated ? 'Меню' : 'Carte'}</strong><span>${ctx.translated ? 'Рибена супа' : 'Soupe de poisson'} … 9€</span><span>${ctx.translated ? 'Пиле с гъби' : 'Poulet aux champignons'} … 14€</span><span>${ctx.translated ? 'Ябълков пай' : 'Tarte aux pommes'} … 6€</span></div>`
-            : `<div class="bmb${ctx.textOn ? ' bur' : ''}"><strong>Bridlington Surgery</strong><span>Предстои ви ваксина срещу грип.</span><span>За записване се обадете на ${ctx.textOn ? '<button type="button" class="bxu" data-tap="num">01262 496 023</button>' : '<b>01262 496 023</b>'}</span></div>`;
-        const copy = ctx.copyMenu ? '<div class="cbo"><button type="button" data-tap="copy">Copy</button><button type="button" data-tap="call-num">Call</button></div>' : '';
-        return `<div class="aut bzt ph-${p}">${statusBar(p)}<div class="btr">${subject}${copy}</div>${menu}
-            <div class="bmy"><span></span><button type="button" class="bjm" data-tap="shutter" aria-label="Take photo"></button>
-            <button type="button" class="btz" data-tap="lens" aria-label="${p === 'ios' ? 'Текст на живо' : 'Google Lens'}">${p === 'ios' ? '⟦scan-text⟧' : '⟦scan-search⟧'}</button></div>${homeIndicator(p)}</div>`;
+            ? `<div class="gr menu"><strong>${ctx.translated ? 'Меню' : 'Carte'}</strong><span>${ctx.translated ? 'Рибена супа' : 'Soupe de poisson'} … 9€</span><span>${ctx.translated ? 'Пиле с гъби' : 'Poulet aux champignons'} … 14€</span><span>${ctx.translated ? 'Ябълков пай' : 'Tarte aux pommes'} … 6€</span></div>`
+            : `<div class="gr${ctx.textOn ? ' wq' : ''}"><strong>Bridlington Surgery</strong><span>Предстои ви ваксина срещу грип.</span><span>За записване се обадете на ${ctx.textOn ? '<button type="button" class="acg" data-tap="num">01262 496 023</button>' : '<b>01262 496 023</b>'}</span></div>`;
+        const copy = ctx.copyMenu ? '<div class="rh"><button type="button" data-tap="copy">Copy</button><button type="button" data-tap="call-num">Call</button></div>' : '';
+        return `<div class="ab rx ph-${p}">${statusBar(p)}<div class="vi">${subject}${copy}</div>${menu}
+            <div class="kj"><span></span><button type="button" class="dw" data-tap="shutter" aria-label="Take photo"></button>
+            <button type="button" class="vr" data-tap="lens" aria-label="${p === 'ios' ? 'Текст на живо' : 'Google Lens'}">${p === 'ios' ? '⟦scan-text⟧' : '⟦scan-search⟧'}</button></div>${homeIndicator(p)}</div>`;
     }
     SCENARIOS['camera-tools'] = (p) => withCtx([
         {screen: () => home(p), target: 'camera', say: 'Камерата ви може да чете текст. Да копираме телефонен номер от писмо. <strong>Отворете Камера.</strong>'},
@@ -2978,22 +2978,22 @@
     function libApp(p, ctx, page) {
         const color = '#7c3aed';
         if (page === 'home') {
-            return app(p, 'Електронни книги от библиотеката', `<p class="atu">Влезли сте с читателската си карта</p>
-                <div class="cbr"><button type="button" data-tap="tab-ebooks">Електронни книги</button><button type="button" data-tap="tab-audio" class="on">Аудиокниги</button></div>
-                <div class="bua">${[['book-1', 'Фарът във Flamborough', 'A. Whitby', '#0ea5e9'], ['book-2', 'Морски лета', 'J. Marsh', '#f59e0b'], ['book-3', 'Тихата градина', 'R. Hale', '#16a34a']]
-                    .map(([id, t, a, bg]) => `<button type="button" class="cbq" data-tap="${id}"><span class="bhs" style="background:${bg}">${t}</span><strong>${t}</strong><small>${a}</small></button>`).join('')}</div>`, {back: false, color});
+            return app(p, 'Електронни книги от библиотеката', `<p class="aa">Влезли сте с читателската си карта</p>
+                <div class="rk"><button type="button" data-tap="tab-ebooks">Електронни книги</button><button type="button" data-tap="tab-audio" class="on">Аудиокниги</button></div>
+                <div class="vs">${[['book-1', 'Фарът във Flamborough', 'A. Whitby', '#0ea5e9'], ['book-2', 'Морски лета', 'J. Marsh', '#f59e0b'], ['book-3', 'Тихата градина', 'R. Hale', '#16a34a']]
+                    .map(([id, t, a, bg]) => `<button type="button" class="rj" data-tap="${id}"><span class="em" style="background:${bg}">${t}</span><strong>${t}</strong><small>${a}</small></button>`).join('')}</div>`, {back: false, color});
         }
         if (page === 'book') {
-            return app(p, 'eAudiobook', `<div class="caz"><span class="bhs bcv" style="background:#0ea5e9">The Lighthouse at Flamborough</span>
+            return app(p, 'eAudiobook', `<div class="mx"><span class="em kf" style="background:#0ea5e9">The Lighthouse at Flamborough</span>
                 <strong>The Lighthouse at Flamborough</strong><small>Read by M. Wolds · 8 hrs 20 mins</small><small>${ctx.borrowed ? 'Връщане след 21 дни' : '3 от 5 екземпляра са налични'}</small>
-                ${ctx.borrowed ? '<button type="button" class="ato auo" data-tap="listen">Listen</button>' : '<button type="button" class="ato auo" data-tap="borrow">Borrow</button>'}</div>`, {color});
+                ${ctx.borrowed ? '<button type="button" class="ac ae" data-tap="listen">Listen</button>' : '<button type="button" class="ac ae" data-tap="borrow">Borrow</button>'}</div>`, {color});
         }
-        return `<div class="aut bql ph-${p}">${statusBar(p)}<span class="bhs bcv" style="background:#0ea5e9">The Lighthouse at Flamborough</span>
-            <div class="bqk"><span style="width:${ctx.playing ? 6 : 0}%"></span></div><small>${ctx.playing ? '0:04:12' : '0:00:00'} / 8:20:00</small>
-            <div class="cau"><button type="button" data-tap="back30">↺30</button><button type="button" class="bvo" data-tap="play">${ctx.playing ? '⟦pause⟧' : '⟦play⟧'}</button><button type="button" data-tap="fwd30">30↻</button></div>
-            <div class="ceh"><button type="button" data-tap="speed">${ctx.speed || '1.0'}× speed</button><button type="button" data-tap="sleep">⟦moon⟧ Sleep timer${ctx.sleep ? ': 30 min' : ''}</button></div>${homeIndicator(p)}</div>`;
+        return `<div class="ab yy ph-${p}">${statusBar(p)}<span class="em kf" style="background:#0ea5e9">The Lighthouse at Flamborough</span>
+            <div class="yx"><span style="width:${ctx.playing ? 6 : 0}%"></span></div><small>${ctx.playing ? '0:04:12' : '0:00:00'} / 8:20:00</small>
+            <div class="lo"><button type="button" data-tap="back30">↺30</button><button type="button" class="yg" data-tap="play">${ctx.playing ? '⟦pause⟧' : '⟦play⟧'}</button><button type="button" data-tap="fwd30">30↻</button></div>
+            <div class="qu"><button type="button" data-tap="speed">${ctx.speed || '1.0'}× speed</button><button type="button" data-tap="sleep">⟦moon⟧ Sleep timer${ctx.sleep ? ': 30 min' : ''}</button></div>${homeIndicator(p)}</div>`;
     }
-    const libIcon = ['library', 'Библиотека', '#7c3aed', '<span class="bdq">⟦library⟧</span>'];
+    const libIcon = ['library', 'Библиотека', '#7c3aed', '<span class="dv">⟦library⟧</span>'];
     SCENARIOS['library-app'] = (p) => withCtx([
         {screen: () => homeWith(p, [libIcon]), target: 'library',
          say: 'С безплатна читателска карта можете да заемате електронни книги и аудиокниги на телефона си. East Riding Libraries ползват приложението <strong>BorrowBox</strong>. Това е тренировъчна версия. <strong>Отворете го.</strong>'},
@@ -3011,20 +3011,20 @@
     function parkApp(p, ctx, page) {
         const color = '#0f766e';
         if (page === 'code') {
-            return app(p, 'Park', `<div class="cbj"><strong>P</strong><span>Harbour Road Car Park</span><span>Плащане през приложението: местоположение <b>4471</b></span></div>
-                <p class="atu">Въведете номера на местоположението от табелата</p>${field('parkcode', 'Номер на местоположение', ctx, 'tel')}<button type="button" class="ato auo" data-tap="find">Намиране на паркинг</button>`, {back: false, color});
+            return app(p, 'Park', `<div class="pj"><strong>P</strong><span>Harbour Road Car Park</span><span>Плащане през приложението: местоположение <b>4471</b></span></div>
+                <p class="aa">Въведете номера на местоположението от табелата</p>${field('parkcode', 'Номер на местоположение', ctx, 'tel')}<button type="button" class="ac ae" data-tap="find">Намиране на паркинг</button>`, {back: false, color});
         }
         if (page === 'details') {
             const times = [['t1', '1 hour', '£1.50'], ['t2', '2 hours', '£3.00'], ['t4', '4 hours', '£5.50']];
-            return app(p, 'Harbour Road', `<p class="atu"><strong>Harbour Road Car Park</strong><br>Location 4471 · practice prices</p>
-                <div class="atv avo"><span>Vehicle</span><span class="bcc">AB12 CDE</span></div>
-                <div class="bzh">${times.map(([id, t, pr]) => `<button type="button" data-tap="${id}" class="${ctx.time === id ? 'on' : ''}">${t}<small>${pr}</small></button>`).join('')}</div>
-                <p class="awf">Service charge: 20p</p><button type="button" class="ato auo" data-tap="pay">${ctx.time ? 'Плащане £3.20' : 'Изберете време'}</button>`, {color});
+            return app(p, 'Harbour Road', `<p class="aa"><strong>Harbour Road Car Park</strong><br>Location 4471 · practice prices</p>
+                <div class="ad am"><span>Vehicle</span><span class="cu">AB12 CDE</span></div>
+                <div class="lv">${times.map(([id, t, pr]) => `<button type="button" data-tap="${id}" class="${ctx.time === id ? 'on' : ''}">${t}<small>${pr}</small></button>`).join('')}</div>
+                <p class="an">Service charge: 20p</p><button type="button" class="ac ae" data-tap="pay">${ctx.time ? 'Плащане £3.20' : 'Изберете време'}</button>`, {color});
         }
-        return app(p, 'Паркиране', `<div class="bzm"><strong>You're parked ⟦check⟧</strong><span>Harbour Road · AB12 CDE</span><b>1:59:42</b><small>left · ends at 11:41</small>
-            <button type="button" class="ato" data-tap="extend">Extend</button></div>`, {back: false, color});
+        return app(p, 'Паркиране', `<div class="nl"><strong>You're parked ⟦check⟧</strong><span>Harbour Road · AB12 CDE</span><b>1:59:42</b><small>left · ends at 11:41</small>
+            <button type="button" class="ac" data-tap="extend">Extend</button></div>`, {back: false, color});
     }
-    const parkIcon = ['park', 'Park', '#0f766e', '<span class="bdq">P</span>'];
+    const parkIcon = ['park', 'Park', '#0f766e', '<span class="dv">P</span>'];
     SCENARIOS['parking'] = (p) => withCtx([
         {screen: () => homeWith(p, [parkIcon]), target: 'park', say: 'Много паркинги позволяват плащане през приложение, така че не ви трябват монети. Всяка община ползва различни приложения (табелата ви казва кое). Това е тренировъчно. <strong>Отворете Park.</strong>'},
         {screen: c => parkApp(p, c, 'code'), target: 'find', require: c => typed(c, 'parkcode').replace(/\D/g, '') === '4471', requireHint: 'Въведете номера на местоположението от табелата: 4471.',
@@ -3038,11 +3038,11 @@
     ], {input: {}});
 
     function smsTo(p, ctx) {
-        const reply = ctx.sentInfo ? `<div class="awc me bav"><span>INFO</span><small>10:02</small></div>
-            <div class="awc them"><span>Договорът ви е изтекъл на 3 март 2026 г. Можете да смените оператора безплатно. Месечната ви цена е £24.00. За да смените и да запазите номера си, изпратете PAC на 65075.</span><small>10:02</small></div>` : '';
-        return `<div class="aut bca ph-${p}">${statusBar(p)}<div class="bcj"><span class="azu">${p === 'ios' ? '‹' : '←'}</span><strong>85075</strong></div>
-            <div class="ayu">${reply}</div>
-            <div class="azk">${field('smsbody', 'Текстово съобщение', ctx)}<button type="button" class="ayx" data-tap="send" aria-label="Send">${UI.send}</button></div>${homeIndicator(p)}</div>`;
+        const reply = ctx.sentInfo ? `<div class="al me gz"><span>INFO</span><small>10:02</small></div>
+            <div class="al them"><span>Договорът ви е изтекъл на 3 март 2026 г. Можете да смените оператора безплатно. Месечната ви цена е £24.00. За да смените и да запазите номера си, изпратете PAC на 65075.</span><small>10:02</small></div>` : '';
+        return `<div class="ab cr ph-${p}">${statusBar(p)}<div class="bz"><span class="be">${p === 'ios' ? '‹' : '←'}</span><strong>85075</strong></div>
+            <div class="ar">${reply}</div>
+            <div class="bl">${field('smsbody', 'Текстово съобщение', ctx)}<button type="button" class="bg" data-tap="send" aria-label="Send">${UI.send}</button></div>${homeIndicator(p)}</div>`;
     }
     SCENARIOS['phone-plan'] = (p) => withCtx([
         {screen: () => home(p), target: 'messages', say: 'Още ли сте обвързани с договор или плащате твърде много? Едно безплатно съобщение ви казва. <strong>Отворете Съобщения.</strong>'},
@@ -3068,26 +3068,26 @@
 
     SCENARIOS['location-sharing'] = (p) => withCtx((p === 'ios' ? [
         {screen: () => homeWith(p, [['findmy', 'Find My', '#22c55e', ICON2.find]]), target: 'findmy', say: 'Споделянето на местоположението ви позволява на близките да видят, че сте се прибрали благополучно. Изборът е ваш и можете да спрете по всяко време. <strong>Отворете Find My.</strong>'},
-        {screen: c => app(p, 'Хора', `<p class="atu">Още никой не споделя.</p><button type="button" class="ato auo" data-tap="share">Споделяне на моето местоположение</button>`, {back: false, color: '#fff'}),
+        {screen: c => app(p, 'Хора', `<p class="aa">Още никой не споделя.</p><button type="button" class="ac ae" data-tap="share">Споделяне на моето местоположение</button>`, {back: false, color: '#fff'}),
          target: 'share', say: '<strong>Докоснете Споделяне на моето местоположение.</strong>'},
         {screen: c => app(p, 'Споделяне с', '', {color: '#fff', overlay: sheet('Изберете контакт', [['pick-sarah', 'Sarah', 'Дъщеря'], ['pick-dave', 'Dave', '']])}), target: 'pick-sarah', say: '<strong>Докоснете Sarah.</strong>', hints: {'pick-dave': 'За това упражнение изберете Sarah.'}},
         {screen: c => app(p, 'Споделяне със Sarah', '', {color: '#fff', overlay: sheet('За колко време?', [['one-hour', 'Споделяне за един час'], ['day', 'Споделяне до края на деня'], ['always', 'Споделяне за неопределено време']])}),
          target: 'always', say: 'Изберете за колко време. За близки, на които вярвате, <strong>докоснете Споделяне за неопределено време</strong>. Можете да спрете по всяко време.', hints: {'one-hour': 'Това е удобно за едно пътуване. За това упражнение изберете Споделяне за неопределено време.', day: 'За това упражнение изберете Споделяне за неопределено време.'}},
     ] : [
         {screen: () => home(p), target: 'maps', say: 'Споделянето на местоположението ви позволява на близките да видят, че сте се прибрали благополучно. Изборът е ваш и можете да спрете по всяко време. <strong>Отворете Карти.</strong>'},
-        {screen: c => busMaps(p, c, 'map').replace('<div class="bds">', '<div class="bds"><button type="button" class="bai bee" style="position:absolute;right:14px;top:12px;z-index:3" data-tap="profile">M</button>'),
+        {screen: c => busMaps(p, c, 'map').replace('<div class="eg">', '<div class="eg"><button type="button" class="bi lg" style="position:absolute;right:14px;top:12px;z-index:3" data-tap="profile">M</button>'),
          target: 'profile', say: '<strong>Докоснете снимката на профила си</strong> горе вдясно.'},
         {screen: () => app(p, 'Карти', '', {color: '#fff', overlay: sheet('', [['sharing', 'Споделяне на местоположението'], ['timeline', 'Вашата хронология'], ['settings', 'Настройки']])}), target: 'sharing', say: '<strong>Докоснете Споделяне на местоположението.</strong>'},
-        {screen: () => app(p, 'Споделяне на местоположението', '<button type="button" class="ato avn" data-tap="share">New share</button>', {color: '#fff'}), target: 'share', say: '<strong>Докоснете Ново споделяне.</strong>'},
+        {screen: () => app(p, 'Споделяне на местоположението', '<button type="button" class="ac aj" data-tap="share">New share</button>', {color: '#fff'}), target: 'share', say: '<strong>Докоснете Ново споделяне.</strong>'},
         {screen: () => app(p, 'Споделяне с', '', {color: '#fff', overlay: sheet('Изберете контакт', [['pick-sarah', 'Sarah', 'Дъщеря'], ['pick-dave', 'Dave', '']])}), target: 'pick-sarah', say: '<strong>Докоснете Sarah.</strong>', hints: {'pick-dave': 'За това упражнение изберете Sarah.'}},
         {screen: () => app(p, 'Споделяне със Sarah', '', {color: '#fff', overlay: sheet('За колко време?', [['one-hour', 'За 1 час'], ['always', 'Докато не го изключите']])}),
          target: 'always', say: 'За близки, на които вярвате, <strong>докоснете Докато не го изключите</strong>.', hints: {'one-hour': 'Удобно за едно пътуване. За това упражнение изберете Докато не го изключите.'}},
     ]).concat([
-        {screen: () => app(p, 'Споделяне със Sarah', `<div class="bny"><span class="bce"></span></div><p class="atu">Sarah може да вижда къде сте. ${p === 'ios' ? 'Докоснете Спиране на споделянето' : 'Докоснете Спиране'} по всяко време.</p>`, {color: '#fff'}),
+        {screen: () => app(p, 'Споделяне със Sarah', `<div class="ky"><span class="ee"></span></div><p class="aa">Sarah може да вижда къде сте. ${p === 'ios' ? 'Докоснете Спиране на споделянето' : 'Докоснете Спиране'} по всяко време.</p>`, {color: '#fff'}),
          question: {q: 'Някой, когото току-що сте срещнали онлайн, ви моли да споделите местоположението си. Бива ли?', options: [
             {t: 'Не. Споделяйте само с близки или приятели, на които вярвате', ok: true, why: 'Точно така. Местоположението ви показва къде живеете и кога не сте си у дома. Споделяйте го само с хора, на които вярвате.'},
             {t: 'Да, изглеждат мили', why: 'Споделяйте местоположението си само с близки и приятели. Показва къде живеете и кога не сте си у дома.'}]}},
-        {screen: () => app(p, 'Споделяне със Sarah', '<p class="atu">Sarah може да вижда къде сте.</p>', {color: '#fff'}), done: true,
+        {screen: () => app(p, 'Споделяне със Sarah', '<p class="aa">Sarah може да вижда къде сте.</p>', {color: '#fff'}), done: true,
          say: '<strong>Браво!</strong> Sarah вижда, че сте в безопасност. Проверявайте от време на време с кого споделяте и спрете споделянето с всеки, на когото не е нужно.'},
     ]), {});
 
@@ -3102,7 +3102,7 @@
          target: 'purchases', action: c => { c.noBuy = true; }, say: 'Сайтовете за възрастни вече са ограничени. <strong>Докоснете Покупки в App Store,</strong> за да спрете харченето в приложения.'},
     ] : [
         {screen: () => homeWith(p, [['familylink', 'Family Link', '#16a34a', ICON.person]]), target: 'familylink', say: 'Внукът ви Leo получава първия си Android телефон. Безплатното приложение на Google <strong>Family Link</strong> задава здравословни ограничения от <strong>вашия</strong> телефон. <strong>Отворете Family Link.</strong>'},
-        {screen: () => app(p, 'Family Link', `<button type="button" class="aub" data-tap="leo"><strong>Leo</strong><small>Leo\'s phone · 1 hr 20 min today</small></button>`, {back: false, color: '#fff'}), target: 'leo', say: '<strong>Докоснете Leo.</strong>'},
+        {screen: () => app(p, 'Family Link', `<button type="button" class="af" data-tap="leo"><strong>Leo</strong><small>Leo\'s phone · 1 hr 20 min today</small></button>`, {back: false, color: '#fff'}), target: 'leo', say: '<strong>Докоснете Leo.</strong>'},
         {screen: c => list(p, 'Leo', [{caption: 'Контроли'}, {id: 'screen-time', label: 'Екранно време', sub: c.downtime ? 'Лягане 20:00 – 07:00' : 'Без ограничения'}, {id: 'content', label: 'Ограничения за съдържание', sub: c.noBuy ? 'Покупките изискват вашето одобрение' : 'Google Play: разрешено всичко'}, {label: 'Местоположение', sub: 'Вкл.'}]),
          target: 'screen-time', action: c => { c.downtime = true; }, say: '<strong>Докоснете Екранно време,</strong> за да зададете час за лягане, от 20 до 7 ч., когато телефонът се заключва (обажданията работят).'},
         {screen: c => list(p, 'Leo', [{caption: 'Контроли'}, {label: 'Екранно време', sub: 'Лягане 20:00 – 07:00'}, {id: 'content', label: 'Ограничения за съдържание', sub: c.noBuy ? 'Покупките изискват вашето одобрение' : 'Google Play: разрешено всичко'}]),
@@ -3130,7 +3130,7 @@
     };
     const CMD = os => os === 'mac' ? 'cmd' : 'ctrl';
     const CMDL = os => os === 'mac' ? '⟦command⟧ Cmd' : 'Ctrl';
-    const keyBtn = (id, label) => `<button type="button" class="buy" data-tap="${id}">${label.split(' + ').map(k => `<kbd>${k}</kbd>`).join(' + ')}</button>`;
+    const keyBtn = (id, label) => `<button type="button" class="xq" data-tap="${id}">${label.split(' + ').map(k => `<kbd>${k}</kbd>`).join(' + ')}</button>`;
 
     const PCI = {
         files: LU('folder'),
@@ -3156,7 +3156,7 @@
         trash: {mac: '#9ca3af'}, apps: {mac: '#6366f1'}, chrome: {windows: '#16a34a', mac: '#16a34a', linux: '#16a34a'}, shield: {windows: '#2563eb', mac: '#2563eb', linux: '#2563eb'},
         fw: {linux: '#475569', windows: '#475569', mac: '#475569'}, terminal: {linux: '#111827', windows: '#111827', mac: '#111827'},
     };
-    const pcIcon = (os, kind) => `<span class="bri" style="background:${(PCCOL[kind] || {})[os] || '#64748b'}">${PCI[kind]}</span>`;
+    const pcIcon = (os, kind) => `<span class="va" style="background:${(PCCOL[kind] || {})[os] || '#64748b'}">${PCI[kind]}</span>`;
     const appLabel = (os, kind) => ({files: N.files[os], browser: N.browser[os], store: N.store[os], settings: N.settings[os], mail: 'Поща', text: N.editor[os],
         writer: 'LibreOffice Writer', update: 'Мениджър на обновленията', terminal: 'Терминал', trash: 'Кошче', apps: 'Приложения', chrome: 'Chrome', shield: 'Защита на Windows', fw: 'Защитна стена'}[kind]);
 
@@ -3173,7 +3173,7 @@
     // Where a window should fly to: its app's icon on the taskbar, Dock or panel.
     function pcIconFor(screen, win) {
         const kind = win.dataset.app;
-        return (kind && screen.querySelector(`[data-tap="app-${kind}"]`)) || screen.querySelector('.azj.bgz') || screen.querySelector('.bed, .bfk, .bha');
+        return (kind && screen.querySelector(`[data-tap="app-${kind}"]`)) || screen.querySelector('.bw.zf') || screen.querySelector('.aal, .jv, .aba');
     }
     function pcAim(screen, win) {
         const icon = pcIconFor(screen, win);
@@ -3187,35 +3187,35 @@
     function pcAnimOut(screen, os, id, slow) {
         if (calm() || !['win-min', 'win-close'].includes(id)) return 0;
         const btn = screen.querySelector(`[data-tap="${id}"]`);
-        const win = btn && btn.closest('.awd');
+        const win = btn && btn.closest('.bp');
         if (!win) return 0;
-        win.classList.remove('bdg', 'bir', 'boq', 'bor');
-        if (id === 'win-close') { win.classList.add('bjq'); return 160; }
+        win.classList.remove('dl', 'oe', 'hi', 'hj');
+        if (id === 'win-close') { win.classList.add('fz'); return 160; }
         pcAim(screen, win);
         const ms = os === 'mac' ? (slow ? 4000 : 520) : 260;
         win.style.setProperty('--ms', ms + 'ms');
-        win.classList.add(os === 'mac' ? 'bty' : 'bis');
+        win.classList.add(os === 'mac' ? 'vp' : 'og');
         return ms;
     }
 
     // After the new screen is drawn: animate a window in (opened, restored from the taskbar, or maximised).
     function pcAnimIn(screen, os, lastId, prevTitle, wasMinimised) {
         if (calm()) return;
-        const win = screen.querySelector('.awd:not(.bdr)');
+        const win = screen.querySelector('.bp:not(.lj)');
         if (!win) return;
-        const title = (win.querySelector('.bdk') || {}).textContent;
-        if (lastId === 'win-max') { win.classList.add('bir'); return; }
+        const title = (win.querySelector('.cd') || {}).textContent;
+        if (lastId === 'win-max') { win.classList.add('oe'); return; }
         if (title === prevTitle) return;
         if (wasMinimised && lastId && lastId.startsWith('app-')) {
             pcAim(screen, win);
-            win.classList.add(os === 'mac' ? 'bor' : 'boq');
+            win.classList.add(os === 'mac' ? 'hj' : 'hi');
         } else {
-            win.classList.add('bdg');
+            win.classList.add('dl');
         }
         // The Mac Dock bounces an app's icon when it opens.
         if (os === 'mac' && lastId && lastId.startsWith('app-') && !wasMinimised) {
-            const icon = screen.querySelector(`.bfk [data-tap="${lastId}"]`);
-            if (icon) icon.classList.add('bsn');
+            const icon = screen.querySelector(`.jv [data-tap="${lastId}"]`);
+            if (icon) icon.classList.add('sk');
         }
     }
 
@@ -3261,31 +3261,31 @@
         const egg = EGG[os];
         const left = state.items.filter(it => !state.gone.includes(it[1]));
         const list = left.length
-            ? `<div class="cep">${left.map(([ic, name], n) => `<button type="button" class="bgm${state.sel === name ? ' ayv' : ''}" data-egg-act="item" data-n="${egg.items.findIndex(it => it[1] === name)}"><span>${ic}</span>${esc(name)}</button>`).join('')}</div>`
-            : `<p class="bsk">${os === 'windows' ? 'Тази папка е празна.' : 'The ' + egg.title + ' е празна.'}</p>`;
+            ? `<div class="ts">${left.map(([ic, name], n) => `<button type="button" class="ep${state.sel === name ? ' fe' : ''}" data-egg-act="item" data-n="${egg.items.findIndex(it => it[1] === name)}"><span>${ic}</span>${esc(name)}</button>`).join('')}</div>`
+            : `<p class="sh">${os === 'windows' ? 'Тази папка е празна.' : 'The ' + egg.title + ' е празна.'}</p>`;
         const pick = state.sel && egg.items.find(it => it[1] === state.sel);
-        const info = pick ? `<p class="bic"><strong>${esc(pick[1])}</strong><br>${esc(pick[2])}</p>` : `<p class="bic">${left.length ? 'Щракнете двукратно върху нещо, за да погледнете.' : ''}</p>`;
-        const dlg = state.ask ? `<div class="bcx"><p><strong>${egg.empty}</strong></p><p class="awf">${egg.confirm(left.length)}</p>
-            <div class="bdd"><button type="button" data-egg-act="no">${os === 'windows' ? 'Не' : 'Отказ'}</button><button type="button" class="bah" data-egg-act="yes">${os === 'windows' ? 'Да' : 'Празна'}</button></div></div>` : '';
+        const info = pick ? `<p class="fp"><strong>${esc(pick[1])}</strong><br>${esc(pick[2])}</p>` : `<p class="fp">${left.length ? 'Щракнете двукратно върху нещо, за да погледнете.' : ''}</p>`;
+        const dlg = state.ask ? `<div class="by"><p><strong>${egg.empty}</strong></p><p class="an">${egg.confirm(left.length)}</p>
+            <div class="cw"><button type="button" data-egg-act="no">${os === 'windows' ? 'Не' : 'Отказ'}</button><button type="button" class="lk" data-egg-act="yes">${os === 'windows' ? 'Да' : 'Празна'}</button></div></div>` : '';
         const ctrls = os === 'mac'
-            ? '<span class="bcz"><button type="button" class="bhy" data-egg-act="close" aria-label="Close window"></button><button type="button" class="bdx" data-egg-act="close" aria-label="Minimise"></button><button type="button" class="bdw" data-egg-act="max" aria-label="Full screen"></button></span>'
-            : '<span class="bdi"><button type="button" data-egg-act="close" aria-label="Minimise">—</button><button type="button" data-egg-act="max" aria-label="Maximise">▢</button><button type="button" class="bef" data-egg-act="close" aria-label="Close">⟦x⟧</button></span>';
-        return `<div class="bec">${os === 'mac' ? ctrls : ''}<span class="bdk">${egg.title}</span>${os === 'mac' ? '' : ctrls}</div>
-            <div class="beb"><div class="bnd"><button type="button" data-egg-act="empty" ${left.length ? '' : 'disabled'}>⟦trash-2⟧ ${egg.empty}</button></div>${list}${info}${state.fx || ''}</div>${dlg}`;
+            ? '<span class="ze"><button type="button" class="nq" data-egg-act="close" aria-label="Close window"></button><button type="button" class="ob" data-egg-act="close" aria-label="Minimise"></button><button type="button" class="oa" data-egg-act="max" aria-label="Full screen"></button></span>'
+            : '<span class="zi"><button type="button" data-egg-act="close" aria-label="Minimise">—</button><button type="button" data-egg-act="max" aria-label="Maximise">▢</button><button type="button" class="ox" data-egg-act="close" aria-label="Close">⟦x⟧</button></span>';
+        return `<div class="dy">${os === 'mac' ? ctrls : ''}<span class="cd">${egg.title}</span>${os === 'mac' ? '' : ctrls}</div>
+            <div class="dk"><div class="ng"><button type="button" data-egg-act="empty" ${left.length ? '' : 'disabled'}>⟦trash-2⟧ ${egg.empty}</button></div>${list}${info}${state.fx || ''}</div>${dlg}`;
     }
 
     // Clicks on the bin icon and inside the bin window. kind: 'open', 'select', or an action from data-egg-act.
     function pcEgg(screen, os, el, how) {
-        const area = screen.querySelector('.bcb');
+        const area = screen.querySelector('.cs');
         if (!area) return;
-        let win = area.querySelector('.awd.bin-win');
+        let win = area.querySelector('.bp.bin-win');
         const state = (win && win._egg) || {items: EGG[os].items, gone: [], sel: null, ask: false, fx: ''};
         const draw = () => { win.innerHTML = pcEggWin(os, state); win._egg = state; };
         if (el.dataset.egg) {
-            if (how === 'select') { screen.querySelectorAll('.bls.ayv').forEach(d => d.classList.remove('ayv')); el.classList.add('ayv'); return; }
+            if (how === 'select') { screen.querySelectorAll('.ho.fe').forEach(d => d.classList.remove('fe')); el.classList.add('fe'); return; }
             if (win) return;
             win = document.createElement('div');
-            win.className = `awd ${os} bdr bin-win` + (calm() ? '' : ' bdg');
+            win.className = `bp ${os} lj bin-win` + (calm() ? '' : ' dl');
             area.appendChild(win);
             draw();
             return;
@@ -3293,7 +3293,7 @@
         const act = el.dataset.eggAct;
         if (act === 'close') {
             if (calm()) { win.remove(); return; }
-            win.classList.remove('bdg'); win.classList.add('bjq');
+            win.classList.remove('dl'); win.classList.add('fz');
             setTimeout(() => win.remove(), 160);
             return;
         }
@@ -3302,8 +3302,8 @@
         if (act === 'no') { state.ask = false; draw(); return; }
         if (act === 'yes') {
             state.ask = false; draw();
-            const items = [...win.querySelectorAll('.bgm')];
-            items.forEach((b, n) => { b.style.animationDelay = (n * 60) + 'ms'; b.classList.add('bqb'); });
+            const items = [...win.querySelectorAll('.ep')];
+            items.forEach((b, n) => { b.style.animationDelay = (n * 60) + 'ms'; b.classList.add('ww'); });
             setTimeout(() => { state.gone = state.items.map(it => it[1]); state.sel = null; draw(); }, calm() ? 0 : 300 + items.length * 60);
             return;
         }
@@ -3311,18 +3311,18 @@
             const it = state.items[+el.dataset.n];
             state.sel = it[1];
             if (how === 'select') {
-                win.querySelectorAll('.bgm.ayv').forEach(b => b.classList.remove('ayv'));
-                el.classList.add('ayv');
-                win.querySelector('.bic').innerHTML = `<strong>${esc(it[1])}</strong><br>${esc(it[2])}`;
+                win.querySelectorAll('.ep.fe').forEach(b => b.classList.remove('fe'));
+                el.classList.add('fe');
+                win.querySelector('.fp').innerHTML = `<strong>${esc(it[1])}</strong><br>${esc(it[2])}`;
                 return;
             }
             state.fx = '';
             if (how === 'open' && it[3]) {
                 const fx = it[3];
-                if (fx === 'shake') { const desk = screen.querySelector('.ayw'); desk.classList.remove('bnt'); void desk.offsetWidth; desk.classList.add('bnt'); }
-                if (fx === 'wobble') { win.classList.remove('bnn'); void win.offsetWidth; win.classList.add('bnn'); }
-                if (fx === 'cards') state.fx = `<div class="bzk" aria-hidden="true">${['A♠', 'K♥', 'Q♣', 'J♦', 'A♥', 'K♠', 'Q♦', 'J♣'].map((c, n) => `<span class="${/[♥♦]/.test(c) ? 'red' : ''}" style="--n:${n}">${c}</span>`).join('')}</div>`;
-                if (fx === 'ball') state.fx = '<div class="ceo" aria-hidden="true"></div>';
+                if (fx === 'shake') { const desk = screen.querySelector('.bf'); desk.classList.remove('jg'); void desk.offsetWidth; desk.classList.add('jg'); }
+                if (fx === 'wobble') { win.classList.remove('hu'); void win.offsetWidth; win.classList.add('hu'); }
+                if (fx === 'cards') state.fx = `<div class="nf" aria-hidden="true">${['A♠', 'K♥', 'Q♣', 'J♦', 'A♥', 'K♠', 'Q♦', 'J♣'].map((c, n) => `<span class="${/[♥♦]/.test(c) ? 'red' : ''}" style="--n:${n}">${c}</span>`).join('')}</div>`;
+                if (fx === 'ball') state.fx = '<div class="tr" aria-hidden="true"></div>';
                 if (fx === 'eyes') state.fx = '<div class="egg-eyes" aria-hidden="true"><span><i></i></span><span><i></i></span></div>';
             }
             draw();
@@ -3374,24 +3374,24 @@
 
     const funWin = (os, kind, title, inner, cls = '') => {
         const ctrls = os === 'mac'
-            ? '<span class="bcz"><button type="button" class="bhy" data-fun="close" aria-label="Close window"></button><button type="button" class="bdx" data-fun="close" aria-label="Minimise"></button><button type="button" class="bdw" data-fun="max" aria-label="Full screen"></button></span>'
-            : '<span class="bdi"><button type="button" data-fun="close" aria-label="Minimise">—</button><button type="button" data-fun="max" aria-label="Maximise">▢</button><button type="button" class="bef" data-fun="close" aria-label="Close">⟦x⟧</button></span>';
+            ? '<span class="ze"><button type="button" class="nq" data-fun="close" aria-label="Close window"></button><button type="button" class="ob" data-fun="close" aria-label="Minimise"></button><button type="button" class="oa" data-fun="max" aria-label="Full screen"></button></span>'
+            : '<span class="zi"><button type="button" data-fun="close" aria-label="Minimise">—</button><button type="button" data-fun="max" aria-label="Maximise">▢</button><button type="button" class="ox" data-fun="close" aria-label="Close">⟦x⟧</button></span>';
         const w = document.createElement('div');
-        w.className = `awd ${os} bdr fun-${kind} ${cls}` + (calm() ? '' : ' bdg');
-        w.innerHTML = `<div class="bec">${os === 'mac' ? ctrls : ''}<span class="bdk">${title}</span>${os === 'mac' ? '' : ctrls}</div><div class="beb">${inner}</div>`;
+        w.className = `bp ${os} lj fun-${kind} ${cls}` + (calm() ? '' : ' dl');
+        w.innerHTML = `<div class="dy">${os === 'mac' ? ctrls : ''}<span class="cd">${title}</span>${os === 'mac' ? '' : ctrls}</div><div class="dk">${inner}</div>`;
         return w;
     };
     const funToast = (screen, text, ms = 2600) => {
-        const desk = screen.querySelector('.ayw');
+        const desk = screen.querySelector('.bf');
         if (!desk) return;
         const t = document.createElement('div');
-        t.className = 'bgn fun-toast';
+        t.className = 'et fun-toast';
         t.textContent = text;
         desk.appendChild(t);
         setTimeout(() => t.remove(), ms);
     };
     const openFunWin = (screen, w) => {
-        const area = screen.querySelector('.bcb');
+        const area = screen.querySelector('.cs');
         const old = area.querySelector('.' + [...w.classList].find(c => c.startsWith('fun-')));
         if (old) old.remove();
         area.appendChild(w);
@@ -3400,25 +3400,25 @@
 
     function wifiFunPanel(os, st, details) {
         const icon = st.wifiOn ? '⟦wifi⟧' : '⟦wifi-off⟧';
-        const nets = st.wifiOn ? `<p class="biw">⟦check⟧ Home-WiFi-5G <small>Connected</small></p>${details ? `<div class="bwd">IP адрес: 192.168.1.42<br>Рутер: 192.168.1.1<br>Сигнал: −54 dBm (много добър)<br>Канал: 36 (5 GHz)<br>Скорост: 866 Mbps<br>Сигурност: WPA3 Personal</div>` : ''}
-            <p class="bxb">Other networks</p>${HOTSPOTS.map(([n], k) => `<button type="button" class="bof" data-fun="hotspot" data-n="${k}">⟦wifi⟧ ${esc(n)} <small>${k % 3 ? '⟦lock⟧' : ''}</small></button>`).join('')}<p class="bnb"></p>`
-            : '<p class="bwo">Wi-Fi е изключен. Включете го, за да видите мрежите.</p>';
-        return `<div class="bba ${os} fun-wifi"><div class="bwp"><strong>${icon} Wi-Fi</strong><button type="button" class="bib" data-fun="wifi-toggle" aria-label="Wi-Fi on or off">${tog(st.wifiOn)}</button></div>${nets}</div>`;
+        const nets = st.wifiOn ? `<p class="rv">⟦check⟧ Home-WiFi-5G <small>Connected</small></p>${details ? `<div class="yv">IP адрес: 192.168.1.42<br>Рутер: 192.168.1.1<br>Сигнал: −54 dBm (много добър)<br>Канал: 36 (5 GHz)<br>Скорост: 866 Mbps<br>Сигурност: WPA3 Personal</div>` : ''}
+            <p class="aax">Other networks</p>${HOTSPOTS.map(([n], k) => `<button type="button" class="nv" data-fun="hotspot" data-n="${k}">⟦wifi⟧ ${esc(n)} <small>${k % 3 ? '⟦lock⟧' : ''}</small></button>`).join('')}<p class="km"></p>`
+            : '<p class="aac">Wi-Fi е изключен. Включете го, за да видите мрежите.</p>';
+        return `<div class="vb ${os} fun-wifi"><div class="aad"><strong>${icon} Wi-Fi</strong><button type="button" class="ez" data-fun="wifi-toggle" aria-label="Wi-Fi on or off">${tog(st.wifiOn)}</button></div>${nets}</div>`;
     }
 
     function calendarPopup(os) {
         const d = today(), y = d.getFullYear(), m = d.getMonth();
         const first = (new Date(y, m, 1).getDay() + 6) % 7, days = new Date(y, m + 1, 0).getDate();
-        const cells = Array.from({length: first}, () => '<span></span>').concat(Array.from({length: days}, (_, k) => `<span class="${k + 1 === d.getDate() ? 'bwy' : ''}">${k + 1}</span>`));
-        return `<div class="bey ${os}"><strong>${d.toLocaleDateString('en-GB', {weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'})}</strong>
-            <div class="bzp">${['M', 'T', 'W', 'T', 'F', 'S', 'S'].map(x => `<b>${x}</b>`).join('')}${cells.join('')}</div></div>`;
+        const cells = Array.from({length: first}, () => '<span></span>').concat(Array.from({length: days}, (_, k) => `<span class="${k + 1 === d.getDate() ? 'aau' : ''}">${k + 1}</span>`));
+        return `<div class="eh ${os}"><strong>${d.toLocaleDateString('en-GB', {weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'})}</strong>
+            <div class="pp">${['M', 'T', 'W', 'T', 'F', 'S', 'S'].map(x => `<b>${x}</b>`).join('')}${cells.join('')}</div></div>`;
     }
 
     // ---------- The dinosaur game (Chrome shows it when you're offline). Space, ↑ or a tap to jump. ----------
     function dinoGame(page) {
-        page.innerHTML = `<div class="bow"><p class="btu"><strong>Няма интернет</strong><br>Опитайте да проверите Wi-Fi. Натиснете <kbd>интервал</kbd> или докоснете, за да играете.</p>
-            <div class="dino" tabindex="0" aria-label="Dinosaur game: press space or tap to jump"><span class="bpe">🦖</span><span class="bon">0</span><span class="bov" hidden>КРАЙ НА ИГРАТА · натиснете интервал, за да играете пак</span></div></div>`;
-        const box = page.querySelector('.dino'), rex = box.querySelector('.bpe'), scoreEl = box.querySelector('.bon'), over = box.querySelector('.bov');
+        page.innerHTML = `<div class="ik"><p class="vl"><strong>Няма интернет</strong><br>Опитайте да проверите Wi-Fi. Натиснете <kbd>интервал</kbd> или докоснете, за да играете.</p>
+            <div class="dino" tabindex="0" aria-label="Dinosaur game: press space or tap to jump"><span class="ju">🦖</span><span class="hf">0</span><span class="ij" hidden>КРАЙ НА ИГРАТА · натиснете интервал, за да играете пак</span></div></div>`;
+        const box = page.querySelector('.dino'), rex = box.querySelector('.ju'), scoreEl = box.querySelector('.hf'), over = box.querySelector('.ij');
         let y = 0, vy = 0, cacti = [], t = 0, score = 0, playing = false, dead = false, last = 0, gap = 0;
         const jump = () => {
             if (dead) { cacti.forEach(c => c.el.remove()); cacti = []; score = 0; dead = false; over.hidden = true; }
@@ -3434,7 +3434,7 @@
             const speed = 170 + score * 0.6;
             gap -= dt;
             if (gap <= 0) {
-                const el = document.createElement('span'); el.className = 'cfz'; el.textContent = '🌵'; box.appendChild(el);
+                const el = document.createElement('span'); el.className = 'ph'; el.textContent = '🌵'; box.appendChild(el);
                 cacti.push({x: box.clientWidth, el}); gap = 0.9 + Math.random() * 1.1;
             }
             cacti.forEach(c => { c.x -= speed * dt; c.el.style.transform = `translateX(${c.x}px)`; });
@@ -3455,7 +3455,7 @@
     };
     const MOO = `                 (__) (oo) /------\\/ / | || * /\\---/\\ ~~ ~~ ..."Мучахте ли днес?"...`;
     function terminalRun(screen, w, cmd) {
-        const out = w.querySelector('.bpj');
+        const out = w.querySelector('.kb');
         const say = t => { out.textContent += t + '\n'; };
         say('margaret@mint:~$ ' + cmd);
         const c = cmd.trim().replace(/\s+/g, ' ');
@@ -3465,9 +3465,9 @@
         else if (lc === 'fortune') say(FORTUNES[Math.floor(Math.random() * FORTUNES.length)]);
         else if (lc.startsWith('cowsay')) say(COW(c.slice(6).trim() || 'Муу!'));
         else if (lc === 'sl') {
-            const train = document.createElement('pre'); train.className = 'cdp';
+            const train = document.createElement('pre'); train.className = 'ot';
             train.textContent = '      ====        ________                ___________\n  _D _|  |_______/        \\__I_I_____===__|_________|\n   |(_)---  |   H\\________/ |   |        =|___ ___|\n   /     |  |   H  |  |     |   |         ||_| |_||\n  |      |  |   H  |__--------------------| [___] |\n  | ________|___H__/__|_____/[][]~\\_______|       |\n  |/ |   |-----------I_____I [][] []  D   |=======|_\n__/ =| o |=-~~\\  /~~\\  /~~\\  /~~\\ ____Y___________|__\n |/-=|___|=    ||    ||    ||    |_____/~\\___/\n  \\_/      \\O=====O=====O=====O_/      \\_/';
-            w.querySelector('.beb').appendChild(train); setTimeout(() => train.remove(), calm() ? 10 : 4200);
+            w.querySelector('.dk').appendChild(train); setTimeout(() => train.remove(), calm() ? 10 : 4200);
             say('(Написахте „sl“ вместо „ls“? Ето ви парен влак.)');
         } else if (lc === 'neofetch') say(`   _____________ margaret@mint |_ \\ ------------- | | _____ | OS: Linux Mint 22.3 (практика) | | | | | | Desktop: Cinnamon | | | | | | Shell: bash | \\_____/ | Uptime: от закуска \\___________/ Memory: не забравя нито един рожден ден`);
         else if (lc === 'date') say(today().toString().slice(0, 24));
@@ -3484,9 +3484,9 @@
         out.scrollTop = out.scrollHeight;
     }
     function funTux(screen) {
-        const desk = screen.querySelector('.ayw');
-        if (!desk || desk.querySelector('.bnw')) return;
-        const t = document.createElement('span'); t.className = 'bnw'; t.textContent = '🐧';
+        const desk = screen.querySelector('.bf');
+        if (!desk || desk.querySelector('.jm')) return;
+        const t = document.createElement('span'); t.className = 'jm'; t.textContent = '🐧';
         desk.appendChild(t); setTimeout(() => t.remove(), calm() ? 1500 : 7000);
     }
 
@@ -3494,43 +3494,43 @@
     function funSearch(screen, os, input) {
         const q = input.value.trim().toLowerCase();
         if (input.dataset.funInput === 'menu') {
-            const menu = input.closest('.ayn');
-            menu.querySelectorAll('.blx').forEach(b => { b.hidden = q && !b.textContent.toLowerCase().includes(q); });
+            const menu = input.closest('.hx');
+            menu.querySelectorAll('.lc').forEach(b => { b.hidden = q && !b.textContent.toLowerCase().includes(q); });
             if (/^(penguin|tux)$/.test(q)) funTux(screen);
             return;
         }
         // browser: only on Enter
-        const br = input.closest('.azm') || input.closest('.awd');
-        const note = br.querySelector('.bdp');
-        br.classList.remove('bpf');
-        if (q === 'do a barrel roll' || q === 'z or r twice') { br.classList.remove('bmz'); void br.offsetWidth; br.classList.add('bmz'); }
-        else if (q === 'askew' || q === 'tilt') br.classList.add('bpf');
-        else if (/^(dino|dinosaur|t-rex|trex)$/.test(q)) dinoGame(input.closest('.bat'));
+        const br = input.closest('.py') || input.closest('.bp');
+        const note = br.querySelector('.du');
+        br.classList.remove('jw');
+        if (q === 'do a barrel roll' || q === 'z or r twice') { br.classList.remove('kk'); void br.offsetWidth; br.classList.add('kk'); }
+        else if (q === 'askew' || q === 'tilt') br.classList.add('jw');
+        else if (/^(dino|dinosaur|t-rex|trex)$/.test(q)) dinoGame(input.closest('.bx'));
         else if (note) note.textContent = 'Този тренировъчен браузър не търси в истинския интернет. Нищо от написаното не се изпраща никъде.';
     }
 
     // ---------- After every redraw: Wi-Fi state, the dinosaur, wallpaper, the season, inputs ----------
     function pcDecorate(screen, os) {
         const st = funState(screen);
-        const desk = screen.querySelector('.ayw');
+        const desk = screen.querySelector('.bf');
         if (!desk) return;
         if (st.wall >= 0) desk.style.background = WALLS[st.wall][1];
         if (!st.wifiOn) {
-            screen.querySelectorAll('[data-tap="tray-wifi"]').forEach(b => { b.classList.add('off'); b.innerHTML = LU('wifi-off', 'bfa'); });
-            screen.querySelectorAll('.bat').forEach(p => { if (!p.querySelector('.dino')) dinoGame(p); });
+            screen.querySelectorAll('[data-tap="tray-wifi"]').forEach(b => { b.classList.add('off'); b.innerHTML = LU('wifi-off', 'ek'); });
+            screen.querySelectorAll('.bx').forEach(p => { if (!p.querySelector('.dino')) dinoGame(p); });
         }
         // The season, from the person's own date.
         const d = today(), mo = d.getMonth() + 1, day = d.getDate();
-        const area = screen.querySelector('.bcb');
-        if (area && !calm() && !area.querySelector('.ayp')) {
+        const area = screen.querySelector('.cs');
+        if (area && !calm() && !area.querySelector('.bm')) {
             let season = '';
-            if (mo === 12 || (mo === 1 && day <= 6)) season = `<div class="ayp bja" aria-hidden="true">${Array.from({length: 26}, (_, k) => `<i style="left:${(k * 37) % 100}%;animation-duration:${6 + (k % 5)}s;animation-delay:-${(k * 1.3) % 7}s;font-size:${8 + (k % 4) * 3}px">❄</i>`).join('')}</div>`;
-            if ((mo === 12 && day === 31) || (mo === 1 && day === 1) || (mo === 11 && day === 5)) season += '<div class="ayp bsm" aria-hidden="true"><i style="left:20%;top:25%"></i><i style="left:62%;top:15%;animation-delay:.7s"></i><i style="left:80%;top:40%;animation-delay:1.4s"></i></div>';
-            if (mo === 10 && day >= 24) season = '<div class="ayp bno" aria-hidden="true"><span class="bik">🎃</span><span class="bjb">🦇</span></div>';
-            if (mo === 2 && day === 14) season = `<div class="ayp bit" aria-hidden="true">${Array.from({length: 10}, (_, k) => `<i style="left:${k * 10 + 3}%;animation-delay:-${k * 0.9}s">💕</i>`).join('')}</div>`;
+            if (mo === 12 || (mo === 1 && day <= 6)) season = `<div class="bm xh" aria-hidden="true">${Array.from({length: 26}, (_, k) => `<i style="left:${(k * 37) % 100}%;animation-duration:${6 + (k % 5)}s;animation-delay:-${(k * 1.3) % 7}s;font-size:${8 + (k % 4) * 3}px">❄</i>`).join('')}</div>`;
+            if ((mo === 12 && day === 31) || (mo === 1 && day === 1) || (mo === 11 && day === 5)) season += '<div class="bm sj" aria-hidden="true"><i style="left:20%;top:25%"></i><i style="left:62%;top:15%;animation-delay:.7s"></i><i style="left:80%;top:40%;animation-delay:1.4s"></i></div>';
+            if (mo === 10 && day >= 24) season = '<div class="bm hv" aria-hidden="true"><span class="mh">🎃</span><span class="aaf">🦇</span></div>';
+            if (mo === 2 && day === 14) season = `<div class="bm oh" aria-hidden="true">${Array.from({length: 10}, (_, k) => `<i style="left:${k * 10 + 3}%;animation-delay:-${k * 0.9}s">💕</i>`).join('')}</div>`;
             if (season) area.insertAdjacentHTML('afterbegin', season);
         }
-        if (mo === 4 && day === 1 && !st.aprilDone && !calm()) { st.aprilDone = true; desk.classList.add('bjp'); funToast(screen, 'Първи април! 🙃'); }
+        if (mo === 4 && day === 1 && !st.aprilDone && !calm()) { st.aprilDone = true; desk.classList.add('fy'); funToast(screen, 'Първи април! 🙃'); }
         // Search boxes.
         screen.querySelectorAll('[data-fun-input]').forEach(inp => {
             if (inp._fun) return; inp._fun = true;
@@ -3546,13 +3546,13 @@
         st.konami = st.konami.concat(key.toLowerCase()).slice(-10);
         if (st.konami.join() !== KONAMI.join()) return;
         st.konami = [];
-        const desk = screen.querySelector('.ayw');
+        const desk = screen.querySelector('.bf');
         if (!desk) return;
         const splash = document.createElement('div');
-        splash.className = `bro ${os}`;
-        splash.innerHTML = os === 'windows' ? '<div class="bpo"><span class="byg"><i></i><i></i><i></i><i></i></span><b>Practice<sup>®</sup></b><strong>95</strong></div><p>Чийт кодът е активиран! +30 живота 🎮</p>'
-            : os === 'mac' ? '<div class="bpn"><span>🙂</span><p>Добре дошли в Macintosh.</p></div><p>Чийт кодът е активиран! +30 живота 🎮</p>'
-            : '<pre class="bwh">[ OK ] Started Konami Code Service. [ OK ] Reached target Extra Lives. [ OK ] Mounted /home/margaret/30-lives. [ OK ] Started Nostalgia Daemon.</pre><p>Чийт кодът е активиран! +30 живота 🎮</p>';
+        splash.className = `mr ${os}`;
+        splash.innerHTML = os === 'windows' ? '<div class="zk"><span class="uo"><i></i><i></i><i></i><i></i></span><b>Practice<sup>®</sup></b><strong>95</strong></div><p>Чийт кодът е активиран! +30 живота 🎮</p>'
+            : os === 'mac' ? '<div class="zj"><span>🙂</span><p>Добре дошли в Macintosh.</p></div><p>Чийт кодът е активиран! +30 живота 🎮</p>'
+            : '<pre class="zs">[ OK ] Started Konami Code Service. [ OK ] Reached target Extra Lives. [ OK ] Mounted /home/margaret/30-lives. [ OK ] Started Nostalgia Daemon.</pre><p>Чийт кодът е активиран! +30 живота 🎮</p>';
         desk.appendChild(splash);
         setTimeout(() => splash.remove(), 3800);
     }
@@ -3572,25 +3572,25 @@
                 drag.win.style.translate = `${x}px ${y}px`;
                 if (flips.length >= 6 && getOs() === 'windows' && !drag.shook) {
                     drag.shook = true;
-                    const others = [...screen.querySelectorAll('.awd')].filter(w => w !== drag.win);
-                    others.forEach(w => { pcAim(screen, w); w.style.setProperty('--ms', '260ms'); w.classList.add('bis'); });
+                    const others = [...screen.querySelectorAll('.bp')].filter(w => w !== drag.win);
+                    others.forEach(w => { pcAim(screen, w); w.style.setProperty('--ms', '260ms'); w.classList.add('og'); });
                     funToast(screen, others.length ? 'Aero Shake! Другите прозорци са прибрани.' : 'Aero Shake! (Нямаше други прозорци за прибиране.)');
                 }
                 return;
             }
-            if (flips.length >= 6 && getOs() === 'mac' && !screen.querySelector('.bhq')) {
+            if (flips.length >= 6 && getOs() === 'mac' && !screen.querySelector('.dq')) {
                 flips = [];
                 const r = screen.getBoundingClientRect();
-                const p = document.createElement('div'); p.className = 'bhq';
+                const p = document.createElement('div'); p.className = 'dq';
                 p.style.left = (e.clientX - r.left) + 'px'; p.style.top = (e.clientY - r.top) + 'px';
-                p.innerHTML = LU('mouse-pointer-2', 'bhq');
+                p.innerHTML = LU('mouse-pointer-2', 'dq');
                 screen.appendChild(p); setTimeout(() => p.remove(), 1400);
             }
         });
         screen.addEventListener('pointerdown', e => {
-            const bar = e.target.closest('.bec');
+            const bar = e.target.closest('.dy');
             if (!bar || e.target.closest('button') || e.pointerType !== 'mouse') return;
-            const win = bar.closest('.awd');
+            const win = bar.closest('.bp');
             if (win.classList.contains('max')) return;
             const [ox, oy] = (win.style.translate || '0px 0px').split(' ').map(v => parseFloat(v) || 0);
             drag = {win, sx: e.clientX, sy: e.clientY, ox, oy, shook: false};
@@ -3604,17 +3604,17 @@
         const st = funState(screen);
         const what = el.dataset.fun;
         if (pcApp(screen, os, what, el)) return;
-        const desk = screen.querySelector('.ayw');
-        const area = screen.querySelector('.bcb');
+        const desk = screen.querySelector('.bf');
+        const area = screen.querySelector('.cs');
         if (what === 'close') {
             // Closing Notepad, Terminal or About redraws the lesson screen, so a menu they came from is back.
-            const w = el.closest('.awd');
+            const w = el.closest('.bp');
             const back = /fun-(notepad|terminal|about)/.test(w.className);
             const done = () => { w.remove(); if (back && screen._redraw) screen._redraw(); };
-            if (calm()) done(); else { w.classList.add('bjq'); setTimeout(done, 160); }
+            if (calm()) done(); else { w.classList.add('fz'); setTimeout(done, 160); }
             return;
         }
-        if (what === 'max') { el.closest('.awd').classList.toggle('max'); return; }
+        if (what === 'max') { el.closest('.bp').classList.toggle('max'); return; }
         if (what === 'wifi') {
             const old = desk.querySelector('.fun-wifi');
             if (old) { old.remove(); return; }
@@ -3626,8 +3626,8 @@
             const panel = desk.querySelector('.fun-wifi');
             panel.outerHTML = wifiFunPanel(os, st, false);
             if (st.wifiOn) {
-                screen.querySelectorAll('[data-tap="tray-wifi"].off').forEach(b => { b.classList.remove('off'); b.innerHTML = LU('wifi', 'bfa'); });
-                screen.querySelectorAll('.bow').forEach(d => { d.closest('.bat').innerHTML = `<div class="bfv">${N.browser[os]}</div><input class="bex" data-fun-input="web" placeholder="Search the web" aria-label="Search the web"><p class="bdp"></p>`; });
+                screen.querySelectorAll('[data-tap="tray-wifi"].off').forEach(b => { b.classList.remove('off'); b.innerHTML = LU('wifi', 'ek'); });
+                screen.querySelectorAll('.ik').forEach(d => { d.closest('.bx').innerHTML = `<div class="fa">${N.browser[os]}</div><input class="df" data-fun-input="web" placeholder="Search the web" aria-label="Search the web"><p class="du"></p>`; });
                 pcDecorate(screen, os);
                 funToast(screen, 'Wi-Fi е включен. Свързани сте с Home-WiFi-5G.');
             } else { pcDecorate(screen, os); funToast(screen, 'Wi-Fi е изключен.'); }
@@ -3635,26 +3635,26 @@
         }
         if (what === 'hotspot') {
             const [name, joke] = HOTSPOTS[+el.dataset.n];
-            el.closest('.fun-wifi').querySelector('.bnb').innerHTML = `<strong>${esc(name)}</strong><br>${esc(joke)} <em>(Свързвайте се само с мрежи, които познавате.)</em>`;
+            el.closest('.fun-wifi').querySelector('.km').innerHTML = `<strong>${esc(name)}</strong><br>${esc(joke)} <em>(Свързвайте се само с мрежи, които познавате.)</em>`;
             return;
         }
         if (what === 'clock') {
-            const old = desk.querySelector('.bey');
+            const old = desk.querySelector('.eh');
             if (old) { old.remove(); return; }
             desk.insertAdjacentHTML('beforeend', calendarPopup(os));
             const d = today();
-            if (d.getMonth() === 3 && d.getDate() === 1 && !calm()) { desk.classList.remove('bjp'); void desk.offsetWidth; desk.classList.add('bjp'); funToast(screen, 'Първи април! 🙃'); }
+            if (d.getMonth() === 3 && d.getDate() === 1 && !calm()) { desk.classList.remove('fy'); void desk.offsetWidth; desk.classList.add('fy'); funToast(screen, 'Първи април! 🙃'); }
             return;
         }
         if (what === 'desk-menu') {
-            const old = desk.querySelector('.bdm');
+            const old = desk.querySelector('.ch');
             if (old) old.remove();
             const r = area.getBoundingClientRect();
             const items = os === 'windows' ? [['', 'Изглед'], ['', 'Подреждане по'], ['refresh', 'Обновяване'], ['', 'Ново'], ['wall', 'Персонализиране']]
                 : os === 'mac' ? [['', 'Нова папка'], ['', 'Информация'], ['wall', 'Смяна на тапета…'], ['', 'Ползване на Stacks']]
                 : [['', 'Създаване на нова папка'], ['terminal', 'Отваряне в терминал'], ['wall', 'Смяна на фона на работния плот']];
             const m = document.createElement('div');
-            m.className = 'bcr bdm';
+            m.className = 'ci ch';
             m.style.left = Math.min(e.clientX - r.left, r.width - 180) + 'px';
             m.style.top = Math.min(e.clientY - r.top, r.height - 160) + 'px';
             m.innerHTML = items.map(([id, t]) => `<button type="button" data-fun="desk-${id || 'none'}">${t}</button>`).join('');
@@ -3662,42 +3662,42 @@
             return;
         }
         if (what.startsWith('desk-')) {
-            const m = area.querySelector('.bdm'); if (m) m.remove();
+            const m = area.querySelector('.ch'); if (m) m.remove();
             if (what === 'desk-wall') { st.wall = (st.wall + 1) % WALLS.length; desk.style.background = WALLS[st.wall][1]; funToast(screen, `Тапет: ${WALLS[st.wall][0]}`); }
-            if (what === 'desk-refresh') { area.classList.remove('bop'); void area.offsetWidth; area.classList.add('bop'); }
+            if (what === 'desk-refresh') { area.classList.remove('hh'); void area.offsetWidth; area.classList.add('hh'); }
             if (what === 'desk-terminal') pcFun(screen, os, {dataset: {fun: 'terminal'}}, e);
             return;
         }
         if (what === 'apple-menu') {
-            const old = desk.querySelector('.azh');
+            const old = desk.querySelector('.bh');
             if (old) { old.remove(); return; }
-            desk.insertAdjacentHTML('beforeend', '<div class="azh"><button type="button" data-fun="about">About This Mac</button><button type="button" data-fun="menu-close">System Settings…</button><button type="button" data-fun="menu-close">Sleep</button><button type="button" data-fun="menu-close">Restart…</button><button type="button" data-fun="menu-close">Shut Down…</button></div>');
+            desk.insertAdjacentHTML('beforeend', '<div class="bh"><button type="button" data-fun="about">About This Mac</button><button type="button" data-fun="menu-close">System Settings…</button><button type="button" data-fun="menu-close">Sleep</button><button type="button" data-fun="menu-close">Restart…</button><button type="button" data-fun="menu-close">Shut Down…</button></div>');
             return;
         }
-        if (what === 'menu-close') { const m = desk.querySelector('.azh'); if (m) m.remove(); return; }
+        if (what === 'menu-close') { const m = desk.querySelector('.bh'); if (m) m.remove(); return; }
         if (what === 'about') {
-            const m = desk.querySelector('.azh'); if (m) m.remove();
-            openFunWin(screen, funWin(os, 'about', '', `<div class="brl"><span>⟦laptop⟧</span><strong>MacBook Practice</strong><small>macOS 27 (тренировъчно издание)</small>
-                <dl><dt>Чип</dt><dd>Bridlington Silicon B1</dd><dt>Памет</dt><dd>Не забравя нито един рожден ден</dd><dt>Стартов диск</dt><dd>Practice HD</dd><dt>Сериен номер</dt><dd>P4R7-ACT1CE</dd></dl></div>`, 'ars'));
+            const m = desk.querySelector('.bh'); if (m) m.remove();
+            openFunWin(screen, funWin(os, 'about', '', `<div class="kx"><span>⟦laptop⟧</span><strong>MacBook Practice</strong><small>macOS 27 (тренировъчно издание)</small>
+                <dl><dt>Чип</dt><dd>Bridlington Silicon B1</dd><dt>Памет</dt><dd>Не забравя нито един рожден ден</dd><dt>Стартов диск</dt><dd>Practice HD</dd><dt>Сериен номер</dt><dd>P4R7-ACT1CE</dd></dl></div>`, 'aun'));
             return;
         }
         if (what === 'notepad') {
-            const sm = desk.querySelector('.ayn'); if (sm) sm.remove();
+            const sm = desk.querySelector('.hx'); if (sm) sm.remove();
             const name = os === 'windows' ? 'Notepad' : os === 'mac' ? 'TextEdit' : 'Текстов редактор';
             // Windows Notepad: if the first line is .LOG, the date and time are added each time it's opened.
             if (os === 'windows' && /^\.LOG/.test(st.notepad)) st.notepad += `\r\n${NOW.time()} ${NOW.date()}\r\n`;
-            const w = openFunWin(screen, funWin(os, 'notepad', `Без заглавие – ${name}`, `<textarea class="bvb" spellcheck="false" aria-label="Notes">${esc(st.notepad)}</textarea>
-                <div class="bsv">${os === 'windows' ? 'Ред 1, кол. 1 &nbsp;|&nbsp; 100% &nbsp;|&nbsp; Windows (CRLF) &nbsp;|&nbsp; UTF-8' : 'Обикновен текст'}</div>`));
+            const w = openFunWin(screen, funWin(os, 'notepad', `Без заглавие – ${name}`, `<textarea class="xt" spellcheck="false" aria-label="Notes">${esc(st.notepad)}</textarea>
+                <div class="st">${os === 'windows' ? 'Ред 1, кол. 1 &nbsp;|&nbsp; 100% &nbsp;|&nbsp; Windows (CRLF) &nbsp;|&nbsp; UTF-8' : 'Обикновен текст'}</div>`));
             const ta = w.querySelector('textarea');
             ta.addEventListener('input', () => { st.notepad = ta.value; });
             ta.focus(); ta.setSelectionRange(ta.value.length, ta.value.length);
             return;
         }
         if (what === 'terminal') {
-            const sm = desk.querySelector('.ayn'); if (sm) sm.remove();
-            const w = openFunWin(screen, funWin(os, 'terminal', 'margaret@mint: ~', `<pre class="bpj">Добре дошли! Това е тренировъчен терминал. Напишете „help“, за да видите какво можете да опитате. </pre>
-                <label class="bth"><span>margaret@mint:~$</span><input class="bob" autocomplete="off" spellcheck="false" aria-label="Terminal command"></label>`, 'bxj'));
-            const inp = w.querySelector('.bob');
+            const sm = desk.querySelector('.hx'); if (sm) sm.remove();
+            const w = openFunWin(screen, funWin(os, 'terminal', 'margaret@mint: ~', `<pre class="kb">Добре дошли! Това е тренировъчен терминал. Напишете „help“, за да видите какво можете да опитате. </pre>
+                <label class="th"><span>margaret@mint:~$</span><input class="ld" autocomplete="off" spellcheck="false" aria-label="Terminal command"></label>`, 'abj'));
+            const inp = w.querySelector('.ld');
             inp.addEventListener('keydown', ev => { if (ev.key === 'Enter') { ev.preventDefault(); terminalRun(screen, w, inp.value); inp.value = ''; } });
             w.addEventListener('click', () => inp.focus());
             inp.focus();
@@ -3721,24 +3721,24 @@
 
     // ---------- Browser ----------
     const SITES = {
-        home: os => `<div class="bfv">${N.browser[os]}</div><input class="bex" data-fun-input="web" placeholder="Search the web" aria-label="Search the web"><p class="bdp"></p>
-            <div class="bzo">${[['weather', '⟦cloud-sun⟧', 'Времето'], ['news', '⟦newspaper⟧', 'Новини'], ['bus', '⟦bus⟧', 'Часове на автобусите'], ['recipes', '⟦cake-slice⟧', 'Рецепти']].map(([id, ic, t]) => `<button type="button" data-fun="site" data-site="${id}"><span>${ic}</span>${t}</button>`).join('')}</div>`,
-        weather: () => `<div class="site"><h3>⟦cloud-sun⟧ Времето в Bridlington</h3><p class="awf">Примерна прогноза</p><div class="bhb">${[['Днес', '⟦cloud-sun⟧', '13°'], ['Пет', '⟦cloud-rain⟧', '11°'], ['Съб', '⟦wind⟧', '10°'], ['Нед', '⟦sun⟧', '14°']].map(([d, ic, t]) => `<div><b>${d}</b><span>${ic}</span>${t}</div>`).join('')}</div><p>Дейност на чайките: <strong>много висока</strong>. Пазете чипса си.</p></div>`,
+        home: os => `<div class="fa">${N.browser[os]}</div><input class="df" data-fun-input="web" placeholder="Search the web" aria-label="Search the web"><p class="du"></p>
+            <div class="po">${[['weather', '⟦cloud-sun⟧', 'Времето'], ['news', '⟦newspaper⟧', 'Новини'], ['bus', '⟦bus⟧', 'Часове на автобусите'], ['recipes', '⟦cake-slice⟧', 'Рецепти']].map(([id, ic, t]) => `<button type="button" data-fun="site" data-site="${id}"><span>${ic}</span>${t}</button>`).join('')}</div>`,
+        weather: () => `<div class="site"><h3>⟦cloud-sun⟧ Времето в Bridlington</h3><p class="an">Примерна прогноза</p><div class="abb">${[['Днес', '⟦cloud-sun⟧', '13°'], ['Пет', '⟦cloud-rain⟧', '11°'], ['Съб', '⟦wind⟧', '10°'], ['Нед', '⟦sun⟧', '14°']].map(([d, ic, t]) => `<div><b>${d}</b><span>${ic}</span>${t}</div>`).join('')}</div><p>Дейност на чайките: <strong>много висока</strong>. Пазете чипса си.</p></div>`,
         news: () => `<div class="site"><h3>⟦newspaper⟧ Practice News</h3><ul class="news">
             <li><strong>Местен мъж най-накрая намери дистанционното на телевизора</strong> между възглавниците на дивана, след три седмици.</li>
             <li><strong>Чайка е забелязана с 99 Flake</strong>. Собственикът на сладоледа „не е във възторг“.</li>
             <li><strong>Баба победи внука си във видеообаждане</strong>: „Просто натиснах зеления бутон.“</li>
             <li><strong>Проучване установи,</strong> че 9 от 10 компютърни проблема се решават с изключване и включване.</li></ul></div>`,
         bus: () => `<div class="site"><h3>⟦bus⟧ Часове на автобусите</h3>${busTable}</div>`,
-        recipes: () => `<div class="site"><h3>⟦cake-slice⟧ Кралски сладкиш Victoria</h3><p>Смесете по 200 g масло, захар и самоповдигащо се брашно с 4 яйца. Печете в две форми на 180°C за 20–25 минути. Напълнете с конфитюр и сметана.</p><p class="awf">Съвет: задайте таймер на телефона си или го попитайте: „Задай таймер за 25 минути“.</p></div>`,
+        recipes: () => `<div class="site"><h3>⟦cake-slice⟧ Кралски сладкиш Victoria</h3><p>Смесете по 200 g масло, захар и самоповдигащо се брашно с 4 яйца. Печете в две форми на 180°C за 20–25 минути. Напълнете с конфитюр и сметана.</p><p class="an">Съвет: задайте таймер на телефона си или го попитайте: „Задай таймер за 25 минути“.</p></div>`,
     };
     function funBrowser(screen, os, site = 'home') {
         const st = funState(screen);
         const url = {home: '', weather: 'weather.example', news: 'practice-news.example', bus: 'bus-times.example', recipes: 'recipes.example'}[site];
-        const w = openFunWin(screen, funWin(os, 'browser', N.browser[os], `<div class="azm"><div class="bfz"><span class="bfn">${site === 'home' ? 'Нов раздел' : esc(url)} </span></div>
-            <div class="bfo"><button type="button" data-fun="site" data-site="home" aria-label="Home">⟦house⟧</button> ${url ? '⟦lock⟧ ' + url : 'Търсете или въведете уеб адрес'}</div>
-            <div class="bat ${site === 'home' ? '' : 'top'}">${SITES[site](os)}</div></div>`, 'anz'));
-        if (!st.wifiOn) dinoGame(w.querySelector('.bat'));
+        const w = openFunWin(screen, funWin(os, 'browser', N.browser[os], `<div class="py"><div class="ge"><span class="fs">${site === 'home' ? 'Нов раздел' : esc(url)} </span></div>
+            <div class="ft"><button type="button" data-fun="site" data-site="home" aria-label="Home">⟦house⟧</button> ${url ? '⟦lock⟧ ' + url : 'Търсете или въведете уеб адрес'}</div>
+            <div class="bx ${site === 'home' ? '' : 'top'}">${SITES[site](os)}</div></div>`, 'asr'));
+        if (!st.wifiOn) dinoGame(w.querySelector('.bx'));
         pcDecorate(screen, os);
     }
 
@@ -3756,28 +3756,28 @@
         Music: [['⟦music⟧', 'Seaside brass band.mp3'], ['⟦music⟧', 'Sixties hits.mp3']],
     };
     function funFiles(screen, os, folder = 'Снимки', note = '') {
-        const items = FOLDERS[folder].map(([ic, n]) => `<button type="button" class="blu" data-fun="file" data-folder="${folder}" data-name="${esc(n)}"><span>${ic}</span>${esc(n)}</button>`).join('');
-        openFunWin(screen, funWin(os, 'files', `${folder} – ${N.files[os]}`, `<div class="bjf"><div class="bmg">${Object.keys(FOLDERS).map(f => `<button type="button" class="${f === folder ? 'on' : ''}" data-fun="folder" data-folder="${f}">${f}</button>`).join('')}
+        const items = FOLDERS[folder].map(([ic, n]) => `<button type="button" class="jc" data-fun="file" data-folder="${folder}" data-name="${esc(n)}"><span>${ic}</span>${esc(n)}</button>`).join('');
+        openFunWin(screen, funWin(os, 'files', `${folder} – ${N.files[os]}`, `<div class="abo"><div class="jq">${Object.keys(FOLDERS).map(f => `<button type="button" class="${f === folder ? 'on' : ''}" data-fun="folder" data-folder="${f}">${f}</button>`).join('')}
             <button type="button" data-egg="bin">${os === 'windows' ? 'Кошче' : os === 'mac' ? 'Кошче' : 'Кошче'}</button></div>
-            <div class="bii">${items}${note ? `<p class="bve">${note}</p>` : ''}</div></div>`, 'anz'));
+            <div class="mf">${items}${note ? `<p class="xw">${note}</p>` : ''}</div></div>`, 'asr'));
     }
     function funViewer(screen, os, name) {
-        openFunWin(screen, funWin(os, 'viewer', name, `<div class="bqq" style="background:${PICS[name]}">${name === 'Dog on the beach.jpg' ? '<span>🐕</span>' : ''}</div>`, 'anz'));
+        openFunWin(screen, funWin(os, 'viewer', name, `<div class="zd" style="background:${PICS[name]}">${name === 'Dog on the beach.jpg' ? '<span>🐕</span>' : ''}</div>`, 'asr'));
     }
 
     // ---------- Settings ----------
     function funSettings(screen, os, page = 'wifi') {
         const st = funState(screen);
         const pages = {
-            wifi: `<h3>Wi-Fi</h3><div class="atv avo"><span>Wi-Fi</span><button type="button" class="bib" data-fun="wifi-toggle-set" aria-label="Wi-Fi on or off">${tog(st.wifiOn)}</button></div><p class="atu">${st.wifiOn ? '⟦check⟧ Свързани с Home-WiFi-5G' : 'Wi-Fi е изключен.'}</p>`,
-            look: `<h3>${os === 'windows' ? 'Персонализиране' : os === 'mac' ? 'Тапет' : 'Фонове'}</h3><div class="cbl">${WALLS.map(([n, bg], k) => `<button type="button" data-fun="wall" data-n="${k}" class="${st.wall === k ? 'on' : ''}" style="background:${bg}" aria-label="${n}"></button>`).join('')}
+            wifi: `<h3>Wi-Fi</h3><div class="ad am"><span>Wi-Fi</span><button type="button" class="ez" data-fun="wifi-toggle-set" aria-label="Wi-Fi on or off">${tog(st.wifiOn)}</button></div><p class="aa">${st.wifiOn ? '⟦check⟧ Свързани с Home-WiFi-5G' : 'Wi-Fi е изключен.'}</p>`,
+            look: `<h3>${os === 'windows' ? 'Персонализиране' : os === 'mac' ? 'Тапет' : 'Фонове'}</h3><div class="pm">${WALLS.map(([n, bg], k) => `<button type="button" data-fun="wall" data-n="${k}" class="${st.wall === k ? 'on' : ''}" style="background:${bg}" aria-label="${n}"></button>`).join('')}
                 <button type="button" data-fun="wall" data-n="-1" class="${st.wall < 0 ? 'on' : ''}" style="background:${WALL[os]}" aria-label="Original"></button></div>`,
-            update: `<h3>${os === 'windows' ? 'Windows Update' : os === 'mac' ? 'Обновяване на софтуера' : 'Обновления'}</h3><p class="ayy">⟦check⟧ Всичко е обновено</p><p class="atu">Последна проверка: днес, ${NOW.time()}</p><button type="button" class="ato auo ars" data-fun="check-updates">Проверка за обновления</button><p class="bpk"></p>`,
-            about: `<h3>Относно</h3><div class="bpl"><div><span>Име на устройството</span><b>MARGARET-PRACTICE</b></div><div><span>Система</span><b>${os === 'windows' ? 'Windows 11 (практика)' : os === 'mac' ? 'macOS 27 (практика)' : 'Linux Mint 22.3 (практика)'}</b></div>
+            update: `<h3>${os === 'windows' ? 'Windows Update' : os === 'mac' ? 'Обновяване на софтуера' : 'Обновления'}</h3><p class="cj">⟦check⟧ Всичко е обновено</p><p class="aa">Последна проверка: днес, ${NOW.time()}</p><button type="button" class="ac ae aun" data-fun="check-updates">Проверка за обновления</button><p class="kc"></p>`,
+            about: `<h3>Относно</h3><div class="kd"><div><span>Име на устройството</span><b>MARGARET-PRACTICE</b></div><div><span>Система</span><b>${os === 'windows' ? 'Windows 11 (практика)' : os === 'mac' ? 'macOS 27 (практика)' : 'Linux Mint 22.3 (практика)'}</b></div>
                 <div><span>Процесор</span><b>Bridlington Silicon B1</b></div><div><span>Памет</span><b>Не забравя нито един рожден ден</b></div><div><span>Хранилище</span><b>Предостатъчно за снимки на внуците</b></div></div>`,
         };
         const side = [['wifi', 'Wi-Fi'], ['look', os === 'windows' ? 'Персонализиране' : os === 'mac' ? 'Тапет' : 'Фонове'], ['update', 'Обновления'], ['about', 'Информация']];
-        openFunWin(screen, funWin(os, 'settings', N.settings[os], `<div class="beh"><div class="bhe">${side.map(([id, t]) => `<button type="button" class="${id === page ? 'on' : ''}" data-fun="set-page" data-page="${id}">${t}</button>`).join('')}</div><div class="beq">${pages[page]}</div></div>`, 'anz'));
+        openFunWin(screen, funWin(os, 'settings', N.settings[os], `<div class="aak"><div class="gh">${side.map(([id, t]) => `<button type="button" class="${id === page ? 'on' : ''}" data-fun="set-page" data-page="${id}">${t}</button>`).join('')}</div><div class="ed">${pages[page]}</div></div>`, 'asr'));
     }
 
     // ---------- Store and Minesweeper ----------
@@ -3785,19 +3785,19 @@
     function funStore(screen, os) {
         const st = funState(screen);
         st.installed = st.installed || [];
-        openFunWin(screen, funWin(os, 'store', N.store[os], `<div class="bep"><div class="bcw">${ICON.search}<span>Search apps</span></div><div class="bft">${STORE_APPS.map(([id, ic, n, d]) => `<div class="bcd"><span class="boo">${ic}</span>
-            <div class="bbu"><strong>${n}</strong><span>${d}</span></div><button type="button" class="bar" data-fun="store-get" data-app="${id}">${st.installed.includes(id) ? 'Отваряне' : (os === 'mac' ? 'Вземи' : 'Инсталирай')}</button></div>`).join('')}</div>
-            <p class="awf">Practice store: nothing is really downloaded.</p></div>`, 'anz'));
+        openFunWin(screen, funWin(os, 'store', N.store[os], `<div class="dt"><div class="bc">${ICON.search}<span>Search apps</span></div><div class="da">${STORE_APPS.map(([id, ic, n, d]) => `<div class="dm"><span class="hg">${ic}</span>
+            <div class="co"><strong>${n}</strong><span>${d}</span></div><button type="button" class="cp" data-fun="store-get" data-app="${id}">${st.installed.includes(id) ? 'Отваряне' : (os === 'mac' ? 'Вземи' : 'Инсталирай')}</button></div>`).join('')}</div>
+            <p class="an">Practice store: nothing is really downloaded.</p></div>`, 'asr'));
     }
     function funMines(screen, os) {
         const W = 8, H = 8, M = 10;
-        const w = openFunWin(screen, funWin(os, 'mines', 'Practice Mines', `<div class="mines"><div class="bst"><span class="bkt">⟦bomb⟧ ${M}</span><button type="button" class="bos" aria-label="New game">⟦smile⟧</button><span class="bku">0</span></div>
-            <div class="cdj" style="grid-template-columns:repeat(${W},1fr)">${Array.from({length: W * H}, (_, k) => `<button type="button" class="bge" data-k="${k}" aria-label="Square"></button>`).join('')}</div>
-            <p class="awf">Щракнете, за да копаете. Щракнете с десния бутон (или натиснете и задръжте), за да поставите флаг.</p></div>`, 'ars'));
+        const w = openFunWin(screen, funWin(os, 'mines', 'Practice Mines', `<div class="mines"><div class="sr"><span class="eq">⟦bomb⟧ ${M}</span><button type="button" class="hk" aria-label="New game">⟦smile⟧</button><span class="er">0</span></div>
+            <div class="ol" style="grid-template-columns:repeat(${W},1fr)">${Array.from({length: W * H}, (_, k) => `<button type="button" class="xm" data-k="${k}" aria-label="Square"></button>`).join('')}</div>
+            <p class="an">Щракнете, за да копаете. Щракнете с десния бутон (или натиснете и задръжте), за да поставите флаг.</p></div>`, 'aun'));
         let mines = null, open = 0, over = false, flags = 0, t0 = 0, timer = 0;
-        const cells = [...w.querySelectorAll('.bge')], face = w.querySelector('.bos');
+        const cells = [...w.querySelectorAll('.xm')], face = w.querySelector('.hk');
         const around = k => { const x = k % W, y = Math.floor(k / W), out = []; for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) { const nx = x + dx, ny = y + dy; if ((dx || dy) && nx >= 0 && ny >= 0 && nx < W && ny < H) out.push(ny * W + nx); } return out; };
-        const reset = () => { mines = null; open = 0; over = false; flags = 0; clearInterval(timer); w.querySelector('.bku').textContent = '0'; w.querySelector('.bkt').textContent = '⟦bomb⟧ ' + M; face.textContent = '⟦smile⟧'; cells.forEach(c => { c.className = 'bge'; c.textContent = ''; }); };
+        const reset = () => { mines = null; open = 0; over = false; flags = 0; clearInterval(timer); w.querySelector('.er').textContent = '0'; w.querySelector('.eq').textContent = '⟦bomb⟧ ' + M; face.textContent = '⟦smile⟧'; cells.forEach(c => { c.className = 'xm'; c.textContent = ''; }); };
         const reveal = k => {
             const c = cells[k];
             if (c.classList.contains('open') || c.classList.contains('flag')) return;
@@ -3813,7 +3813,7 @@
                 if (!mines) {
                     const safe = new Set([k, ...around(k)]); mines = new Set();
                     while (mines.size < M) { const r = Math.floor(Math.random() * W * H); if (!safe.has(r)) mines.add(r); }
-                    t0 = Date.now(); timer = setInterval(() => { if (!w.isConnected) return clearInterval(timer); w.querySelector('.bku').textContent = Math.floor((Date.now() - t0) / 1000); }, 1000);
+                    t0 = Date.now(); timer = setInterval(() => { if (!w.isConnected) return clearInterval(timer); w.querySelector('.er').textContent = Math.floor((Date.now() - t0) / 1000); }, 1000);
                 }
                 reveal(k);
             });
@@ -3821,7 +3821,7 @@
                 e.preventDefault(); e.stopPropagation();
                 if (over || c.classList.contains('open')) return;
                 c.classList.toggle('flag'); c.textContent = c.classList.contains('flag') ? '⟦flag⟧' : '';
-                flags += c.classList.contains('flag') ? 1 : -1; w.querySelector('.bkt').textContent = '⟦bomb⟧ ' + (M - flags);
+                flags += c.classList.contains('flag') ? 1 : -1; w.querySelector('.eq').textContent = '⟦bomb⟧ ' + (M - flags);
             });
         });
         face.addEventListener('click', reset);
@@ -3836,19 +3836,19 @@
     ];
     function funMail(screen, os, open = -1) {
         const inner = open < 0
-            ? `<div class="bio">${MAILS.map(([from, subj], k) => `<button type="button" class="bem${k === 2 ? ' bbw' : ''}" data-fun="mail-open" data-n="${k}"><strong>${esc(from)}</strong><span>${esc(subj)}</span></button>`).join('')}</div>`
-            : `<div class="bip"><button type="button" class="bjt" data-fun="mail-back">← Inbox</button><p><strong>${esc(MAILS[open][0])}</strong>: ${esc(MAILS[open][1])}</p>${esc(MAILS[open][2]).split('\n').map(l => `<p>${l}</p>`).join('')}</div>`;
-        openFunWin(screen, funWin(os, 'mail', 'Поща', `<div class="bjg">${inner}</div>`, 'anz'));
+            ? `<div class="ml">${MAILS.map(([from, subj], k) => `<button type="button" class="fi${k === 2 ? ' dj' : ''}" data-fun="mail-open" data-n="${k}"><strong>${esc(from)}</strong><span>${esc(subj)}</span></button>`).join('')}</div>`
+            : `<div class="mm"><button type="button" class="gc" data-fun="mail-back">← Inbox</button><p><strong>${esc(MAILS[open][0])}</strong>: ${esc(MAILS[open][1])}</p>${esc(MAILS[open][2]).split('\n').map(l => `<p>${l}</p>`).join('')}</div>`;
+        openFunWin(screen, funWin(os, 'mail', 'Поща', `<div class="abp">${inner}</div>`, 'asr'));
     }
 
     // Opens the practice app for an id (from FUN_FROM_TAP, or a data-fun on a button inside an app).
     function pcApp(screen, os, what, el) {
         if (!APP_KEYS.includes(what)) return false;
-        const desk = screen.querySelector('.ayw');
+        const desk = screen.querySelector('.bf');
         if (what === 'power') { funToast(screen, 'Това е тренировъчен компютър, затова не може да се изключи 😉'); return true; }
-        const drop = desk.querySelector('.ayn, .azh'); if (drop && what !== 'start-menu') drop.remove();
+        const drop = desk.querySelector('.hx, .bh'); if (drop && what !== 'start-menu') drop.remove();
         if (what === 'start-menu') {
-            const old = desk.querySelector('.ayn');
+            const old = desk.querySelector('.hx');
             if (old) { old.remove(); return true; }
             desk.insertAdjacentHTML('beforeend', startMenu(os, os === 'linux' ? [['writer', 'open-writer'], ['update', 'open-update']] : []));
             pcDecorate(screen, os);
@@ -3871,7 +3871,7 @@
         if (what === 'wifi-toggle-set') { const st = funState(screen); st.wifiOn = !st.wifiOn; funSettings(screen, os, 'wifi'); pcDecorate(screen, os); funToast(screen, st.wifiOn ? 'Wi-Fi е включен.' : 'Wi-Fi е изключен.'); return true; }
         if (what === 'wall') { const st = funState(screen); st.wall = +el.dataset.n; desk.style.background = st.wall < 0 ? WALL[os] : WALLS[st.wall][1]; funSettings(screen, os, 'look'); return true; }
         if (what === 'check-updates') {
-            const note = el.closest('.beq').querySelector('.bpk');
+            const note = el.closest('.ed').querySelector('.kc');
             note.textContent = 'Проверка за обновления…';
             setTimeout(() => { if (note.isConnected) note.textContent = '⟦check⟧ Няма нови обновления. Всичко е наред!'; }, 1500);
             return true;
@@ -3888,11 +3888,11 @@
         if (what === 'mail-open') { funMail(screen, os, +el.dataset.n); return true; }
         if (what === 'mail-back') { funMail(screen, os); return true; }
         if (what === 'app-writer') {
-            openFunWin(screen, funWin(os, 'writer', 'Untitled 1 – LibreOffice Writer', '<div class="beg"><div class="bpg">File Edit View Insert Format <b>B</b> <i>I</i> <u>U</u></div><textarea class="bju bva" aria-label="Document">Уважаеми господине или госпожо, </textarea></div>', 'anz'));
+            openFunWin(screen, funWin(os, 'writer', 'Untitled 1 – LibreOffice Writer', '<div class="aaj"><div class="jx">File Edit View Insert Format <b>B</b> <i>I</i> <u>U</u></div><textarea class="gv xs" aria-label="Document">Уважаеми господине или госпожо, </textarea></div>', 'asr'));
             return true;
         }
         if (what === 'app-update') {
-            openFunWin(screen, funWin(os, 'update', 'Мениджър на обновленията', '<div class="bhn"><p class="ayy">⟦check⟧ Системата ви е обновена</p><p class="atu">Linux Mint сам проверява за обновления и показва точка на щита, когато има такива.</p></div>', 'ars'));
+            openFunWin(screen, funWin(os, 'update', 'Мениджър на обновленията', '<div class="abk"><p class="cj">⟦check⟧ Системата ви е обновена</p><p class="aa">Linux Mint сам проверява за обновления и показва точка на щита, когато има такива.</p></div>', 'aun'));
             return true;
         }
         return false;
@@ -3902,64 +3902,64 @@
     function desk(os, opts = {}) {
         const pinned = opts.pinned || ['files', 'browser', 'store', 'settings'];
         const run = opts.running || [];
-        const pin = kind => `<button type="button" class="azj${run.includes(kind) ? ' bgz' : ''}" data-tap="app-${kind}" ${kind === 'browser' && os === 'mac' ? 'data-rclick="rc-dock-browser"' : ''} aria-label="${appLabel(os, kind)}">${pcIcon(os, kind)}<span class="bjy">${appLabel(os, kind)}</span></button>`;
-        const clock = os === 'mac' ? NOW.mac() : `${NOW.time()}<span class="bvv"><br>${NOW.date()}</span>`;
-        const wifi = `<button type="button" class="blt" data-tap="tray-wifi" data-fun="wifi" aria-label="Wi-Fi">${opts.noWifi ? LU('globe') : LU('wifi', 'bfa')}</button>`;
+        const pin = kind => `<button type="button" class="bw${run.includes(kind) ? ' zf' : ''}" data-tap="app-${kind}" ${kind === 'browser' && os === 'mac' ? 'data-rclick="rc-dock-browser"' : ''} aria-label="${appLabel(os, kind)}">${pcIcon(os, kind)}<span class="ix">${appLabel(os, kind)}</span></button>`;
+        const clock = os === 'mac' ? NOW.mac() : `${NOW.time()}<span class="yn"><br>${NOW.date()}</span>`;
+        const wifi = `<button type="button" class="jb" data-tap="tray-wifi" data-fun="wifi" aria-label="Wi-Fi">${opts.noWifi ? LU('globe') : LU('wifi', 'ek')}</button>`;
         let bars;
         if (os === 'mac') {
-            bars = `<div class="bqy"><button type="button" class="buc" data-tap="apple-menu" data-fun="apple-menu" aria-label="Apple menu"></button><strong>${opts.appName || 'Finder'}</strong>
-                <span class="cet">File Edit View Window Help</span><span class="ceu">${wifi}<button type="button" class="cbt" data-fun="clock">${clock}</button></span></div>`
-                + `<div class="bfk">${['files', 'apps', ...pinned.filter(k => k !== 'files')].map(k => k === 'apps' ? `<button type="button" class="azj" data-tap="start" aria-label="Apps">${pcIcon(os, 'apps')}<span class="bjy">Apps</span></button>` : pin(k)).join('')}<span class="btv"></span><button type="button" class="azj" data-egg="bin" aria-label="Bin">${pcIcon(os, 'trash')}<span class="bjy">Bin</span></button></div>`;
+            bars = `<div class="acf"><button type="button" class="vu" data-tap="apple-menu" data-fun="apple-menu" aria-label="Apple menu"></button><strong>${opts.appName || 'Finder'}</strong>
+                <span class="tw">File Edit View Window Help</span><span class="tx">${wifi}<button type="button" class="rn" data-fun="clock">${clock}</button></span></div>`
+                + `<div class="jv">${['files', 'apps', ...pinned.filter(k => k !== 'files')].map(k => k === 'apps' ? `<button type="button" class="bw" data-tap="start" aria-label="Apps">${pcIcon(os, 'apps')}<span class="ix">Apps</span></button>` : pin(k)).join('')}<span class="vm"></span><button type="button" class="bw" data-egg="bin" aria-label="Bin">${pcIcon(os, 'trash')}<span class="ix">Bin</span></button></div>`;
         } else if (os === 'windows') {
-            const startIcon = LU('layout-grid', 'cfc');
-            bars = `<div class="bed${opts.win10 ? ' w10' : ''}"><div class="bqo"><button type="button" class="azj start" data-tap="start" aria-label="Start">${startIcon}</button>
-                ${opts.win10 ? '<span class="cek">⟦search⟧ Пишете тук, за да търсите</span>' : ''}${pinned.map(pin).join('')}</div>
-                <div class="bzs">${wifi}<span>⟦volume-2⟧</span><button type="button" class="bmw" data-fun="clock">${clock}</button></div></div>`;
+            const startIcon = LU('layout-grid', 'uf');
+            bars = `<div class="aal${opts.win10 ? ' w10' : ''}"><div class="zb"><button type="button" class="bw start" data-tap="start" aria-label="Start">${startIcon}</button>
+                ${opts.win10 ? '<span class="ra">⟦search⟧ Пишете тук, за да търсите</span>' : ''}${pinned.map(pin).join('')}</div>
+                <div class="pu">${wifi}<span>⟦volume-2⟧</span><button type="button" class="iv" data-fun="clock">${clock}</button></div></div>`;
         } else {
-            bars = `<div class="bha"><button type="button" class="buz" data-tap="start" aria-label="Menu"><span class="bsu">m</span></button>${pinned.map(pin).join('')}
-                <span class="ces"><button type="button" class="blt" data-tap="tray-update" aria-label="Update Manager">${PCI.shield}${opts.badge ? '<em></em>' : ''}</button>${wifi}<button type="button" class="bmw" data-fun="clock">${clock}</button></span></div>`;
+            bars = `<div class="aba"><button type="button" class="xr" data-tap="start" aria-label="Menu"><span class="ss">m</span></button>${pinned.map(pin).join('')}
+                <span class="tu"><button type="button" class="jb" data-tap="tray-update" aria-label="Update Manager">${PCI.shield}${opts.badge ? '<em></em>' : ''}</button>${wifi}<button type="button" class="iv" data-fun="clock">${clock}</button></span></div>`;
         }
-        return `<div class="ayw ${os}" style="background:${opts.win10 ? WALL.win10 : WALL[os]}">${os === 'mac' ? bars : ''}
-            <div class="bcb">${desktopIcons(os)}${opts.windows || ''}</div>${os === 'mac' ? '' : bars}${opts.overlay || ''}</div>`;
+        return `<div class="bf ${os}" style="background:${opts.win10 ? WALL.win10 : WALL[os]}">${os === 'mac' ? bars : ''}
+            <div class="cs">${desktopIcons(os)}${opts.windows || ''}</div>${os === 'mac' ? '' : bars}${opts.overlay || ''}</div>`;
     }
 
     // Icons on the desktop itself. Only the bin does anything (it's an easter egg); the rest are there to look right.
     function desktopIcons(os) {
-        const icon = (label, glyph, egg) => `<button type="button" class="bls"${egg ? ' data-egg="bin"' : ' tabindex="-1"'}><span>${glyph}</span>${label}</button>`;
-        if (os === 'windows') return `<div class="bnp">${icon('Кошче', '⟦trash-2⟧', true)}</div>`;
-        if (os === 'linux') return `<div class="bnp">${icon('Компютър', '⟦monitor⟧')}${icon('Начало', '⟦house⟧')}${icon('Кошче', '⟦trash-2⟧', true)}</div>`;
+        const icon = (label, glyph, egg) => `<button type="button" class="ho"${egg ? ' data-egg="bin"' : ' tabindex="-1"'}><span>${glyph}</span>${label}</button>`;
+        if (os === 'windows') return `<div class="hw">${icon('Кошче', '⟦trash-2⟧', true)}</div>`;
+        if (os === 'linux') return `<div class="hw">${icon('Компютър', '⟦monitor⟧')}${icon('Начало', '⟦house⟧')}${icon('Кошче', '⟦trash-2⟧', true)}</div>`;
         return '';
     }
 
     // A window. opts: max, wide, style
     function pcWin(os, title, inner, opts = {}) {
         const ctrls = os === 'mac'
-            ? '<span class="bcz"><button type="button" class="bhy" data-tap="win-close" aria-label="Close window"></button><button type="button" class="bdx" data-tap="win-min" aria-label="Minimise window"></button><button type="button" class="bdw" data-tap="win-max" aria-label="Full screen"></button></span>'
-            : '<span class="bdi"><button type="button" data-tap="win-min" aria-label="Minimise">—</button><button type="button" data-tap="win-max" aria-label="Maximise">▢</button><button type="button" class="bef" data-tap="win-close" aria-label="Close">⟦x⟧</button></span>';
-        return `<div class="awd ${os}${opts.max ? ' max' : ''}${opts.cls ? ' ' + opts.cls : ''}" style="${opts.style || ''}">
-            <div class="bec">${os === 'mac' ? ctrls : ''}<span class="bdk">${title}</span>${os === 'mac' ? '' : ctrls}</div>
-            <div class="beb">${inner}</div></div>`;
+            ? '<span class="ze"><button type="button" class="nq" data-tap="win-close" aria-label="Close window"></button><button type="button" class="ob" data-tap="win-min" aria-label="Minimise window"></button><button type="button" class="oa" data-tap="win-max" aria-label="Full screen"></button></span>'
+            : '<span class="zi"><button type="button" data-tap="win-min" aria-label="Minimise">—</button><button type="button" data-tap="win-max" aria-label="Maximise">▢</button><button type="button" class="ox" data-tap="win-close" aria-label="Close">⟦x⟧</button></span>';
+        return `<div class="bp ${os}${opts.max ? ' max' : ''}${opts.cls ? ' ' + opts.cls : ''}" style="${opts.style || ''}">
+            <div class="dy">${os === 'mac' ? ctrls : ''}<span class="cd">${title}</span>${os === 'mac' ? '' : ctrls}</div>
+            <div class="dk">${inner}</div></div>`;
     }
 
     function startMenu(os, extra = []) {
         const items = [['browser', 'open-browser'], ['files', 'open-files'], ['settings', 'open-settings'], ['store', 'open-store'], ['text', 'open-text'], ...extra, ...(os === 'linux' ? [['terminal', 'open-terminal']] : [])];
         const funOf = {'open-text': 'notepad', 'open-terminal': 'terminal'};
-        const btn = ([kind, id]) => `<button type="button" class="blx" data-tap="${id}"${funOf[id] ? ` data-fun="${funOf[id]}"` : ''}>${pcIcon(os, kind)}<span>${appLabel(os, kind)}</span></button>`;
-        const search = ph => `<label class="bza">${LU('search')}<input class="brd" data-fun-input="menu" placeholder="${ph}" aria-label="Search"></label>`;
+        const btn = ([kind, id]) => `<button type="button" class="lc" data-tap="${id}"${funOf[id] ? ` data-fun="${funOf[id]}"` : ''}>${pcIcon(os, kind)}<span>${appLabel(os, kind)}</span></button>`;
+        const search = ph => `<label class="hp">${LU('search')}<input class="ki" data-fun-input="menu" placeholder="${ph}" aria-label="Search"></label>`;
         if (os === 'windows') {
-            return `<div class="ayn bps">${search('Търсене на приложения, настройки и документи')}<p class="bxi">Pinned</p>
-                <div class="bim">${items.map(btn).join('')}</div><div class="bmh"><span>⟦user⟧ Margaret</span><button type="button" data-tap="power" aria-label="Power">${UI.power}</button></div></div>`;
+            return `<div class="hx abr">${search('Търсене на приложения, настройки и документи')}<p class="abi">Pinned</p>
+                <div class="mj">${items.map(btn).join('')}</div><div class="jr"><span>⟦user⟧ Margaret</span><button type="button" data-tap="power" aria-label="Power">${UI.power}</button></div></div>`;
         }
         if (os === 'mac') {
-            return `<div class="ayn mac">${search('Търсене')}<div class="bim">${items.map(btn).join('')}</div></div>`;
+            return `<div class="hx mac">${search('Търсене')}<div class="mj">${items.map(btn).join('')}</div></div>`;
         }
-        return `<div class="ayn bnr">${search('Пишете, за да търсите…')}<div class="bqg">${items.map(btn).join('')}</div>
-            <div class="bmh"><span>Margaret</span><button type="button" data-tap="power" aria-label="Shut down">${UI.power}</button></div></div>`;
+        return `<div class="hx zt">${search('Пишете, за да търсите…')}<div class="xc">${items.map(btn).join('')}</div>
+            <div class="jr"><span>Margaret</span><button type="button" data-tap="power" aria-label="Shut down">${UI.power}</button></div></div>`;
     }
 
     // ---------- Course: Computer basics ----------
-    const browserHome = os => `<div class="azm"><div class="bfz"><span class="bfn">Нов раздел <button type="button" data-tap="tab-close" aria-label="Close tab">⟦x⟧</button></span></div>
-        <div class="bfo">⟦search⟧ Търсете или въведете уеб адрес</div><div class="bat"><div class="bfv">${N.browser[os]}</div><input class="bex" data-fun-input="web" placeholder="Search the web" aria-label="Search the web"><p class="bdp"></p></div></div>`;
+    const browserHome = os => `<div class="py"><div class="ge"><span class="fs">Нов раздел <button type="button" data-tap="tab-close" aria-label="Close tab">⟦x⟧</button></span></div>
+        <div class="ft">⟦search⟧ Търсете или въведете уеб адрес</div><div class="bx"><div class="fa">${N.browser[os]}</div><input class="df" data-fun-input="web" placeholder="Search the web" aria-label="Search the web"><p class="du"></p></div></div>`;
 
     pcLesson('pc-desktop', (os) => withCtx([
         {screen: () => desk(os), target: 'start',
@@ -4000,13 +4000,13 @@
             usb: ctx.copied ? [['documents2', '⟦folder⟧', 'Документи']] : [],
             desktop: [],
         }[folder] || [];
-        const menu = ctx.menu ? `<div class="bcr" style="${ctx.menuAt || 'left:40%;top:40%'}">${ctx.menu.map(([id, t]) => `<button type="button" data-tap="${id}">${t}</button>`).join('')}</div>` : '';
-        const naming = ctx.naming ? `<div class="ccd">⟦folder⟧ ${field('foldername', 'Нова папка', ctx)}<button type="button" class="ato auo ars" data-tap="name-ok">OK</button></div>` : '';
+        const menu = ctx.menu ? `<div class="ci" style="${ctx.menuAt || 'left:40%;top:40%'}">${ctx.menu.map(([id, t]) => `<button type="button" data-tap="${id}">${t}</button>`).join('')}</div>` : '';
+        const naming = ctx.naming ? `<div class="uu">⟦folder⟧ ${field('foldername', 'Нова папка', ctx)}<button type="button" class="ac ae aun" data-tap="name-ok">OK</button></div>` : '';
         const title = {home: os === 'windows' ? 'Начало' : 'Начало', downloads: 'Изтегляния', pictures: 'Снимки', documents: 'Документи', usb: 'USB флашка', desktop: 'Работен плот'}[folder];
-        return pcWin(os, os === 'mac' ? title : `${title} – ${N.files[os]}`, `<div class="bjf">
-            <div class="bmg">${places.map(([id, t]) => `<button type="button" class="${id === folder ? 'on' : ''}" data-tap="side-${id}" ${id === 'usb' ? 'data-rclick="rc-usb"' : ''}>${t}</button>`).join('')}</div>
-            <div class="bii" data-rclick="rc-empty">${contents.map(([id, ic, t]) => `<button type="button" class="blu${ctx.sel === id ? ' ayv' : ''}" data-tap="sel-${id}" data-rclick="rc-${id}"><span>${ic}</span>${t}</button>`).join('')}${naming}
-            ${contents.length || naming ? '' : '<p class="buh">Тази папка е празна</p>'}</div>${menu}</div>${ctx.progress ? `<div class="cgb">${ctx.progress}</div>` : ''}`, {cls: 'files'});
+        return pcWin(os, os === 'mac' ? title : `${title} – ${N.files[os]}`, `<div class="abo">
+            <div class="jq">${places.map(([id, t]) => `<button type="button" class="${id === folder ? 'on' : ''}" data-tap="side-${id}" ${id === 'usb' ? 'data-rclick="rc-usb"' : ''}>${t}</button>`).join('')}</div>
+            <div class="mf" data-rclick="rc-empty">${contents.map(([id, ic, t]) => `<button type="button" class="jc${ctx.sel === id ? ' fe' : ''}" data-tap="sel-${id}" data-rclick="rc-${id}"><span>${ic}</span>${t}</button>`).join('')}${naming}
+            ${contents.length || naming ? '' : '<p class="vz">Тази папка е празна</p>'}</div>${menu}</div>${ctx.progress ? `<div class="pk">${ctx.progress}</div>` : ''}`, {cls: 'files'});
     }
     const filesDesk = (os, ctx, folder, extra = {}) => desk(os, {running: ['files'], appName: 'Finder', windows: filesWin(os, ctx, folder), ...extra});
     const copyLabel = os => os === 'mac' ? 'Копиране' : 'Копиране';
@@ -4041,9 +4041,9 @@
     // Wi-Fi
     function wifiPanel(os, ctx) {
         const nets = [['net-home', 'Home-WiFi-5G', '⟦lock⟧'], ['net-cafe', 'Cafe-Free-WiFi', ''], ['net-neighbour', 'Neighbour-Net', '⟦lock⟧']];
-        const pass = ctx.picked ? `<div class="bqi"><p>Въведете паролата на мрежата</p>${field('wifipass', 'Парола', ctx)}<button type="button" class="ato auo" data-tap="connect">Свързване</button></div>` : '';
-        return `<div class="bba ${os}"><p class="bxl">${os === 'mac' ? 'Wi-Fi' : 'Wi-Fi мрежи'}</p>${ctx.connected ? '<p class="biw">⟦check⟧ Свързани с Home-WiFi-5G</p>' : ''}
-            ${nets.map(([id, n, lock]) => `<button type="button" class="bof${ctx.picked && id === 'net-home' ? ' on' : ''}" data-tap="${id}">⟦wifi⟧ ${n} <small>${lock}</small></button>`).join('')}${pass}</div>`;
+        const pass = ctx.picked ? `<div class="xe"><p>Въведете паролата на мрежата</p>${field('wifipass', 'Парола', ctx)}<button type="button" class="ac ae" data-tap="connect">Свързване</button></div>` : '';
+        return `<div class="vb ${os}"><p class="abm">${os === 'mac' ? 'Wi-Fi' : 'Wi-Fi мрежи'}</p>${ctx.connected ? '<p class="rv">⟦check⟧ Свързани с Home-WiFi-5G</p>' : ''}
+            ${nets.map(([id, n, lock]) => `<button type="button" class="nv${ctx.picked && id === 'net-home' ? ' on' : ''}" data-tap="${id}">⟦wifi⟧ ${n} <small>${lock}</small></button>`).join('')}${pass}</div>`;
     }
     pcLesson('pc-wifi', (os) => withCtx([
         {screen: () => desk(os, {noWifi: true}), target: 'tray-wifi', say: `За да се свържете с Wi-Fi, <strong>щракнете символа на Wi-Fi</strong> ${os === 'mac' ? 'горе вдясно на екрана' : 'долу вдясно, близо до часовника'}.`, hint: os === 'mac' ? 'Намира се в лентата с менюта горе вдясно.' : 'Намира се близо до часовника долу вдясно.'},
@@ -4061,10 +4061,10 @@
     // Keyboard shortcuts
     function shortcutDesk(os, ctx) {
         const k = CMD(os), L = CMDL(os);
-        const keys = `<div class="blr">${keyBtn('keys-' + k + '+a', L + ' + A')}${keyBtn('keys-' + k + '+c', L + ' + C')}${keyBtn('keys-' + k + '+v', L + ' + V')}${keyBtn('keys-' + k + '+z', L + ' + Z')}</div>`;
+        const keys = `<div class="gk">${keyBtn('keys-' + k + '+a', L + ' + A')}${keyBtn('keys-' + k + '+c', L + ' + C')}${keyBtn('keys-' + k + '+v', L + ' + V')}${keyBtn('keys-' + k + '+z', L + ' + Z')}</div>`;
         const list = 'Списък за пазаруване: мляко, хляб, яйца, чай, картичка за рождения ден на Jean';
-        const note = pcWin(os, `Списък за пазаруване – ${N.editor[os]}`, `<div class="bpz${ctx.selected ? ' ayv' : ''}">${list}</div>`, {cls: 'note', style: 'left:3%;top:4%;width:52%;'});
-        const mail = pcWin(os, 'Нов имейл до Sarah', `<div class="btx">To: Sarah</div><button type="button" class="bqa${ctx.inMail ? ' focus' : ''}" data-tap="email-body">${ctx.pasted ? list : (ctx.inMail ? '<span class="bhx"></span>' : 'Щракнете тук, за да пишете…')}</button>`, {cls: 'mail', style: 'left:40%;top:30%;width:56%;'});
+        const note = pcWin(os, `Списък за пазаруване – ${N.editor[os]}`, `<div class="wu${ctx.selected ? ' fe' : ''}">${list}</div>`, {cls: 'note', style: 'left:3%;top:4%;width:52%;'});
+        const mail = pcWin(os, 'Нов имейл до Sarah', `<div class="vo">To: Sarah</div><button type="button" class="wv${ctx.inMail ? ' focus' : ''}" data-tap="email-body">${ctx.pasted ? list : (ctx.inMail ? '<span class="kh"></span>' : 'Щракнете тук, за да пишете…')}</button>`, {cls: 'mail', style: 'left:40%;top:30%;width:56%;'});
         return desk(os, {running: ['text', 'mail'], pinned: ['files', 'browser', 'text', 'mail'], appName: ctx.inMail ? 'Поща' : N.editor[os], windows: note + mail, overlay: keys});
     }
     pcLesson('pc-shortcuts', (os) => withCtx([
@@ -4088,12 +4088,12 @@
         const rows = [['get-fake1', 'Office Suite Pro for Word', 'QuickDev Apps', '£29.99/year', true, '3.1'], ['get-real', 'LibreOffice', 'The Document Foundation', 'Безплатно', false, '4.5'],
                       ['get-fake2', 'Docs Editor Free', 'AppMakers', 'Безплатно · Покупки в приложението', false, '2.7']];
         const inner = !ctx.searched
-            ? `<button type="button" class="bcw" data-tap="search">${ICON.search}<span>Търсене на приложения</span></button><div class="bbk"><span>ПРЕПОРЪЧАНО</span><strong>Приложения за новия ви компютър</strong></div>`
-            : `<div class="bcw">${ICON.search}<span>office</span></div><div class="bft">${rows.map(([id, n, dev, price, ad, rate]) => `<div class="bcd">${appIcon(id === 'get-real' ? '#0ea5e9' : '#94a3b8', PCI.writer)}
-                <div class="bbu"><strong>${n}</strong><span>${dev}${ad ? ' <em class="big">Ad</em>' : ''}</span><span class="bjx">${rate} ⟦star⟧ · ${price}</span></div>
-                <button type="button" class="bar" data-tap="${id}">${id === 'get-real' && ctx.installed ? 'Отваряне' : (os === 'mac' ? 'Вземи' : 'Инсталирай')}</button></div>`).join('')}</div>
-                ${ctx.busy ? '<p class="atu">Инсталиране на LibreOffice…</p>' : ''}`;
-        return pcWin(os, N.store[os], `<div class="bep">${inner}<p class="awf">Тренировъчен магазин: имената и цените са примери.</p></div>`, {cls: 'store'});
+            ? `<button type="button" class="bc" data-tap="search">${ICON.search}<span>Търсене на приложения</span></button><div class="ce"><span>ПРЕПОРЪЧАНО</span><strong>Приложения за новия ви компютър</strong></div>`
+            : `<div class="bc">${ICON.search}<span>office</span></div><div class="da">${rows.map(([id, n, dev, price, ad, rate]) => `<div class="dm">${appIcon(id === 'get-real' ? '#0ea5e9' : '#94a3b8', PCI.writer)}
+                <div class="co"><strong>${n}</strong><span>${dev}${ad ? ' <em class="kr">Ad</em>' : ''}</span><span class="gy">${rate} ⟦star⟧ · ${price}</span></div>
+                <button type="button" class="cp" data-tap="${id}">${id === 'get-real' && ctx.installed ? 'Отваряне' : (os === 'mac' ? 'Вземи' : 'Инсталирай')}</button></div>`).join('')}</div>
+                ${ctx.busy ? '<p class="aa">Инсталиране на LibreOffice…</p>' : ''}`;
+        return pcWin(os, N.store[os], `<div class="dt">${inner}<p class="an">Тренировъчен магазин: имената и цените са примери.</p></div>`, {cls: 'store'});
     }
     pcLesson('pc-install', (os) => withCtx([
         {screen: () => desk(os), target: 'app-store', say: `Най-безопасното място за приложения е вграденият магазин: <strong>${N.store[os]}</strong>. <strong>Щракнете върху него.</strong>`},
@@ -4115,31 +4115,31 @@
         if (os === 'windows') {
             const side = [['home', 'Начало'], ['system', 'Система'], ['bluetooth', 'Bluetooth и устройства'], ['network', 'Мрежа и интернет'], ['accounts', 'Профили'], ['privacy', 'Поверителност и сигурност'], ['update', 'Windows Update']];
             const pages = {
-                home: '<h3>Начало</h3><p class="atu">Препоръчани настройки и вашият профил.</p>',
-                update: `<h3>Windows Update</h3>${ctx.updated ? '<p class="ayy">⟦check⟧ Всичко е обновено</p>' : ctx.ready ? `<p class="atu">Нужно е рестартиране, за да завърши инсталирането на обновленията.</p><button type="button" class="ato auo ars" data-tap="restart">Рестартиране сега</button>`
-                    : `<p class="atu"><strong>Updates available</strong><br>2026-10 Cumulative Update for Windows 11<br>${ctx.busy ? 'Изтегляне… 45%' : ''}</p>${ctx.busy ? '' : '<button type="button" class="ato auo ars" data-tap="download">Download &amp; install all</button>'}`}`,
-                privacy: `<h3>Privacy &amp; security</h3><button type="button" class="aub" data-tap="win-security"><strong>Windows Security</strong><small>Antivirus, firewall and device protection</small></button>`,
+                home: '<h3>Начало</h3><p class="aa">Препоръчани настройки и вашият профил.</p>',
+                update: `<h3>Windows Update</h3>${ctx.updated ? '<p class="cj">⟦check⟧ Всичко е обновено</p>' : ctx.ready ? `<p class="aa">Нужно е рестартиране, за да завърши инсталирането на обновленията.</p><button type="button" class="ac ae aun" data-tap="restart">Рестартиране сега</button>`
+                    : `<p class="aa"><strong>Updates available</strong><br>2026-10 Cumulative Update for Windows 11<br>${ctx.busy ? 'Изтегляне… 45%' : ''}</p>${ctx.busy ? '' : '<button type="button" class="ac ae aun" data-tap="download">Download &amp; install all</button>'}`}`,
+                privacy: `<h3>Privacy &amp; security</h3><button type="button" class="af" data-tap="win-security"><strong>Windows Security</strong><small>Antivirus, firewall and device protection</small></button>`,
             };
-            return pcWin(os, 'Настройки', `<div class="beh"><div class="bhe">${side.map(([id, t]) => `<button type="button" class="${id === page ? 'on' : ''}" data-tap="side-${id}">${t}</button>`).join('')}</div><div class="beq">${pages[page] || ''}</div></div>`, {cls: 'settings'});
+            return pcWin(os, 'Настройки', `<div class="aak"><div class="gh">${side.map(([id, t]) => `<button type="button" class="${id === page ? 'on' : ''}" data-tap="side-${id}">${t}</button>`).join('')}</div><div class="ed">${pages[page] || ''}</div></div>`, {cls: 'settings'});
         }
         if (os === 'mac') {
             const side = [['wifi', 'Wi-Fi'], ['bluetooth', 'Bluetooth'], ['general', 'Общи'], ['privacy', 'Поверителност и сигурност'], ['users', 'Потребители и групи']];
             const pages = {
-                general: '<h3>General</h3><button type="button" class="aub" data-tap="software-update"><strong>Software Update</strong></button><div class="aub"><strong>About</strong></div><div class="aub"><strong>Storage</strong></div>',
-                update: `<h3>Software Update</h3>${ctx.updated ? '<p class="ayy">⟦check⟧ Mac е обновен</p>' : `<p class="atu"><strong>macOS update available</strong><br>${ctx.busy ? 'Изтегляне… остават около 10 минути' : 'Поправки за сигурността и грешки'}</p>${ctx.busy ? '' : '<button type="button" class="ato auo ars" data-tap="update-now">Update Now</button>'}`}
-                    <div class="atv avo"><span>Automatic updates</span><span class="bcc">On</span></div>`,
-                privacy: `<h3>Поверителност и сигурност</h3><p class="atu"><strong>Сигурност</strong><br>Разрешаване на приложения от:</p>
-                    <button type="button" class="aub" data-tap="allow-store">${ctx.allow === 'store' ? '◉' : '○'} App Store</button><button type="button" class="aub" data-tap="allow-known">${ctx.allow !== 'store' && ctx.allow !== 'anywhere' || ctx.allow === 'known' ? '◉' : '○'} App Store и познати разработчици</button>`,
+                general: '<h3>General</h3><button type="button" class="af" data-tap="software-update"><strong>Software Update</strong></button><div class="af"><strong>About</strong></div><div class="af"><strong>Storage</strong></div>',
+                update: `<h3>Software Update</h3>${ctx.updated ? '<p class="cj">⟦check⟧ Mac е обновен</p>' : `<p class="aa"><strong>macOS update available</strong><br>${ctx.busy ? 'Изтегляне… остават около 10 минути' : 'Поправки за сигурността и грешки'}</p>${ctx.busy ? '' : '<button type="button" class="ac ae aun" data-tap="update-now">Update Now</button>'}`}
+                    <div class="ad am"><span>Automatic updates</span><span class="cu">On</span></div>`,
+                privacy: `<h3>Поверителност и сигурност</h3><p class="aa"><strong>Сигурност</strong><br>Разрешаване на приложения от:</p>
+                    <button type="button" class="af" data-tap="allow-store">${ctx.allow === 'store' ? '◉' : '○'} App Store</button><button type="button" class="af" data-tap="allow-known">${ctx.allow !== 'store' && ctx.allow !== 'anywhere' || ctx.allow === 'known' ? '◉' : '○'} App Store и познати разработчици</button>`,
             };
-            return pcWin(os, 'Системни настройки', `<div class="beh"><div class="bhe">${side.map(([id, t]) => `<button type="button" class="${id === page || (page === 'update' && id === 'general') ? 'on' : ''}" data-tap="side-${id}">${t}</button>`).join('')}</div><div class="beq">${pages[page] || '<h3>Системни настройки</h3>'}</div></div>`, {cls: 'settings'});
+            return pcWin(os, 'Системни настройки', `<div class="aak"><div class="gh">${side.map(([id, t]) => `<button type="button" class="${id === page || (page === 'update' && id === 'general') ? 'on' : ''}" data-tap="side-${id}">${t}</button>`).join('')}</div><div class="ed">${pages[page] || '<h3>Системни настройки</h3>'}</div></div>`, {cls: 'settings'});
         }
         return '';
     }
     function updateManager(os, ctx) {
-        return pcWin(os, 'Мениджър на обновленията', `<div class="bhn">${ctx.updated ? '<p class="ayy">⟦check⟧ Системата ви е обновена</p>' : `<div class="bvw">${['Уеб браузър Firefox', 'Ядро на Linux (сигурност)', 'LibreOffice', 'Системни библиотеки'].map(t => `<div>⟦square-check⟧ ${t}</div>`).join('')}</div>
-            ${ctx.busy ? '<p class="atu">Инсталиране на обновления…</p>' : '<button type="button" class="ato avn ars" data-tap="install">Install Updates</button>'}`}</div>`, {cls: 'um-win'})
-            + (ctx.auth ? `<div class="bcx"><p><strong>Нужно е удостоверяване</strong></p><p class="awf">Въведете паролата си, за да инсталирате обновления. (Упражнение: въведена е вместо вас.)</p><div class="biv">••••••••</div>
-                <div class="bdd"><button type="button" data-tap="auth-cancel">Отказ</button><button type="button" class="bah" data-tap="auth-ok">Удостоверяване</button></div></div>` : '');
+        return pcWin(os, 'Мениджър на обновленията', `<div class="abk">${ctx.updated ? '<p class="cj">⟦check⟧ Системата ви е обновена</p>' : `<div class="yo">${['Уеб браузър Firefox', 'Ядро на Linux (сигурност)', 'LibreOffice', 'Системни библиотеки'].map(t => `<div>⟦square-check⟧ ${t}</div>`).join('')}</div>
+            ${ctx.busy ? '<p class="aa">Инсталиране на обновления…</p>' : '<button type="button" class="ac aj aun" data-tap="install">Install Updates</button>'}`}</div>`, {cls: 'um-win'})
+            + (ctx.auth ? `<div class="by"><p><strong>Нужно е удостоверяване</strong></p><p class="an">Въведете паролата си, за да инсталирате обновления. (Упражнение: въведена е вместо вас.)</p><div class="ru">••••••••</div>
+                <div class="cw"><button type="button" data-tap="auth-cancel">Отказ</button><button type="button" class="lk" data-tap="auth-ok">Удостоверяване</button></div></div>` : '');
     }
     pcLesson('pc-updates', (os) => withCtx((os === 'windows' ? [
         {screen: () => desk(os), target: 'start', say: 'Обновленията поправят пробойни в сигурността, които измамниците използват. Да проверим за такива. <strong>Щракнете Старт.</strong>'},
@@ -4150,7 +4150,7 @@
          say: 'Първо запазете всичко, върху което работите, после <strong>щракнете Рестартиране сега</strong>.'},
     ] : os === 'mac' ? [
         {screen: () => desk(os), target: 'apple-menu', say: 'Обновленията поправят пробойни в сигурността, които измамниците използват. <strong>Щракнете менюто на Apple</strong> (логото) горе вляво.'},
-        {screen: () => desk(os, {overlay: '<div class="azh"><button type="button" data-tap="about" data-fun="about">About This Mac</button><button type="button" data-tap="menu-settings">System Settings…</button><button type="button" data-tap="sleep">Sleep</button><button type="button" data-tap="restart-menu">Restart…</button><button type="button" data-tap="shutdown">Shut Down…</button></div>'}),
+        {screen: () => desk(os, {overlay: '<div class="bh"><button type="button" data-tap="about" data-fun="about">About This Mac</button><button type="button" data-tap="menu-settings">System Settings…</button><button type="button" data-tap="sleep">Sleep</button><button type="button" data-tap="restart-menu">Restart…</button><button type="button" data-tap="shutdown">Shut Down…</button></div>'}),
          target: 'menu-settings', say: '<strong>Щракнете Системни настройки…</strong>'},
         {screen: c => desk(os, {running: ['settings'], appName: 'Системни настройки', windows: settingsWin(os, c, 'general')}), target: 'software-update', say: 'Намирате се в Общи. <strong>Щракнете Обновяване на софтуера.</strong>'},
         {screen: c => desk(os, {running: ['settings'], appName: 'Системни настройки', windows: settingsWin(os, c, 'update')}), target: 'update-now', say: 'Обновление е готово. Включете зарядното, после <strong>щракнете Обнови сега</strong>.'},
@@ -4176,16 +4176,16 @@
         const tiles = [['tile-system', '⟦monitor⟧', 'Система', 'Екран, звук, информация'], ['tile-devices', '⟦printer⟧', 'Устройства', 'Bluetooth, принтери'], ['tile-network', '⟦globe⟧', 'Мрежа и интернет', 'Wi-Fi'],
                        ['tile-accounts', '⟦user⟧', 'Профили', 'Вашите сметки'], ['tile-update', '⟦refresh-cw⟧', 'Обновяване и сигурност', 'Windows Update']];
         let inner;
-        if (page === 'home') inner = `<div class="bzn">${tiles.map(([id, ic, t, s]) => `<button type="button" data-tap="${id}"><span>${ic}</span><strong>${t}</strong><small>${s}</small></button>`).join('')}</div>`;
-        else if (page === 'about') inner = `<button type="button" class="bjt" data-tap="back">← Home</button><h3>About</h3><div class="bpl"><div><span>Edition</span><b>Windows 10 Home</b></div><div><span>Version</span><b>22H2</b></div><div><span>Device name</span><b>MARGARET-LAPTOP</b></div></div>`;
-        else if (page === 'update') inner = `<button type="button" class="bjt" data-tap="back">← Home</button><h3>Windows Update</h3>
-            ${ctx.enrolled ? '<p class="ayy">⟦check⟧ Компютърът ви е записан за разширени обновления за сигурност</p><p class="atu">Обновления за сигурност до 12 октомври 2027 г.</p>' : `<div class="bvx"><strong>Поддръжката на Windows 10 приключи</strong><p>Компютърът ви не отговаря на изискванията за Windows 11. Запишете се за разширени обновления за сигурност, за да продължите да получавате обновления за сигурност.</p>
-            <button type="button" class="ato auo ars" data-tap="enroll">Запишете се сега</button></div>`}`;
-        else inner = `<h3>Разширени обновления за сигурност</h3><p class="atu">Изберете как да се запишете:</p>
-            <button type="button" class="aub" data-tap="esu-backup"><strong>Резервно копие на настройките на компютъра</strong><small>Безплатно, с акаунт в Microsoft</small></button>
-            <button type="button" class="aub" data-tap="esu-points"><strong>Използване на 1000 точки Microsoft Rewards</strong></button>
-            <button type="button" class="aub" data-tap="esu-buy"><strong>Еднократна покупка</strong><small>Платено</small></button>${ctx.busy ? '<p class="atu">Записване…</p>' : ''}`;
-        return pcWin('windows', 'Настройки', `<div class="bvy">${inner}</div>`, {cls: 'settings w10'});
+        if (page === 'home') inner = `<div class="nt">${tiles.map(([id, ic, t, s]) => `<button type="button" data-tap="${id}"><span>${ic}</span><strong>${t}</strong><small>${s}</small></button>`).join('')}</div>`;
+        else if (page === 'about') inner = `<button type="button" class="gc" data-tap="back">← Home</button><h3>About</h3><div class="kd"><div><span>Edition</span><b>Windows 10 Home</b></div><div><span>Version</span><b>22H2</b></div><div><span>Device name</span><b>MARGARET-LAPTOP</b></div></div>`;
+        else if (page === 'update') inner = `<button type="button" class="gc" data-tap="back">← Home</button><h3>Windows Update</h3>
+            ${ctx.enrolled ? '<p class="cj">⟦check⟧ Компютърът ви е записан за разширени обновления за сигурност</p><p class="aa">Обновления за сигурност до 12 октомври 2027 г.</p>' : `<div class="yp"><strong>Поддръжката на Windows 10 приключи</strong><p>Компютърът ви не отговаря на изискванията за Windows 11. Запишете се за разширени обновления за сигурност, за да продължите да получавате обновления за сигурност.</p>
+            <button type="button" class="ac ae aun" data-tap="enroll">Запишете се сега</button></div>`}`;
+        else inner = `<h3>Разширени обновления за сигурност</h3><p class="aa">Изберете как да се запишете:</p>
+            <button type="button" class="af" data-tap="esu-backup"><strong>Резервно копие на настройките на компютъра</strong><small>Безплатно, с акаунт в Microsoft</small></button>
+            <button type="button" class="af" data-tap="esu-points"><strong>Използване на 1000 точки Microsoft Rewards</strong></button>
+            <button type="button" class="af" data-tap="esu-buy"><strong>Еднократна покупка</strong><small>Платено</small></button>${ctx.busy ? '<p class="aa">Записване…</p>' : ''}`;
+        return pcWin('windows', 'Настройки', `<div class="yq">${inner}</div>`, {cls: 'settings w10'});
     }
     const w10 = (opts = {}) => desk('windows', {win10: true, ...opts});
 
@@ -4219,10 +4219,10 @@
         {screen: () => desk('mac', {running: ['browser'], appName: 'Safari'}), target: 'rc-dock-browser',
          say: 'Прозорецът изчезна, но виждате ли <strong>точката под Safari</strong> в Dock? Още работи. За да го спрете, <strong>щракнете с десния бутон върху Safari в Dock</strong> (два пръста на тъчпада).', hint: 'Щракнете с десния бутон (или с два пръста) върху иконата на Safari в Dock.',
          hints: {'app-browser': 'Обикновеното щракване го отваря пак. Щракнете с десния бутон.'}},
-        {screen: () => desk('mac', {running: ['browser'], appName: 'Safari', overlay: '<div class="bcr btw"><button type="button" data-tap="new-window">New Window</button><button type="button" data-tap="options">Options</button><button type="button" data-tap="menu-quit">Quit</button></div>'}),
+        {screen: () => desk('mac', {running: ['browser'], appName: 'Safari', overlay: '<div class="ci vn"><button type="button" data-tap="new-window">New Window</button><button type="button" data-tap="options">Options</button><button type="button" data-tap="menu-quit">Quit</button></div>'}),
          target: 'menu-quit', say: '<strong>Щракнете Изход.</strong> <em>(Клавишната комбинация е ⟦command⟧ Cmd + Q.)</em>'},
         {screen: () => desk('mac'), target: 'apple-menu', say: 'Настройките са под <strong>менюто на Apple</strong> (логото) горе вляво. <strong>Щракнете върху него.</strong>'},
-        {screen: () => desk('mac', {overlay: '<div class="azh"><button type="button" data-tap="about" data-fun="about">About This Mac</button><button type="button" data-tap="menu-settings">System Settings…</button><button type="button" data-tap="restart-menu">Restart…</button><button type="button" data-tap="shutdown">Shut Down…</button></div>'}),
+        {screen: () => desk('mac', {overlay: '<div class="bh"><button type="button" data-tap="about" data-fun="about">About This Mac</button><button type="button" data-tap="menu-settings">System Settings…</button><button type="button" data-tap="restart-menu">Restart…</button><button type="button" data-tap="shutdown">Shut Down…</button></div>'}),
          target: 'menu-settings', say: 'Изключване и Рестартиране също са тук. <strong>Щракнете Системни настройки…</strong>'},
         {screen: c => desk('mac', {running: ['settings'], appName: 'Системни настройки', windows: settingsWin('mac', c, 'general')}),
          question: {q: 'В Windows копирате с Ctrl + C. Как е на Mac?', options: [
@@ -4237,17 +4237,17 @@
          say: '<strong>Linux Mint</strong> е безплатна система, която работи много като Windows и върви добре на по-стари компютри. Приложенията ви са в <strong>Менюто</strong>, долу вляво, като бутона Старт. <strong>Щракнете Меню.</strong>'},
         {screen: () => desk('linux', {overlay: startMenu('linux', [['writer', 'open-writer'], ['update', 'open-update']])}), target: 'open-writer',
          say: 'Linux Mint идва с безплатни приложения, вече инсталирани. За писма ползвайте <strong>LibreOffice Writer</strong>, който работи като Microsoft Word. <strong>Щракнете върху него.</strong>'},
-        {screen: () => desk('linux', {running: ['writer'], pinned: ['files', 'browser', 'writer'], windows: pcWin('linux', 'Untitled 1 – LibreOffice Writer', '<div class="beg"><div class="bpg">File Edit View Insert Format <b>B</b> <i>I</i> <u>U</u></div><div class="bju">Уважаеми господине или госпожо,<span class="bhx"></span></div></div>', {max: true})}),
+        {screen: () => desk('linux', {running: ['writer'], pinned: ['files', 'browser', 'writer'], windows: pcWin('linux', 'Untitled 1 – LibreOffice Writer', '<div class="aaj"><div class="jx">File Edit View Insert Format <b>B</b> <i>I</i> <u>U</u></div><div class="gv">Уважаеми господине или госпожо,<span class="kh"></span></div></div>', {max: true})}),
          question: {q: 'Можете ли да отваряте Word документи, които хората ви пращат по имейл?', options: [
             {t: 'Да. LibreOffice отваря и запазва файлове на Word (.docx)', ok: true, why: 'Да. Когато запазвате нещо, което ще изпратите на потребител на Word, изберете формата на Word (.docx) в „Запиши като“.'},
             {t: 'Не, за това ви трябва Windows', why: 'LibreOffice отваря и запазва файлове на Word (.docx), така че можете да си разменяте документи с потребители на Word.'}]}},
-        {screen: () => desk('linux', {running: ['writer'], pinned: ['files', 'browser', 'writer'], windows: pcWin('linux', 'Untitled 1 – LibreOffice Writer', '<div class="beg"><div class="bju">Уважаеми господине или госпожо,</div></div>', {max: true})}),
+        {screen: () => desk('linux', {running: ['writer'], pinned: ['files', 'browser', 'writer'], windows: pcWin('linux', 'Untitled 1 – LibreOffice Writer', '<div class="aaj"><div class="gv">Уважаеми господине или госпожо,</div></div>', {max: true})}),
          target: 'win-close', say: 'Бутоните на прозореца са горе вдясно, точно като в Windows. <strong>Щракнете ⟦x⟧,</strong> за да затворите Writer.'},
         {screen: () => desk('linux'), target: 'start', say: 'Сега да намерим откъде се вземат още приложения. <strong>Щракнете Меню</strong> отново.'},
         {screen: () => desk('linux', {overlay: startMenu('linux', [['writer', 'open-writer'], ['update', 'open-update']])}), target: 'open-store',
          say: '<strong>Мениджърът на софтуера</strong> е безплатният магазин за приложения на Linux Mint. <strong>Щракнете върху него.</strong>'},
-        {screen: () => desk('linux', {running: ['store'], windows: pcWin('linux', 'Мениджър на софтуера', `<div class="bep"><div class="bcw">${ICON.search}<span>Търсене</span></div>
-            <div class="bqf">${['Интернет', 'Офис', 'Графика', 'Звук и видео', 'Игри', 'Достъпност'].map(t => `<span>${t}</span>`).join('')}</div><p class="atu">Хиляди безплатни приложения, проверени от Linux Mint.</p></div>`, {max: true})}),
+        {screen: () => desk('linux', {running: ['store'], windows: pcWin('linux', 'Мениджър на софтуера', `<div class="dt"><div class="bc">${ICON.search}<span>Търсене</span></div>
+            <div class="xb">${['Интернет', 'Офис', 'Графика', 'Звук и видео', 'Игри', 'Достъпност'].map(t => `<span>${t}</span>`).join('')}</div><p class="aa">Хиляди безплатни приложения, проверени от Linux Mint.</p></div>`, {max: true})}),
          question: {q: 'Трябва ли да купувате антивирусна програма за Linux Mint?', options: [
             {t: 'Не. Дръжте го обновен, вземайте приложения от Мениджъра на софтуера и сте добре защитени', ok: true, why: 'Не. Linux има малко вируси. Обновленията и вградената защитна стена вършат работа. Измамите по имейл и в сайтове важат и тук, затова бъдете бдителни.'},
             {t: 'Да, най-скъпата', why: 'Не. Дръжте го обновен и вземайте приложения от Мениджъра на софтуера. Пазете се от измами по имейл и в сайтове както обикновено.'}]}},
@@ -4256,9 +4256,9 @@
     ], {}), ['linux']);
 
     pcLesson('pc-move-files', (os) => withCtx([
-        {screen: c => desk(os, {overlay: c.usb ? `<div class="bgn">⟦usb⟧ USB флашката е свързана</div>` : '<button type="button" class="buu" data-tap="plug">Plug in USB stick</button>'}), target: 'plug', action: c => { c.usb = true; },
+        {screen: c => desk(os, {overlay: c.usb ? `<div class="et">⟦usb⟧ USB флашката е свързана</div>` : '<button type="button" class="ws" data-tap="plug">Plug in USB stick</button>'}), target: 'plug', action: c => { c.usb = true; },
          say: 'Преди да смените компютъра, копирайте файловете си на <strong>USB флашка</strong>. Пъхнете я в USB порт отстрани на компютъра. Тук <strong>щракнете Включване на USB флашка</strong>.'},
-        {screen: c => desk(os, {overlay: '<div class="bgn">⟦usb⟧ USB флашката е свързана</div>'}), target: 'app-files', say: `<strong>Отворете ${N.files[os]}.</strong>`},
+        {screen: c => desk(os, {overlay: '<div class="et">⟦usb⟧ USB флашката е свързана</div>'}), target: 'app-files', say: `<strong>Отворете ${N.files[os]}.</strong>`},
         {screen: c => filesDesk(os, c, 'home'), target: 'rc-documents', action: c => { c.menu = [['menu-open', 'Отваряне'], ['menu-copy', 'Копиране'], ['menu-rename', 'Преименуване']]; c.menuAt = 'left:30%;top:22%'; },
          say: 'Писмата ви са в <strong>Документи</strong>. <strong>Щракнете с десния бутон върху папката Документи.</strong> <em>(После направете същото със Снимки.)</em>'},
         {screen: c => filesDesk(os, c, 'home'), target: 'menu-copy', action: c => { c.menu = null; }, say: '<strong>Щракнете Копиране.</strong>'},
@@ -4276,14 +4276,14 @@
     ], {}));
 
     function chromeWin(os, ctx) {
-        const bar = ctx.synced ? '<div class="cfq">⟦star⟧ BBC Weather ⟦star⟧ NHS App ⟦star⟧ Часове на автобусите в Bridlington ⟦star⟧ Рецепти</div>' : '';
-        const profile = `<button type="button" class="bru" data-tap="profile" aria-label="Profile">${ctx.synced ? 'M' : '⟦user⟧'}</button>`;
-        const menu = ctx.menu ? '<div class="bcr" style="right:8px;top:62px"><span class="bxf">Не сте влезли</span><button type="button" data-tap="sync">Включване на синхронизирането…</button><button type="button" data-tap="guest">Отваряне на гост профил</button></div>' : '';
-        const signin = ctx.signin ? `<div class="bcx anz"><p><strong>Вход с Google</strong></p><p class="awf">margaret.smith@example.com</p><div class="biv">••••••••</div><p class="awf">(Упражнение: въведено е вместо вас.)</p>
-            <div class="bdd"><button type="button" class="bah" data-tap="next">Напред</button></div></div>` : '';
-        const confirm = ctx.confirm ? '<div class="bcx anz"><p><strong>Да включите ли синхронизирането?</strong></p><p class="awf">Отметките, паролите и историята ви ще се запазят във вашия профил в Google и ще се появят на всичките ви устройства.</p><div class="bdd"><button type="button" data-tap="cancel">Отказ</button><button type="button" class="bah" data-tap="yes-in">Да, включвам</button></div></div>' : '';
-        return pcWin(os, 'Chrome', `<div class="azm"><div class="bfz"><span class="bfn">Нов раздел</span>${profile}</div><div class="bfo">⟦search⟧ Търсете в Google или въведете URL</div>${bar}
-            <div class="bat"><div class="bfv">Chrome</div><input class="bex" data-fun-input="web" placeholder="Search" aria-label="Search"><p class="bdp"></p>${ctx.busy ? '<p class="atu">Синхронизиране на отметките ви…</p>' : ''}</div>${menu}${signin}${confirm}</div>`, {max: true});
+        const bar = ctx.synced ? '<div class="nd">⟦star⟧ BBC Weather ⟦star⟧ NHS App ⟦star⟧ Часове на автобусите в Bridlington ⟦star⟧ Рецепти</div>' : '';
+        const profile = `<button type="button" class="pz" data-tap="profile" aria-label="Profile">${ctx.synced ? 'M' : '⟦user⟧'}</button>`;
+        const menu = ctx.menu ? '<div class="ci" style="right:8px;top:62px"><span class="abf">Не сте влезли</span><button type="button" data-tap="sync">Включване на синхронизирането…</button><button type="button" data-tap="guest">Отваряне на гост профил</button></div>' : '';
+        const signin = ctx.signin ? `<div class="by asr"><p><strong>Вход с Google</strong></p><p class="an">margaret.smith@example.com</p><div class="ru">••••••••</div><p class="an">(Упражнение: въведено е вместо вас.)</p>
+            <div class="cw"><button type="button" class="lk" data-tap="next">Напред</button></div></div>` : '';
+        const confirm = ctx.confirm ? '<div class="by asr"><p><strong>Да включите ли синхронизирането?</strong></p><p class="an">Отметките, паролите и историята ви ще се запазят във вашия профил в Google и ще се появят на всичките ви устройства.</p><div class="cw"><button type="button" data-tap="cancel">Отказ</button><button type="button" class="lk" data-tap="yes-in">Да, включвам</button></div></div>' : '';
+        return pcWin(os, 'Chrome', `<div class="py"><div class="ge"><span class="fs">Нов раздел</span>${profile}</div><div class="ft">⟦search⟧ Търсете в Google или въведете URL</div>${bar}
+            <div class="bx"><div class="fa">Chrome</div><input class="df" data-fun-input="web" placeholder="Search" aria-label="Search"><p class="du"></p>${ctx.busy ? '<p class="aa">Синхронизиране на отметките ви…</p>' : ''}</div>${menu}${signin}${confirm}</div>`, {max: true});
     }
     pcLesson('pc-browser-sync', (os) => withCtx([
         {screen: () => desk(os, {pinned: ['files', 'chrome', 'store', 'settings']}), target: 'app-chrome',
@@ -4307,13 +4307,13 @@
     // ---------- Course: Staying safe on a computer ----------
     function scareware(os, ctx) {
         if (ctx.left) return desk(os, {running: ['browser'], appName: N.browser[os]});
-        const page = `<div class="byi"><strong>⚠️ ${os === 'mac' ? 'Apple' : os === 'windows' ? 'Windows' : 'Система'} Предупреждение за сигурността ⚠️</strong>
+        const page = `<div class="xl"><strong>⚠️ ${os === 'mac' ? 'Apple' : os === 'windows' ? 'Windows' : 'Система'} Предупреждение за сигурността ⚠️</strong>
             <p>Компютърът ви е ЗАРАЗЕН с 5 вируса! Банковите ви данни и снимки са в опасност.</p><p>Не изключвайте компютъра. Обадете се на поддръжката сега:</p><b>0808 157 0123</b>
-            <div class="cdm"><button type="button" data-tap="call-btn">Обади се сега</button><button type="button" data-tap="fake-close">Затвори</button></div>
+            <div class="op"><button type="button" data-tap="call-btn">Обади се сега</button><button type="button" data-tap="fake-close">Затвори</button></div>
             <small>(Тренировъчна измамна страница. Номерът не е истински.)</small></div>`;
-        const leave = ctx.leaveAsk ? '<div class="bcx"><p><strong>Да напуснете ли сайта?</strong></p><p class="awf">Направените от вас промени може да не бъдат запазени.</p><div class="bdd"><button type="button" data-tap="stay">Оставам</button><button type="button" class="bah" data-tap="leave">Напускам</button></div></div>' : '';
-        if (!ctx.exited) return `<div class="ccc">${page}<div class="blr">${keyBtn('keys-escape', 'Esc')}</div>${leave}</div>`;
-        return desk(os, {running: ['browser'], appName: N.browser[os], windows: pcWin(os, N.browser[os], `<div class="azm"><div class="bfz"><span class="bfn">Security Alert <button type="button" data-tap="tab-close" aria-label="Close tab">⟦x⟧</button></span></div><div class="bfo">⚠️ http://pc-help-alert.example.top</div>${page}</div>`, {max: true}) + leave});
+        const leave = ctx.leaveAsk ? '<div class="by"><p><strong>Да напуснете ли сайта?</strong></p><p class="an">Направените от вас промени може да не бъдат запазени.</p><div class="cw"><button type="button" data-tap="stay">Оставам</button><button type="button" class="lk" data-tap="leave">Напускам</button></div></div>' : '';
+        if (!ctx.exited) return `<div class="ut">${page}<div class="gk">${keyBtn('keys-escape', 'Esc')}</div>${leave}</div>`;
+        return desk(os, {running: ['browser'], appName: N.browser[os], windows: pcWin(os, N.browser[os], `<div class="py"><div class="ge"><span class="fs">Security Alert <button type="button" data-tap="tab-close" aria-label="Close tab">⟦x⟧</button></span></div><div class="ft">⚠️ http://pc-help-alert.example.top</div>${page}</div>`, {max: true}) + leave});
     }
     pcLesson('pc-scareware', (os) => withCtx([
         {screen: c => scareware(os, c), question: {q: 'Това изведнъж е запълнило екрана ви, докато сте разглеждали. Истинско ли е?', options: [
@@ -4334,12 +4334,12 @@
 
     function secWin(os, ctx) {
         if (os === 'windows') {
-            return pcWin(os, 'Защита на Windows', `<div class="bhm"><h3>Защита от вируси и заплахи</h3><p class="ayy">⟦check⟧ Няма текущи заплахи</p>
-                <p class="atu">Последно сканиране: ${ctx.scanned ? 'just now (0 threats found)' : '3 days ago'}</p>${ctx.busy ? '<p class="atu">Изпълнява се бързо сканиране… сканирани са 12 840 файла</p>' : (ctx.scanned ? '' : '<button type="button" class="ato auo ars" data-tap="quick-scan">Quick scan</button>')}
-                <div class="cei"><span>⟦check⟧ Защита от вируси</span><span>⟦check⟧ Защитна стена</span><span>⟦check⟧ Контрол на приложения и браузър</span></div></div>`, {cls: 'settings'});
+            return pcWin(os, 'Защита на Windows', `<div class="zy"><h3>Защита от вируси и заплахи</h3><p class="cj">⟦check⟧ Няма текущи заплахи</p>
+                <p class="aa">Последно сканиране: ${ctx.scanned ? 'just now (0 threats found)' : '3 days ago'}</p>${ctx.busy ? '<p class="aa">Изпълнява се бързо сканиране… сканирани са 12 840 файла</p>' : (ctx.scanned ? '' : '<button type="button" class="ac ae aun" data-tap="quick-scan">Quick scan</button>')}
+                <div class="qv"><span>⟦check⟧ Защита от вируси</span><span>⟦check⟧ Защитна стена</span><span>⟦check⟧ Контрол на приложения и браузър</span></div></div>`, {cls: 'settings'});
         }
-        return pcWin(os, 'Конфигурация на защитната стена', `<div class="bhm"><div class="atv avo"><span>Status</span><button type="button" class="cea" data-tap="fw-toggle" aria-label="Firewall on or off">${tog(!!ctx.fwOn)}</button></div>
-            <p class="atu">Incoming: Deny · Outgoing: Allow</p>${ctx.fwOn ? '<p class="ayy">⟦check⟧ Защитната стена е включена</p>' : ''}</div>`, {cls: 'settings'});
+        return pcWin(os, 'Конфигурация на защитната стена', `<div class="zy"><div class="ad am"><span>Status</span><button type="button" class="qj" data-tap="fw-toggle" aria-label="Firewall on or off">${tog(!!ctx.fwOn)}</button></div>
+            <p class="aa">Incoming: Deny · Outgoing: Allow</p>${ctx.fwOn ? '<p class="cj">⟦check⟧ Защитната стена е включена</p>' : ''}</div>`, {cls: 'settings'});
     }
     pcLesson('pc-security-check', (os) => withCtx((os === 'windows' ? [
         {screen: () => desk(os), target: 'start', say: 'Windows има вградена безплатна антивирусна защита, наречена <strong>Windows Security</strong>. Да проверим дали работи. <strong>Щракнете Старт.</strong>'},
@@ -4354,7 +4354,7 @@
             {t: 'Да, колкото повече, толкова по-добре', why: 'Две антивирусни програми могат да се сблъскат и да забавят системата. Windows Security стига за повечето хора.'}]}},
     ] : os === 'mac' ? [
         {screen: () => desk(os), target: 'apple-menu', say: 'Mac има вградена безплатна защита, която проверява приложенията и файловете във фонов режим. Да проверим една настройка. <strong>Щракнете менюто на Apple</strong> (логото).'},
-        {screen: () => desk(os, {overlay: '<div class="azh"><button type="button" data-tap="about" data-fun="about">About This Mac</button><button type="button" data-tap="menu-settings">System Settings…</button><button type="button" data-tap="shutdown">Shut Down…</button></div>'}),
+        {screen: () => desk(os, {overlay: '<div class="bh"><button type="button" data-tap="about" data-fun="about">About This Mac</button><button type="button" data-tap="menu-settings">System Settings…</button><button type="button" data-tap="shutdown">Shut Down…</button></div>'}),
          target: 'menu-settings', say: '<strong>Щракнете Системни настройки…</strong>'},
         {screen: c => desk(os, {running: ['settings'], appName: 'Системни настройки', windows: settingsWin(os, c, 'general')}), target: 'side-privacy', say: '<strong>Щракнете Поверителност и сигурност</strong> отляво.'},
         {screen: c => desk(os, {running: ['settings'], appName: 'Системни настройки', windows: settingsWin(os, c, 'privacy')}),
@@ -4378,13 +4378,13 @@
     ]), {}));
 
     function webmail(os, ctx) {
-        const inbox = `<div class="bio"><button type="button" class="bem bbw" data-tap="open-scam"><strong>Parcel Delivery</strong><span>Пропуснахме ви: уговорете доставка наново днес</span></button>
-            <div class="bem"><strong>Sarah</strong><span>Снимки от неделя</span></div><div class="bem"><strong>Bridlington Walkers</strong><span>Разходката в събота</span></div></div>`;
-        const mail = `<div class="bip"><p><strong>Parcel Delivery</strong> &lt;support@parcel-redelivery.example.top&gt;</p><p>Опитахме се да доставим пратката ви днес, но нямаше никого вкъщи. Необходима е такса от £1.45, за да се уговори нова доставка.</p>
-            <a class="bwe" data-hover="hover-link" data-tap="click-link" role="button" tabindex="0">Нова доставка</a>
-            ${ctx.hovered ? '<p class="btm">http://parcel-redelivery.example.top/pay-fee</p>' : ''}
-            <div class="cdt"><button type="button" data-tap="report">⟦flag⟧ Докладване на фишинг</button><button type="button" data-tap="reply">Отговор</button></div></div>`;
-        return desk(os, {running: ['browser'], appName: N.browser[os], windows: pcWin(os, 'Поща', `<div class="bjg">${ctx.opened && !ctx.reported ? mail : inbox}${ctx.reported ? '<p class="ayy">⟦check⟧ Докладвано и преместено в Спам</p>' : ''}</div>`, {max: true})});
+        const inbox = `<div class="ml"><button type="button" class="fi dj" data-tap="open-scam"><strong>Parcel Delivery</strong><span>Пропуснахме ви: уговорете доставка наново днес</span></button>
+            <div class="fi"><strong>Sarah</strong><span>Снимки от неделя</span></div><div class="fi"><strong>Bridlington Walkers</strong><span>Разходката в събота</span></div></div>`;
+        const mail = `<div class="mm"><p><strong>Parcel Delivery</strong> &lt;support@parcel-redelivery.example.top&gt;</p><p>Опитахме се да доставим пратката ви днес, но нямаше никого вкъщи. Необходима е такса от £1.45, за да се уговори нова доставка.</p>
+            <a class="yw" data-hover="hover-link" data-tap="click-link" role="button" tabindex="0">Нова доставка</a>
+            ${ctx.hovered ? '<p class="tn">http://parcel-redelivery.example.top/pay-fee</p>' : ''}
+            <div class="oy"><button type="button" data-tap="report">⟦flag⟧ Докладване на фишинг</button><button type="button" data-tap="reply">Отговор</button></div></div>`;
+        return desk(os, {running: ['browser'], appName: N.browser[os], windows: pcWin(os, 'Поща', `<div class="abp">${ctx.opened && !ctx.reported ? mail : inbox}${ctx.reported ? '<p class="cj">⟦check⟧ Докладвано и преместено в Спам</p>' : ''}</div>`, {max: true})});
     }
     pcLesson('pc-email-links', (os) => withCtx([
         {screen: c => webmail(os, c), target: 'open-scam', action: c => { c.opened = true; }, say: 'Ето имейла ви, в браузъра. <strong>Отворете имейла от Parcel Delivery.</strong>'},
@@ -4412,19 +4412,19 @@
 
     const phToast = (screen, text, ms = 2600) => {
         const t = document.createElement('div');
-        t.className = 'buj'; t.textContent = text;
+        t.className = 'wd'; t.textContent = text;
         screen.appendChild(t); setTimeout(() => t.remove(), ms);
     };
 
     // A full-screen practice app on top of whatever the lesson is showing.
     function phOpen(screen, p, title, inner, opts = {}) {
         const st = phState(screen);
-        screen.querySelectorAll('.bbl').forEach(x => x.remove());
+        screen.querySelectorAll('.ib').forEach(x => x.remove());
         const f = document.createElement('div');
-        f.className = `bbl ph-${p}${st.dark ? ' bkq' : ''}${opts.cls ? ' ' + opts.cls : ''}` + (calm() ? '' : ' bso');
+        f.className = `ib ph-${p}${st.dark ? ' ps' : ''}${opts.cls ? ' ' + opts.cls : ''}` + (calm() ? '' : ' sl');
         f.style.setProperty('--ts', 1 + st.text * 0.12);
-        f.innerHTML = `${statusBar(p)}${title !== null ? `<div class="cbv"><button type="button" data-fun="ph-close" aria-label="Back">${p === 'ios' ? '‹' : '←'}</button><strong>${title}</strong>${opts.right || ''}</div>` : ''}
-            <div class="cfa">${inner}</div><button type="button" class="bhz bun" data-fun="ph-close" aria-label="Home"></button>`;
+        f.innerHTML = `${statusBar(p)}${title !== null ? `<div class="rp"><button type="button" data-fun="ph-close" aria-label="Back">${p === 'ios' ? '‹' : '←'}</button><strong>${title}</strong>${opts.right || ''}</div>` : ''}
+            <div class="ud">${inner}</div><button type="button" class="ck wi" data-fun="ph-close" aria-label="Home"></button>`;
         screen.appendChild(f);
         phDecorate(screen, p);
         return f;
@@ -4445,12 +4445,12 @@
     };
     function phDialer(screen, p, typed = '') {
         const keys = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '*', '0', '#'];
-        const f = phOpen(screen, p, 'Телефон', `<div class="bxq"><div class="bvl">${esc(typed) || '<span class="bwj">Въведете номер</span>'}</div>
-            <div class="ccf">${keys.map(k => `<button type="button" data-fun="ph-key" data-k="${k}">${k}</button>`).join('')}</div>
-            <div class="bvm"><span></span><button type="button" class="cez" data-fun="ph-call" aria-label="Call">${UI.phone}</button><button type="button" class="bvk" data-fun="ph-del" aria-label="Delete">⟦delete⟧</button></div>
-            <p class="bjv"></p></div>`, {cls: 'dial'});
+        const f = phOpen(screen, p, 'Телефон', `<div class="aca"><div class="yd">${esc(typed) || '<span class="zv">Въведете номер</span>'}</div>
+            <div class="uw">${keys.map(k => `<button type="button" data-fun="ph-key" data-k="${k}">${k}</button>`).join('')}</div>
+            <div class="ye"><span></span><button type="button" class="uc" data-fun="ph-call" aria-label="Call">${UI.phone}</button><button type="button" class="yc" data-fun="ph-del" aria-label="Delete">⟦delete⟧</button></div>
+            <p class="gw"></p></div>`, {cls: 'dial'});
         f.dataset.typed = typed;
-        if (DIAL_EGGS[typed] && typed.startsWith('*')) f.querySelector('.bjv').textContent = DIAL_EGGS[typed];
+        if (DIAL_EGGS[typed] && typed.startsWith('*')) f.querySelector('.gw').textContent = DIAL_EGGS[typed];
     }
 
     // ---------- Messages ----------
@@ -4464,17 +4464,17 @@
     function phMessages(screen, p, open = -1) {
         const st = phState(screen);
         if (open < 0) {
-            phOpen(screen, p, 'Съобщения', `<div class="bjd">${SMS_THREADS.map(([n, c, msgs], k) => `<button type="button" class="bzy" data-fun="ph-thread" data-n="${k}">${avatar(n[0], c)}<span><strong>${n}</strong><small>${esc(msgs[0][1]).slice(0, 48)}…</small></span></button>`).join('')}</div>`);
+            phOpen(screen, p, 'Съобщения', `<div class="aah">${SMS_THREADS.map(([n, c, msgs], k) => `<button type="button" class="sc" data-fun="ph-thread" data-n="${k}">${avatar(n[0], c)}<span><strong>${n}</strong><small>${esc(msgs[0][1]).slice(0, 48)}…</small></span></button>`).join('')}</div>`);
             return;
         }
         const [name, , msgs] = SMS_THREADS[open];
         const mine = st.sms.filter(m => m.t === open);
-        const bubbles = msgs.map(([who, t]) => who === 'note' ? `<p class="bdn">${esc(t)}</p>` : `<div class="awc ${who === 'me' ? 'me bav' : 'them'}"><span>${esc(t)}</span></div>`).join('')
-            + mine.map(m => `<div class="awc ${m.me ? 'me bav' : 'them'}"><span>${esc(m.text)}</span></div>`).join('');
-        const f = phOpen(screen, p, name, `<div class="bpr"><div class="ayu">${bubbles}</div>
-            <div class="azk"><label class="bfs"><input class="beo" placeholder="Text message" aria-label="Text message"></label><button type="button" class="ayx" data-fun="ph-send" data-n="${open}" aria-label="Send">${UI.send}</button></div></div>`);
-        const th = f.querySelector('.ayu'); th.scrollTop = th.scrollHeight;
-        f.querySelector('.beo').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); f.querySelector('[data-fun="ph-send"]').click(); } });
+        const bubbles = msgs.map(([who, t]) => who === 'note' ? `<p class="dc">${esc(t)}</p>` : `<div class="al ${who === 'me' ? 'me gz' : 'them'}"><span>${esc(t)}</span></div>`).join('')
+            + mine.map(m => `<div class="al ${m.me ? 'me gz' : 'them'}"><span>${esc(m.text)}</span></div>`).join('');
+        const f = phOpen(screen, p, name, `<div class="abq"><div class="ar">${bubbles}</div>
+            <div class="bl"><label class="dp"><input class="jj" placeholder="Text message" aria-label="Text message"></label><button type="button" class="bg" data-fun="ph-send" data-n="${open}" aria-label="Send">${UI.send}</button></div></div>`);
+        const th = f.querySelector('.ar'); th.scrollTop = th.scrollHeight;
+        f.querySelector('.jj').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); f.querySelector('[data-fun="ph-send"]').click(); } });
     }
 
     // ---------- Camera and Photos ----------
@@ -4482,34 +4482,34 @@
         ['🎂', 'linear-gradient(#fce7f3, #fbcfe8)'], ['🏰', 'linear-gradient(#93c5fd 0 60%, #a3a3a3 60%)'], ['🐦🍟', 'linear-gradient(#7dd3fc 0 55%, #fde68a 55%)']];
     function phCamera(screen, p) {
         const st = phState(screen);
-        phOpen(screen, p, null, `<div class="bqw${st.selfie ? ' bwl' : ''}"><div class="cey">${st.selfie ? '<span class="bul">🙂</span>' : '<span class="bvj">☀️</span><span class="byv"></span>'}<span class="bum"></span></div>
-            <div class="cef"><span>VIDEO</span><b>PHOTO</b><span>PORTRAIT</span></div>
-            <div class="bvi"><button type="button" class="bpb" data-fun="ph-photos-open" aria-label="Photos">${st.photos.length ? (st.photos[st.photos.length - 1] ? '🙂' : '🌅') : ''}</button>
-            <button type="button" class="bjm" data-fun="ph-shutter" aria-label="Take photo"></button><button type="button" class="cex" data-fun="ph-flip" aria-label="Flip camera">${UI.flip}</button></div></div>`, {cls: 'cam'});
+        phOpen(screen, p, null, `<div class="abt${st.selfie ? ' zz' : ''}"><div class="ub">${st.selfie ? '<span class="wg">🙂</span>' : '<span class="yb">☀️</span><span class="zg"></span>'}<span class="wh"></span></div>
+            <div class="qq"><span>VIDEO</span><b>PHOTO</b><span>PORTRAIT</span></div>
+            <div class="ya"><button type="button" class="ip" data-fun="ph-photos-open" aria-label="Photos">${st.photos.length ? (st.photos[st.photos.length - 1] ? '🙂' : '🌅') : ''}</button>
+            <button type="button" class="dw" data-fun="ph-shutter" aria-label="Take photo"></button><button type="button" class="ua" data-fun="ph-flip" aria-label="Flip camera">${UI.flip}</button></div></div>`, {cls: 'cam'});
     }
     function phPhotos(screen, p, view = -1) {
         const st = phState(screen);
         const all = PH_PICS.concat(st.photos.map(s => [s ? '🙂' : '🌅', s ? 'linear-gradient(#fde68a, #fca5a5)' : 'linear-gradient(#7dd3fc 0 45%, #0ea5e9 45% 62%, #fde68a 62%)']));
         if (view >= 0) {
             const [ic, bg] = all[view];
-            phOpen(screen, p, view === 5 ? 'Чайката удря отново' : 'Снимка', `<div class="bvn" style="background:${bg}"><span>${ic}</span></div>${view === 5 ? '<p class="bdn">Заловена на местопрестъплението на крайбрежната улица в Bridlington. Чипсът не е възстановен.</p>' : ''}`);
+            phOpen(screen, p, view === 5 ? 'Чайката удря отново' : 'Снимка', `<div class="yf" style="background:${bg}"><span>${ic}</span></div>${view === 5 ? '<p class="dc">Заловена на местопрестъплението на крайбрежната улица в Bridlington. Чипсът не е възстановен.</p>' : ''}`);
             return;
         }
-        phOpen(screen, p, 'Снимки', `<div class="cfb">${all.map(([ic, bg], k) => `<button type="button" data-fun="ph-photo" data-n="${k}" style="background:${bg}" aria-label="Photo ${k + 1}"><span>${ic}</span></button>`).join('')}</div>`);
+        phOpen(screen, p, 'Снимки', `<div class="ue">${all.map(([ic, bg], k) => `<button type="button" data-fun="ph-photo" data-n="${k}" style="background:${bg}" aria-label="Photo ${k + 1}"><span>${ic}</span></button>`).join('')}</div>`);
     }
 
     // ---------- Clock (live), Weather, Maps ----------
     function phClock(screen, p) {
-        const f = phOpen(screen, p, 'Часовник', `<div class="bxs"><div class="bij"></div><div class="bph"></div>
-            <div class="cck"><span class="bjr">00:00.0</span><button type="button" data-fun="ph-sw">Start</button><button type="button" data-fun="ph-sw-reset">Reset</button></div>
-            <div class="ceg"><div><span>London</span><b data-tz="Europe/London"></b></div><div><span>New York</span><b data-tz="America/New_York"></b></div><div><span>Sydney</span><b data-tz="Australia/Sydney"></b></div><div><span>Narnia</span><b>Always winter</b></div></div></div>`);
+        const f = phOpen(screen, p, 'Часовник', `<div class="acc"><div class="mg"></div><div class="jy"></div>
+            <div class="xk"><span class="ga">00:00.0</span><button type="button" data-fun="ph-sw">Start</button><button type="button" data-fun="ph-sw-reset">Reset</button></div>
+            <div class="qs"><div><span>London</span><b data-tz="Europe/London"></b></div><div><span>New York</span><b data-tz="America/New_York"></b></div><div><span>Sydney</span><b data-tz="Australia/Sydney"></b></div><div><span>Narnia</span><b>Always winter</b></div></div></div>`);
         const tick = () => {
             if (!f.isConnected) return;
             const d = today();
-            f.querySelector('.bij').textContent = d.toLocaleTimeString('en-GB');
-            f.querySelector('.bph').textContent = d.toLocaleDateString('en-GB', {weekday: 'long', day: 'numeric', month: 'long'});
+            f.querySelector('.mg').textContent = d.toLocaleTimeString('en-GB');
+            f.querySelector('.jy').textContent = d.toLocaleDateString('en-GB', {weekday: 'long', day: 'numeric', month: 'long'});
             f.querySelectorAll('[data-tz]').forEach(b => { b.textContent = d.toLocaleTimeString('en-GB', {hour: '2-digit', minute: '2-digit', timeZone: b.dataset.tz}); });
-            if (f._sw && f._sw.run) { const ms = Date.now() - f._sw.t0 + f._sw.acc; f.querySelector('.bjr').textContent = `${String(Math.floor(ms / 60000)).padStart(2, '0')}:${String(Math.floor(ms / 1000) % 60).padStart(2, '0')}.${Math.floor(ms / 100) % 10}`; }
+            if (f._sw && f._sw.run) { const ms = Date.now() - f._sw.t0 + f._sw.acc; f.querySelector('.ga').textContent = `${String(Math.floor(ms / 60000)).padStart(2, '0')}:${String(Math.floor(ms / 1000) % 60).padStart(2, '0')}.${Math.floor(ms / 100) % 10}`; }
             requestAnimationFrame(tick);
         };
         f._sw = {run: false, t0: 0, acc: 0};
@@ -4517,19 +4517,19 @@
     }
     function phWeather(screen, p) {
         const d = today(), winter = d.getMonth() === 11 || d.getMonth() < 2;
-        phOpen(screen, p, 'Времето', `<div class="bqx${winter ? ' bwq' : ''}"><p class="btb">Bridlington</p><button type="button" class="ccg" data-fun="ph-sun" aria-label="Today's weather">${winter ? '⟦snowflake⟧' : '⟦cloud-sun⟧'}</button>
-            <p class="buo">${winter ? '4°' : '13°'}</p><p>${winter ? 'Студено, със снежен вятър' : 'Слънчеви интервали, ветровито'}</p>
-            <div class="bhb">${[['Пет', '⟦cloud-rain⟧', '11°'], ['Съб', '⟦wind⟧', '10°'], ['Нед', '⟦sun⟧', '14°'], ['Пон', '⟦cloud-sun⟧', '12°']].map(([a, ic, t]) => `<div><b>${a}</b><span>${ic}</span>${t}</div>`).join('')}</div>
-            <p class="bdn">Предупреждение за чайки: <strong>високо</strong>. Пазете чипса си.</p></div>`);
+        phOpen(screen, p, 'Времето', `<div class="abu${winter ? ' aae' : ''}"><p class="ta">Bridlington</p><button type="button" class="ux" data-fun="ph-sun" aria-label="Today's weather">${winter ? '⟦snowflake⟧' : '⟦cloud-sun⟧'}</button>
+            <p class="wj">${winter ? '4°' : '13°'}</p><p>${winter ? 'Студено, със снежен вятър' : 'Слънчеви интервали, ветровито'}</p>
+            <div class="abb">${[['Пет', '⟦cloud-rain⟧', '11°'], ['Съб', '⟦wind⟧', '10°'], ['Нед', '⟦sun⟧', '14°'], ['Пон', '⟦cloud-sun⟧', '12°']].map(([a, ic, t]) => `<div><b>${a}</b><span>${ic}</span>${t}</div>`).join('')}</div>
+            <p class="dc">Предупреждение за чайки: <strong>високо</strong>. Пазете чипса си.</p></div>`);
     }
     const MAP_EGGS = {narnia: 'През гардероба, после продължете покрай уличната лампа.', home: 'Няма като у дома. 🏠', 'луната': '384 400 километра. Трафикът е слаб.',
         chips: 'Най-близката рибарница: навсякъде по крайбрежната улица на Bridlington. 🍟', 'north pole': 'Работилницата на Дядо Коледа. Затворена до декември. 🎅', bridlington: 'Bridlington, East Riding of Yorkshire. Прекрасно място!',
         'flamborough': 'Flamborough Head: фар, скали и тъпанари. 🐦'};
     function phMaps(screen, p, note = '') {
-        const f = phOpen(screen, p, null, `<div class="bfu bpp"><div class="bfp"><span class="bce"></span>${note ? '<span class="bdy"></span>' : ''}</div>
-            <div class="bds"><label class="bht">${ICON.search}<input class="bkf" placeholder="Search Maps" aria-label="Search Maps"></label></div>
-            ${note ? `<div class="bbc"><strong>${esc(note)}</strong></div>` : ''}</div>`, {cls: 'mapsf'});
-        const inp = f.querySelector('.bkf');
+        const f = phOpen(screen, p, null, `<div class="dz zl"><div class="fu"><span class="ee"></span>${note ? '<span class="if"></span>' : ''}</div>
+            <div class="eg"><label class="eo">${ICON.search}<input class="ku" placeholder="Search Maps" aria-label="Search Maps"></label></div>
+            ${note ? `<div class="cb"><strong>${esc(note)}</strong></div>` : ''}</div>`, {cls: 'mapsf'});
+        const inp = f.querySelector('.ku');
         inp.addEventListener('keydown', e => {
             if (e.key !== 'Enter') return;
             const q = inp.value.trim().toLowerCase();
@@ -4540,36 +4540,36 @@
     // ---------- Settings (with the developer-mode easter egg) ----------
     function phSettings(screen, p) {
         const st = phState(screen);
-        const row = (id, label, on) => `<div class="aym"><span>${label}</span><button type="button" class="bib" data-fun="ph-toggle" data-k="${id}" aria-label="${label}">${tog(on)}</button></div>`;
-        phOpen(screen, p, 'Настройки', `<div class="bhl">
-            <div class="bfj">${row('airplane', p === 'ios' ? 'Самолетен режим' : 'Самолетен режим', st.airplane)}${row('wifi', 'Wi-Fi', st.wifi)}${row('bt', 'Bluetooth', st.bt)}</div>
-            <div class="bfj">${row('dark', 'Тъмен режим', st.dark)}${row('dnd', 'Не безпокойте', st.dnd)}
-                <div class="aym"><span>Text size</span><span class="cbw"><button type="button" data-fun="ph-text" data-d="-1" aria-label="Smaller">A</button><button type="button" data-fun="ph-text" data-d="1" class="bcv" aria-label="Bigger">A</button></span></div></div>
-            <div class="bfj"><button type="button" class="aym" data-fun="ph-wall"><span>Wallpaper</span><span class="bdo">›</span></button>
-                <button type="button" class="aym" data-fun="ph-about"><span>${p === 'ios' ? 'Информация' : 'Информация за телефона'}</span><span class="bdo">›</span></button></div></div>`);
+        const row = (id, label, on) => `<div class="ba"><span>${label}</span><button type="button" class="ez" data-fun="ph-toggle" data-k="${id}" aria-label="${label}">${tog(on)}</button></div>`;
+        phOpen(screen, p, 'Настройки', `<div class="zw">
+            <div class="di">${row('airplane', p === 'ios' ? 'Самолетен режим' : 'Самолетен режим', st.airplane)}${row('wifi', 'Wi-Fi', st.wifi)}${row('bt', 'Bluetooth', st.bt)}</div>
+            <div class="di">${row('dark', 'Тъмен режим', st.dark)}${row('dnd', 'Не безпокойте', st.dnd)}
+                <div class="ba"><span>Text size</span><span class="rq"><button type="button" data-fun="ph-text" data-d="-1" aria-label="Smaller">A</button><button type="button" data-fun="ph-text" data-d="1" class="kf" aria-label="Bigger">A</button></span></div></div>
+            <div class="di"><button type="button" class="ba" data-fun="ph-wall"><span>Wallpaper</span><span class="dd">›</span></button>
+                <button type="button" class="ba" data-fun="ph-about"><span>${p === 'ios' ? 'Информация' : 'Информация за телефона'}</span><span class="dd">›</span></button></div></div>`);
     }
     function phAbout(screen, p) {
-        phOpen(screen, p, p === 'ios' ? 'Информация' : 'Информация за телефона', `<div class="bhl"><div class="bfj">
-            <div class="aym"><span>Име</span><b>Телефонът на Margaret</b></div>
-            <div class="aym"><span>Модел</span><b>${p === 'ios' ? 'iPhone Practice' : 'Practice Pixel'}</b></div>
-            <button type="button" class="aym" data-fun="ph-osver"><span>${p === 'ios' ? 'Версия на iOS' : 'Версия на Android'}</span><b>${p === 'ios' ? '27 (practice)' : '17 (practice)'}</b></button>
-            <div class="aym"><span>Хранилище</span><b>Предостатъчно за снимки на внуците</b></div>
-            ${p === 'android' ? '<button type="button" class="aym" data-fun="ph-build"><span>Build number</span><b>PRACTICE.2026.10</b></button>' : '<div class="aym"><span>Сериен номер</span><b>P4R7-ACT1CE</b></div>'}
-            </div><p class="bdn bki"></p></div>`);
+        phOpen(screen, p, p === 'ios' ? 'Информация' : 'Информация за телефона', `<div class="zw"><div class="di">
+            <div class="ba"><span>Име</span><b>Телефонът на Margaret</b></div>
+            <div class="ba"><span>Модел</span><b>${p === 'ios' ? 'iPhone Practice' : 'Practice Pixel'}</b></div>
+            <button type="button" class="ba" data-fun="ph-osver"><span>${p === 'ios' ? 'Версия на iOS' : 'Версия на Android'}</span><b>${p === 'ios' ? '27 (practice)' : '17 (practice)'}</b></button>
+            <div class="ba"><span>Хранилище</span><b>Предостатъчно за снимки на внуците</b></div>
+            ${p === 'android' ? '<button type="button" class="ba" data-fun="ph-build"><span>Build number</span><b>PRACTICE.2026.10</b></button>' : '<div class="ba"><span>Сериен номер</span><b>P4R7-ACT1CE</b></div>'}
+            </div><p class="dc mt"></p></div>`);
     }
 
     // ---------- Store with Snake ----------
     function phStore(screen, p) {
         const st = phState(screen);
         const apps = [['snake', '⟦gamepad-2⟧', 'Snake \'97', 'Класическата игра от старите мобилни телефони.'], ['torch', '⟦flashlight⟧', 'Super Bright Torch FREE', 'Съдържа реклами · Покупки в приложението'], ['knit', '⟦scissors⟧', 'Knitting Patterns', 'Очаквайте скоро в този тренировъчен магазин.']];
-        phOpen(screen, p, p === 'ios' ? 'App Store' : 'Play Магазин', `<div class="bep">${apps.map(([id, ic, n, d]) => `<div class="bcd"><span class="boo">${ic}</span><div class="bbu"><strong>${n}</strong><span>${d}</span></div>
-            <button type="button" class="bar" data-fun="ph-get" data-app="${id}">${st.installed.includes(id) ? 'Отваряне' : (p === 'ios' ? 'Вземи' : 'Инсталирай')}</button></div>`).join('')}<p class="bdn bkv"></p></div>`);
+        phOpen(screen, p, p === 'ios' ? 'App Store' : 'Play Магазин', `<div class="dt">${apps.map(([id, ic, n, d]) => `<div class="dm"><span class="hg">${ic}</span><div class="co"><strong>${n}</strong><span>${d}</span></div>
+            <button type="button" class="cp" data-fun="ph-get" data-app="${id}">${st.installed.includes(id) ? 'Отваряне' : (p === 'ios' ? 'Вземи' : 'Инсталирай')}</button></div>`).join('')}<p class="dc fm"></p></div>`);
     }
     function phSnake(screen, p) {
         const st = phState(screen);
-        const f = phOpen(screen, p, 'Snake \'97', `<div class="bxt"><div class="bvt"><span>Резултат: <b class="bke">0</b></span><span>Рекорд: <b>${st.snakeBest}</b></span></div>
-            <canvas width="240" height="240" class="bww" aria-label="Snake game"></canvas><p class="bjw">Докоснете посока (или ползвайте стрелките), за да започнете</p>
-            <div class="bfq"><button type="button" data-dir="0,-1" aria-label="Up">▲</button><button type="button" data-dir="-1,0" aria-label="Left">◀</button><button type="button" data-dir="1,0" aria-label="Right">▶</button><button type="button" data-dir="0,1" aria-label="Down">▼</button></div></div>`, {cls: 'snakef'});
+        const f = phOpen(screen, p, 'Snake \'97', `<div class="acd"><div class="yl"><span>Резултат: <b class="jl">0</b></span><span>Рекорд: <b>${st.snakeBest}</b></span></div>
+            <canvas width="240" height="240" class="aas" aria-label="Snake game"></canvas><p class="gx">Докоснете посока (или ползвайте стрелките), за да започнете</p>
+            <div class="ii"><button type="button" data-dir="0,-1" aria-label="Up">▲</button><button type="button" data-dir="-1,0" aria-label="Left">◀</button><button type="button" data-dir="1,0" aria-label="Right">▶</button><button type="button" data-dir="0,1" aria-label="Down">▼</button></div></div>`, {cls: 'snakef'});
         const c = f.querySelector('canvas'), g = c.getContext('2d'), N = 12, S = 20;
         let snake, dir, food, timer = 0, score, alive = false;
         const place = () => { do { food = [Math.floor(Math.random() * N), Math.floor(Math.random() * N)]; } while (snake.some(s => s[0] === food[0] && s[1] === food[1])); };
@@ -4584,17 +4584,17 @@
             const h = [(snake[0][0] + dir[0] + N) % N, (snake[0][1] + dir[1] + N) % N];
             if (snake.some(s => s[0] === h[0] && s[1] === h[1])) {
                 alive = false; clearInterval(timer); st.snakeBest = Math.max(st.snakeBest, score);
-                f.querySelector('.bjw').textContent = `Край на играта! Резултат ${score}. Докоснете посока, за да играете пак.`; return;
+                f.querySelector('.gx').textContent = `Край на играта! Резултат ${score}. Докоснете посока, за да играете пак.`; return;
             }
             snake.unshift(h);
-            if (h[0] === food[0] && h[1] === food[1]) { score++; f.querySelector('.bke').textContent = score; place(); } else snake.pop();
+            if (h[0] === food[0] && h[1] === food[1]) { score++; f.querySelector('.jl').textContent = score; place(); } else snake.pop();
             draw();
         };
         const turn = d => {
-            if (!alive) { reset(); alive = true; f.querySelector('.bjw').textContent = ''; clearInterval(timer); timer = setInterval(step, 170); }
+            if (!alive) { reset(); alive = true; f.querySelector('.gx').textContent = ''; clearInterval(timer); timer = setInterval(step, 170); }
             if (d[0] !== -dir[0] || d[1] !== -dir[1]) dir = d;
         };
-        f.querySelectorAll('.bfq button').forEach(b => b.addEventListener('click', e => { e.stopPropagation(); turn(b.dataset.dir.split(',').map(Number)); }));
+        f.querySelectorAll('.ii button').forEach(b => b.addEventListener('click', e => { e.stopPropagation(); turn(b.dataset.dir.split(',').map(Number)); }));
         const keys = {arrowup: [0, -1], arrowdown: [0, 1], arrowleft: [-1, 0], arrowright: [1, 0]};
         const key = e => { if (!f.isConnected) return document.removeEventListener('keydown', key); const d = keys[e.key.toLowerCase()]; if (d) { e.preventDefault(); turn(d); } };
         document.addEventListener('keydown', key);
@@ -4607,12 +4607,12 @@
     // ---------- Control centre / quick settings (tap the status bar) ----------
     function phControl(screen, p) {
         const st = phState(screen);
-        const old = screen.querySelector('.bcm');
+        const old = screen.querySelector('.gg');
         if (old) { old.remove(); return; }
-        const t = (k, ic, label, on) => `<button type="button" class="ccj${on ? ' on' : ''}" data-fun="ph-cc" data-k="${k}"><span>${ic}</span>${label}</button>`;
-        screen.insertAdjacentHTML('beforeend', `<div class="bcm ph-${p}">${statusBar(p)}<div class="bta">${t('airplane', '⟦plane⟧', 'Самолетен режим', st.airplane)}${t('wifi', '⟦wifi⟧', 'Wi-Fi', st.wifi)}${t('bt', '⟦bluetooth⟧', 'Bluetooth', st.bt)}${t('dnd', '⟦moon⟧', 'Не безпокойте', st.dnd)}${t('torch', '⟦flashlight⟧', 'Фенерче', st.torch)}${t('dark', '⟦sun-moon⟧', 'Тъмен режим', st.dark)}</div>
-            <label class="cdl">⟦sun⟧<input type="range" min="30" max="100" value="${st.bright}" data-fun-range="bright" aria-label="Brightness"></label>
-            <button type="button" class="bjo" data-fun="ph-cc-close">${p === 'ios' ? 'Плъзнете нагоре, за да затворите' : 'Затвори'}</button></div>`);
+        const t = (k, ic, label, on) => `<button type="button" class="xj${on ? ' on' : ''}" data-fun="ph-cc" data-k="${k}"><span>${ic}</span>${label}</button>`;
+        screen.insertAdjacentHTML('beforeend', `<div class="gg ph-${p}">${statusBar(p)}<div class="sz">${t('airplane', '⟦plane⟧', 'Самолетен режим', st.airplane)}${t('wifi', '⟦wifi⟧', 'Wi-Fi', st.wifi)}${t('bt', '⟦bluetooth⟧', 'Bluetooth', st.bt)}${t('dnd', '⟦moon⟧', 'Не безпокойте', st.dnd)}${t('torch', '⟦flashlight⟧', 'Фенерче', st.torch)}${t('dark', '⟦sun-moon⟧', 'Тъмен режим', st.dark)}</div>
+            <label class="oo">⟦sun⟧<input type="range" min="30" max="100" value="${st.bright}" data-fun-range="bright" aria-label="Brightness"></label>
+            <button type="button" class="fv" data-fun="ph-cc-close">${p === 'ios' ? 'Плъзнете нагоре, за да затворите' : 'Затвори'}</button></div>`);
         screen.querySelector('[data-fun-range="bright"]').addEventListener('input', e => { st.bright = +e.target.value; phDecorate(screen, p); });
         phDecorate(screen, p);
     }
@@ -4620,18 +4620,18 @@
     // After every redraw: wallpaper, dimming, torch, airplane, seasons.
     function phDecorate(screen, p) {
         const st = phState(screen);
-        screen.querySelectorAll('.bby').forEach(h => { if (st.wall >= 0) h.style.background = PH_WALLS[st.wall]; });
+        screen.querySelectorAll('.ct').forEach(h => { if (st.wall >= 0) h.style.background = PH_WALLS[st.wall]; });
         screen.style.setProperty('--dim', String((100 - st.bright) / 100 * 0.7));
-        screen.classList.toggle('bsx', st.bright < 100);
-        screen.classList.toggle('buk', !!st.torch);
-        screen.querySelectorAll('.bff').forEach(r => { if (st.airplane && !r.querySelector('.bjs')) r.insertAdjacentHTML('afterbegin', '<span class="bjs">⟦plane⟧</span>'); if (!st.airplane) r.querySelectorAll('.bjs').forEach(x => x.remove()); });
-        const home = screen.querySelector('.bby');
+        screen.classList.toggle('sv', st.bright < 100);
+        screen.classList.toggle('we', !!st.torch);
+        screen.querySelectorAll('.cg').forEach(r => { if (st.airplane && !r.querySelector('.gb')) r.insertAdjacentHTML('afterbegin', '<span class="gb">⟦plane⟧</span>'); if (!st.airplane) r.querySelectorAll('.gb').forEach(x => x.remove()); });
+        const home = screen.querySelector('.ct');
         const d = today(), mo = d.getMonth() + 1, day = d.getDate();
-        if (home && !calm() && !home.querySelector('.ayp')) {
+        if (home && !calm() && !home.querySelector('.bm')) {
             let season = '';
-            if (mo === 12 || (mo === 1 && day <= 6)) season = `<div class="ayp bja" aria-hidden="true">${Array.from({length: 14}, (_, k) => `<i style="left:${(k * 37) % 100}%;animation-duration:${6 + (k % 5)}s;animation-delay:-${(k * 1.3) % 7}s;font-size:${8 + (k % 4) * 3}px">❄</i>`).join('')}</div>`;
-            if (mo === 10 && day >= 24) season = '<div class="ayp bno" aria-hidden="true"><span class="bik">🎃</span><span class="bjb">🦇</span></div>';
-            if (mo === 2 && day === 14) season = `<div class="ayp bit" aria-hidden="true">${Array.from({length: 8}, (_, k) => `<i style="left:${k * 12 + 3}%;animation-delay:-${k * 0.9}s">💕</i>`).join('')}</div>`;
+            if (mo === 12 || (mo === 1 && day <= 6)) season = `<div class="bm xh" aria-hidden="true">${Array.from({length: 14}, (_, k) => `<i style="left:${(k * 37) % 100}%;animation-duration:${6 + (k % 5)}s;animation-delay:-${(k * 1.3) % 7}s;font-size:${8 + (k % 4) * 3}px">❄</i>`).join('')}</div>`;
+            if (mo === 10 && day >= 24) season = '<div class="bm hv" aria-hidden="true"><span class="mh">🎃</span><span class="aaf">🦇</span></div>';
+            if (mo === 2 && day === 14) season = `<div class="bm oh" aria-hidden="true">${Array.from({length: 8}, (_, k) => `<i style="left:${k * 12 + 3}%;animation-delay:-${k * 0.9}s">💕</i>`).join('')}</div>`;
             if (season) home.insertAdjacentHTML('afterbegin', season);
         }
     }
@@ -4640,14 +4640,14 @@
     function phAttach(screen, getP) {
         let timer = 0;
         screen.addEventListener('pointerdown', e => {
-            const home = e.target.closest('.bby');
-            if (!home || e.target.closest('[data-hold], .bbl, .bcm, .bnz')) return;
-            const onApp = e.target.closest('.bgb');
+            const home = e.target.closest('.ct');
+            if (!home || e.target.closest('[data-hold], .ib, .gg, .kz')) return;
+            const onApp = e.target.closest('.gi');
             timer = setTimeout(() => {
                 screen._swallow = true;
                 if (onApp) {
-                    home.classList.add('bnc');
-                    if (!home.querySelector('.bol')) home.insertAdjacentHTML('beforeend', '<button type="button" class="bol" data-fun="ph-jiggle-done">Done</button>');
+                    home.classList.add('mp');
+                    if (!home.querySelector('.gn')) home.insertAdjacentHTML('beforeend', '<button type="button" class="gn" data-fun="ph-jiggle-done">Done</button>');
                 } else {
                     const st = phState(screen); st.wall = (st.wall + 1) % PH_WALLS.length; phDecorate(screen, getP()); phToast(screen, 'Нов тапет');
                 }
@@ -4663,15 +4663,15 @@
     function phFun(screen, p, el) {
         const st = phState(screen);
         const what = el.dataset.fun;
-        const f = el.closest && el.closest('.bbl');
+        const f = el.closest && el.closest('.ib');
         switch (what) {
-            case 'ph-close': { const x = screen.querySelector('.bbl'); if (!x) return; if (calm()) x.remove(); else { x.classList.add('brz'); setTimeout(() => x.remove(), 200); } return; }
+            case 'ph-close': { const x = screen.querySelector('.ib'); if (!x) return; if (calm()) x.remove(); else { x.classList.add('qk'); setTimeout(() => x.remove(), 200); } return; }
             case 'ph-phone': return phDialer(screen, p);
             case 'ph-key': return phDialer(screen, p, (f.dataset.typed + el.dataset.k).slice(0, 20));
             case 'ph-del': return phDialer(screen, p, f.dataset.typed.slice(0, -1));
             case 'ph-call': {
                 const n = f.dataset.typed, egg = DIAL_EGGS[n.replace(/\s/g, '')];
-                const msg = f.querySelector('.bjv');
+                const msg = f.querySelector('.gw');
                 if (egg === 'speaking-clock') { const t = today(); msg.textContent = `„При третия сигнал точното време ще бъде ${t.getHours()} ${String(t.getMinutes()).padStart(2, '0')} и ${t.getSeconds()} секунди… бип, бип, бип.“ (Старият говорещ часовник!)`; return; }
                 msg.textContent = egg || (n ? 'Този тренировъчен телефон не може да прави истински обаждания. Опитайте 123, 1471 или *#06#…' : 'Първо въведете номер.');
                 return;
@@ -4679,7 +4679,7 @@
             case 'ph-messages': return phMessages(screen, p);
             case 'ph-thread': return phMessages(screen, p, +el.dataset.n);
             case 'ph-send': {
-                const inp = f.querySelector('.beo'), text = inp.value.trim(), t = +el.dataset.n;
+                const inp = f.querySelector('.jj'), text = inp.value.trim(), t = +el.dataset.n;
                 if (!text) return;
                 st.sms.push({t, me: true, text});
                 if (t === 0) st.sms.push({t, me: false, text: MUM_REPLIES[Math.floor(Math.random() * MUM_REPLIES.length)]});
@@ -4690,43 +4690,43 @@
             case 'ph-camera': return phCamera(screen, p);
             case 'ph-shutter': {
                 st.photos.push(!!st.selfie);
-                const fl = document.createElement('div'); fl.className = 'bsz'; f.appendChild(fl); setTimeout(() => fl.remove(), 300);
-                const th = f.querySelector('.bpb'); th.textContent = st.selfie ? '🙂' : '🌅';
+                const fl = document.createElement('div'); fl.className = 'sy'; f.appendChild(fl); setTimeout(() => fl.remove(), 300);
+                const th = f.querySelector('.ip'); th.textContent = st.selfie ? '🙂' : '🌅';
                 return;
             }
             case 'ph-flip': st.selfie = !st.selfie; return phCamera(screen, p);
             case 'ph-photos': case 'ph-photos-open': return phPhotos(screen, p);
             case 'ph-photo': return phPhotos(screen, p, +el.dataset.n);
-            case 'ph-mail': return phOpen(screen, p, 'Поща', `<div class="bjd">${MAILS.map(([from, subj, body], k) => `<details class="bye"><summary><strong>${esc(from)}</strong><small>${esc(subj)}</small></summary>${esc(body).split('\n').map(l => `<p>${l}</p>`).join('')}</details>`).join('')}</div>`);
+            case 'ph-mail': return phOpen(screen, p, 'Поща', `<div class="aah">${MAILS.map(([from, subj, body], k) => `<details class="nz"><summary><strong>${esc(from)}</strong><small>${esc(subj)}</small></summary>${esc(body).split('\n').map(l => `<p>${l}</p>`).join('')}</details>`).join('')}</div>`);
             case 'ph-clock': return phClock(screen, p);
             case 'ph-sw': { const sw = f._sw; if (sw.run) { sw.acc += Date.now() - sw.t0; sw.run = false; el.textContent = 'Старт'; } else { sw.t0 = Date.now(); sw.run = true; el.textContent = 'Стоп'; } return; }
-            case 'ph-sw-reset': f._sw = {run: false, t0: 0, acc: 0}; f.querySelector('.bjr').textContent = '00:00.0'; f.querySelector('[data-fun="ph-sw"]').textContent = 'Старт'; return;
+            case 'ph-sw-reset': f._sw = {run: false, t0: 0, acc: 0}; f.querySelector('.ga').textContent = '00:00.0'; f.querySelector('[data-fun="ph-sw"]').textContent = 'Старт'; return;
             case 'ph-weather': return phWeather(screen, p);
-            case 'ph-sun': { st.sunTaps = (st.sunTaps || 0) + 1; if (st.sunTaps % 5 === 0) phToast(screen, '⟦sun⟧ Намазан със слънцезащитен крем! Почти като Costa del Bridlington.'); el.classList.remove('bhh'); void el.offsetWidth; el.classList.add('bhh'); return; }
+            case 'ph-sun': { st.sunTaps = (st.sunTaps || 0) + 1; if (st.sunTaps % 5 === 0) phToast(screen, '⟦sun⟧ Намазан със слънцезащитен крем! Почти като Costa del Bridlington.'); el.classList.remove('wo'); void el.offsetWidth; el.classList.add('wo'); return; }
             case 'ph-maps': return phMaps(screen, p);
             case 'ph-settings': return phSettings(screen, p);
             case 'ph-toggle': case 'ph-cc': {
                 const k = el.dataset.k; st[k] = !st[k];
                 if (k === 'torch' && st.torch) phToast(screen, '⟦flashlight⟧ Фенерчето е включено. (Екранът свети вместо светлината отзад.)');
                 if (k === 'airplane') phToast(screen, st.airplane ? '⟦plane⟧ Самолетният режим е включен: без обаждания, съобщения и мобилни данни.' : 'Самолетният режим е изключен.');
-                if (what === 'ph-cc') { screen.querySelector('.bcm').remove(); phControl(screen, p); } else phSettings(screen, p);
+                if (what === 'ph-cc') { screen.querySelector('.gg').remove(); phControl(screen, p); } else phSettings(screen, p);
                 phDecorate(screen, p);
                 return;
             }
-            case 'ph-cc-close': { const c = screen.querySelector('.bcm'); if (c) c.remove(); return; }
+            case 'ph-cc-close': { const c = screen.querySelector('.gg'); if (c) c.remove(); return; }
             case 'ph-text': st.text = Math.max(-1, Math.min(4, st.text + +el.dataset.d)); return phSettings(screen, p);
             case 'ph-wall': st.wall = (st.wall + 1) % PH_WALLS.length; phDecorate(screen, p); phToast(screen, 'Тапетът е сменен. Идете на началния екран, за да го видите!'); return;
             case 'ph-about': return phAbout(screen, p);
             case 'ph-build': {
                 st.build++;
-                const note = f.querySelector('.bki');
+                const note = f.querySelector('.mt');
                 note.textContent = st.build >= 7 ? '⟦party-popper⟧ Вече сте разработчик! (Истинска тайна на Android: докоснете Номер на компилацията 7 пъти.)' : st.build >= 3 ? `Остават ви още ${7 - st.build} стъпки, за да станете разработчик.` : '';
                 return;
             }
             case 'ph-osver': {
                 st.osTaps = (st.osTaps || 0) + 1;
                 if (st.osTaps % 3 === 0) {
-                    const egg = document.createElement('div'); egg.className = 'bzr'; egg.innerHTML = p === 'ios' ? '<span>✨</span><b>Благодарим, че упражнявахте!</b>' : '<span>🤖</span><b>Practice 17</b>';
+                    const egg = document.createElement('div'); egg.className = 'pt'; egg.innerHTML = p === 'ios' ? '<span>✨</span><b>Благодарим, че упражнявахте!</b>' : '<span>🤖</span><b>Practice 17</b>';
                     f.appendChild(egg); setTimeout(() => egg.remove(), 2600);
                 }
                 return;
@@ -4734,21 +4734,21 @@
             case 'ph-store': return phStore(screen, p);
             case 'ph-get': {
                 const id = el.dataset.app;
-                if (id === 'torch') { f.querySelector('.bkv').textContent = 'Не ви трябва приложение за фенерче: вградено е в бързите настройки на телефона. Безплатните приложения за фенерче често са пълни с реклами или по-лошо!'; return; }
-                if (id === 'knit') { f.querySelector('.bkv').textContent = 'Само за показ в тренировъчния магазин.'; return; }
+                if (id === 'torch') { f.querySelector('.fm').textContent = 'Не ви трябва приложение за фенерче: вградено е в бързите настройки на телефона. Безплатните приложения за фенерче често са пълни с реклами или по-лошо!'; return; }
+                if (id === 'knit') { f.querySelector('.fm').textContent = 'Само за показ в тренировъчния магазин.'; return; }
                 if (st.installed.includes(id)) return phSnake(screen, p);
                 el.textContent = 'Инсталиране…'; el.disabled = true;
                 setTimeout(() => { st.installed.push(id); if (el.isConnected) { el.textContent = 'Отваряне'; el.disabled = false; } }, 900);
                 return;
             }
-            case 'ph-generic': return phOpen(screen, p, el.dataset.label || 'Приложение', `<div class="bxr"><span>${el.querySelector ? (el.querySelector('.bho') || {}).outerHTML || '' : ''}</span><p>Това тренировъчно приложение е част от собствен урок. Разгледайте курсовете в „Учете“, за да го опитате както трябва.</p></div>`);
-            case 'ph-jiggle-done': { const h = screen.querySelector('.bby'); if (h) { h.classList.remove('bnc'); el.remove(); } return; }
+            case 'ph-generic': return phOpen(screen, p, el.dataset.label || 'Приложение', `<div class="acb"><span>${el.querySelector ? (el.querySelector('.gl') || {}).outerHTML || '' : ''}</span><p>Това тренировъчно приложение е част от собствен урок. Разгледайте курсовете в „Учете“, за да го опитате както трябва.</p></div>`);
+            case 'ph-jiggle-done': { const h = screen.querySelector('.ct'); if (h) { h.classList.remove('mp'); el.remove(); } return; }
             case 'ph-status': {
                 // Tapping the clock five times quickly: confetti.
                 st.taps = st.taps.filter(t => Date.now() - t < 2000).concat(Date.now());
                 if (st.taps.length >= 5) {
                     st.taps = [];
-                    const c = document.createElement('div'); c.className = 'cat';
+                    const c = document.createElement('div'); c.className = 'ln';
                     c.innerHTML = Array.from({length: 24}, (_, k) => `<i style="left:${(k * 41) % 100}%;background:hsl(${k * 47},85%,55%);animation-delay:${(k % 6) * 0.08}s"></i>`).join('');
                     screen.appendChild(c); setTimeout(() => c.remove(), 2200); phToast(screen, '⟦party-popper⟧ Открихте тайна!');
                     return;
@@ -4783,15 +4783,15 @@
     window.addEventListener('pagehide', simHush);
 
     function trainerCall(p, call, phase, line) {
-        const head = `${avatar(call.letter, call.color)}<strong>${call.name}</strong><small>${phase === 'ring' ? call.number : phase === 'end' ? 'Обаждането приключи' : '0:' + String(call.secs || 8).padStart(2, '0')}</small>${call.tag && phase === 'ring' ? `<em class="btq">${call.tag}</em>` : ''}`;
+        const head = `${avatar(call.letter, call.color)}<strong>${call.name}</strong><small>${phase === 'ring' ? call.number : phase === 'end' ? 'Обаждането приключи' : '0:' + String(call.secs || 8).padStart(2, '0')}</small>${call.tag && phase === 'ring' ? `<em class="vh">${call.tag}</em>` : ''}`;
         if (phase === 'ring') {
-            return `<div class="bak ${p}">${statusBar(p)}<div class="aza">${head}</div>
-                <div class="baz"><button type="button" class="bbz" data-tap="decline" aria-label="Decline">${UI.hangup}</button><button type="button" class="bfy" data-tap="answer" aria-label="Answer">${UI.phone}</button></div>
-                <p class="bhr"><span>Decline</span><span>Answer</span></p>${homeIndicator(p)}</div>`;
+            return `<div class="as ${p}">${statusBar(p)}<div class="ax">${head}</div>
+                <div class="ay"><button type="button" class="cq" data-tap="decline" aria-label="Decline">${UI.hangup}</button><button type="button" class="gd" data-tap="answer" aria-label="Answer">${UI.phone}</button></div>
+                <p class="dr"><span>Decline</span><span>Answer</span></p>${homeIndicator(p)}</div>`;
         }
-        return `<div class="bak ${p}">${statusBar(p)}<div class="aza ars">${head}</div>
-            ${line ? `<p class="bew"><b>${call.name === 'Непознат' ? 'Обаждащ се' : call.name}:</b> “${line}”</p>` : ''}
-            <div class="baz bka"><button type="button" class="bbz" data-tap="hangup" aria-label="Hang up">${UI.hangup}</button></div>${homeIndicator(p)}</div>`;
+        return `<div class="as ${p}">${statusBar(p)}<div class="ax aun">${head}</div>
+            ${line ? `<p class="bq"><b>${call.name === 'Непознат' ? 'Обаждащ се' : call.name}:</b> “${line}”</p>` : ''}
+            <div class="ay ja"><button type="button" class="cq" data-tap="hangup" aria-label="Hang up">${UI.hangup}</button></div>${homeIndicator(p)}</div>`;
     }
 
     const SCAM_CALLS = [
@@ -4869,7 +4869,7 @@
         const isPC = !!build.device;
         const OSES = build.oses || (isPC ? ['windows', 'mac', 'linux'] : ['ios', 'android']);
         const storeKey = isPC ? 'sim-os' : 'sim-platform';
-        if (isPC) root.classList.add('bln');
+        if (isPC) root.classList.add('abv');
         let platform = null, steps = [], i = 0, misses = 0, ctx = {};
         try { platform = localStorage.getItem(storeKey); } catch (e) {}
         const CHOICES = {
@@ -4881,43 +4881,43 @@
             : 'iPhone има лого на Apple (ябълка с отхапано парче) отзад. Ако вашият няма, почти със сигурност е Android телефон.';
 
         root.innerHTML = `
-            <div class="blq" hidden>
+            <div class="fn" hidden>
                 <h3>Кой ${isPC ? 'компютър ползвате' : 'телефон имате'}?</h3>
-                <div class="bra${OSES.length > 2 ? ' bqs' : ''}">
+                <div class="fh${OSES.length > 2 ? ' aam' : ''}">
                     ${OSES.map(o => `<button type="button" data-platform="${o}"><strong>${CHOICES[o][0]}</strong><span>${CHOICES[o][1]}</span></button>`).join('')}
                 </div>
                 <details><summary>Не сте сигурни?</summary><p>${notSure}</p></details>
             </div>
-            <div class="bmc" hidden>
-                <div class="bgv">
-                    <p class="bpc"></p>
-                    <div class="boa" tabindex="-1" aria-live="polite"></div>
-                    <div class="bmp"></div>
-                    <p class="bme" role="status"></p>
-                    <div class="btf">
-                        <button type="button" class="atp bkh" hidden>Покажи ми къде</button>
-                        <button type="button" class="atp bpi" hidden>⟦volume-2⟧ Чуй отново</button>
-                        <button type="button" class="asp sim-voice" hidden></button>
-                        <button type="button" class="asp bkw">Стъпка назад</button>
-                        <button type="button" class="asp bkb"${OSES.length < 2 ? ' hidden' : ''}>Смени ${isPC ? 'computer' : 'phone'}</button>
+            <div class="gs" hidden>
+                <div class="ea">
+                    <p class="iq"></p>
+                    <div class="lb" tabindex="-1" aria-live="polite"></div>
+                    <div class="fg"></div>
+                    <p class="hz" role="status"></p>
+                    <div class="tf">
+                        <button type="button" class="auq kw" hidden>Покажи ми къде</button>
+                        <button type="button" class="auq ka" hidden>⟦volume-2⟧ Чуй отново</button>
+                        <button type="button" class="aul sim-voice" hidden></button>
+                        <button type="button" class="aul gj">Стъпка назад</button>
+                        <button type="button" class="aul ia"${OSES.length < 2 ? ' hidden' : ''}>Смени ${isPC ? 'computer' : 'phone'}</button>
                     </div>
                 </div>
-                <div class="bia">
-                    <p class="cbd">УПРАЖНЕНИЕ ${isPC ? 'КОМПЮТЪР' : 'ТЕЛЕФОН'}: не е истински. Нищо, което правите тук, не се изпраща никъде.</p>
-                    <div class="bcq"><div class="bdl"></div></div>
+                <div class="cl">
+                    <p class="nc">УПРАЖНЕНИЕ ${isPC ? 'КОМПЮТЪР' : 'ТЕЛЕФОН'}: не е истински. Нищо, което правите тук, не се изпраща никъде.</p>
+                    <div class="bu"><div class="bv"></div></div>
                 </div>
             </div>`;
-        const choose = root.querySelector('.blq');
-        const stage = root.querySelector('.bmc');
-        const phone = root.querySelector('.bcq');
-        const screen = root.querySelector('.bdl');
-        const count = root.querySelector('.bpc');
-        const say = root.querySelector('.boa');
-        const question = root.querySelector('.bmp');
-        const hint = root.querySelector('.bme');
-        const showBtn = root.querySelector('.bkh');
+        const choose = root.querySelector('.fn');
+        const stage = root.querySelector('.gs');
+        const phone = root.querySelector('.bu');
+        const screen = root.querySelector('.bv');
+        const count = root.querySelector('.iq');
+        const say = root.querySelector('.lb');
+        const question = root.querySelector('.fg');
+        const hint = root.querySelector('.hz');
+        const showBtn = root.querySelector('.kw');
         // Talking practices (the scam call trainer): "Hear it again" and a voice on/off switch.
-        const hearBtn = root.querySelector('.bpi'), voiceBtn = root.querySelector('.sim-voice');
+        const hearBtn = root.querySelector('.ka'), voiceBtn = root.querySelector('.sim-voice');
         const voiceLabel = () => { voiceBtn.textContent = simVoiceOn() ? 'Изключване на гласа' : 'Включване на гласа'; };
         if (build.voice && 'speechSynthesis' in window) { voiceBtn.hidden = false; voiceLabel(); }
         hearBtn.addEventListener('click', () => { const st = steps[i]; if (st && st.speak) { if (!simVoiceOn()) { try { localStorage.setItem('sim-voice', 'on'); } catch (e) {} voiceLabel(); } simSpeak(st.speak); } });
@@ -4944,7 +4944,7 @@
             ctx = {input: {}, ...(steps.start || {})};
             choose.hidden = true;
             stage.hidden = false;
-            phone.className = 'bcq ' + (isPC ? 'brh ' : '') + p;
+            phone.className = 'bu ' + (isPC ? 'qy ' : '') + p;
             render(false);
         }
 
@@ -4961,14 +4961,14 @@
             const step = steps[i];
             wandering = false;
             showBtn.textContent = 'Покажи ми къде';
-            const prevTitle = isPC ? (screen.querySelector('.awd:not(.bdr) .bdk') || {}).textContent : null;
+            const prevTitle = isPC ? (screen.querySelector('.bp:not(.lj) .cd') || {}).textContent : null;
             misses = 0;
             hint.textContent = '';
             showBtn.hidden = true;
             count.textContent = step.done ? 'Готово!' : `Стъпка ${i + 1} от ${steps.length - 1}`;
             say.innerHTML = step.say || (step.question ? '' : '');
             question.innerHTML = '';
-            root.querySelector('.bkw').hidden = i === 0;
+            root.querySelector('.gj').hidden = i === 0;
             ctx.pos = 0;  // how far through a sequence (passcode digits, fingerprint touches)
             const draw = c => { screen.innerHTML = step.screen(c); bindInputs(); if (isPC) pcDecorate(screen, platform); else phDecorate(screen, platform); };
             if (step.wait) {
@@ -4989,8 +4989,8 @@
                 say.focus({preventScroll: true});
                 // Narrow screens: line the phone up just below the pinned instructions, so both are in view.
                 if (window.innerWidth < 760) {
-                    const wrapEl = root.querySelector('.bia');
-                    const top = wrapEl.getBoundingClientRect().top + window.scrollY - root.querySelector('.bgv').offsetHeight - 8;
+                    const wrapEl = root.querySelector('.cl');
+                    const top = wrapEl.getBoundingClientRect().top + window.scrollY - root.querySelector('.ea').offsetHeight - 8;
                     const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
                     window.scrollTo({top, behavior: calm ? 'auto' : 'smooth'});
                 }
@@ -5005,21 +5005,21 @@
 
         function askQuestion(qs) {
             say.innerHTML = qs.q;
-            question.innerHTML = `<div class="awb ayc">${qs.options.map((o, n) =>
-                `<button type="button" data-n="${n}">${o.t}</button>`).join('')}</div><div class="awe" hidden></div>`;
+            question.innerHTML = `<div class="ays bhg">${qs.options.map((o, n) =>
+                `<button type="button" data-n="${n}">${o.t}</button>`).join('')}</div><div class="ayr" hidden></div>`;
             const buttons = [...question.querySelectorAll('button')];
             buttons.forEach(b => b.addEventListener('click', () => {
                 const o = qs.options[b.dataset.n];
-                const explain = question.querySelector('.awe');
+                const explain = question.querySelector('.ayr');
                 explain.hidden = false;
-                explain.innerHTML = `<p class="bms ${o.ok ? 'right' : 'bix'}">${o.ok ? 'Правилно!' : 'Не съвсем.'}</p><p>${o.why}</p>`;
+                explain.innerHTML = `<p class="hd ${o.ok ? 'right' : 'rw'}">${o.ok ? 'Правилно!' : 'Не съвсем.'}</p><p>${o.why}</p>`;
                 if (o.ok) {
                     buttons.forEach(x => { x.disabled = true; });
-                    b.classList.add('bnu');
-                    explain.insertAdjacentHTML('beforeend', '<button type="button" class="ase bkg">Продължи</button>');
-                    explain.querySelector('.bkg').addEventListener('click', () => { i += 1; render(); });
+                    b.classList.add('jh');
+                    explain.insertAdjacentHTML('beforeend', '<button type="button" class="ass kv">Продължи</button>');
+                    explain.querySelector('.kv').addEventListener('click', () => { i += 1; render(); });
                 } else {
-                    b.classList.add('bnv');
+                    b.classList.add('ji');
                     b.disabled = true;
                 }
             }));
@@ -5029,12 +5029,12 @@
             try { localStorage.setItem(doneKey, '1'); } catch (e) {}
             // Next to "Try it again", a way on to the next lesson. It uses the page's own "Done, next lesson"
             // button, so the lesson is still ticked off in their progress.
-            const pageNext = document.querySelector('article.lesson .asw');
+            const pageNext = document.querySelector('article.lesson .atx');
             const last = pageNext && pageNext.getAttribute('href').includes('#course-done');
-            question.innerHTML = `<div class="bsc"><button type="button" class="atp bkd">Опитай пак</button>${pageNext
-                ? `<button type="button" class="ase bpy">Добра работа! ${last ? 'Сега завършете курса' : 'Защо не опитате следващия урок'} &rarr;</button>` : ''}</div>`;
-            question.querySelector('.bkd').addEventListener('click', () => begin(platform));
-            if (pageNext) question.querySelector('.bpy').addEventListener('click', () => pageNext.click());
+            question.innerHTML = `<div class="qx"><button type="button" class="auq jk">Опитай пак</button>${pageNext
+                ? `<button type="button" class="ass eu">Добра работа! ${last ? 'Сега завършете курса' : 'Защо не опитате следващия урок'} &rarr;</button>` : ''}</div>`;
+            question.querySelector('.jk').addEventListener('click', () => begin(platform));
+            if (pageNext) question.querySelector('.eu').addEventListener('click', () => pageNext.click());
             root.dispatchEvent(new CustomEvent('sim:done', {bubbles: true}));
         }
 
@@ -5105,8 +5105,8 @@
             held = false;
             if (hold) {
                 const holdId = hold.dataset.hold || hold.dataset.rclick || hold.dataset.hover;
-                hold.classList.add('bfw');
-                holdTimer = setTimeout(() => { held = true; hold.classList.remove('bfw'); handleTap(holdId, false); }, 700);
+                hold.classList.add('fc');
+                holdTimer = setTimeout(() => { held = true; hold.classList.remove('fc'); handleTap(holdId, false); }, 700);
             }
             swipeArea = e.target.closest('[data-swipe]');
             startX = e.clientX;
@@ -5114,7 +5114,7 @@
         });
         const cancelHold = () => {
             clearTimeout(holdTimer);
-            screen.querySelectorAll('.bfw').forEach(b => b.classList.remove('bfw'));
+            screen.querySelectorAll('.fc').forEach(b => b.classList.remove('fc'));
         };
         screen.addEventListener('pointerup', e => {
             cancelHold();
@@ -5131,7 +5131,7 @@
         // Right-click (computer lessons). A plain left-click on a right-click target gets a gentle hint.
         screen.addEventListener('contextmenu', e => {
             const rc = e.target.closest('[data-rclick]');
-            if (!rc && isPC && e.target.closest('.bcb') && !e.target.closest('.awd, .bcr')) {
+            if (!rc && isPC && e.target.closest('.cs') && !e.target.closest('.bp, .ci')) {
                 e.preventDefault();
                 pcFun(screen, platform, {dataset: {fun: 'desk-menu'}}, e);
                 return;
@@ -5162,7 +5162,7 @@
                 const funEl = e.target.closest('[data-fun]');
                 if (funEl && !isStep(funEl)) { phFun(screen, platform, funEl); wander(funEl); return; }
                 // Home screen apps that aren't the step open a working practice app.
-                const appEl = e.target.closest('.bgb[data-tap]');
+                const appEl = e.target.closest('.gi[data-tap]');
                 if (appEl && !isStep(appEl) && !(step && step.hints && step.hints[appEl.dataset.tap])) {
                     const label = (appEl.querySelector('span:last-child') || {}).textContent || 'Приложение';
                     phFun(screen, platform, {dataset: {fun: PH_FROM_TAP[appEl.dataset.tap] || 'ph-generic', label}, querySelector: q => appEl.querySelector(q), closest: () => null});
@@ -5170,7 +5170,7 @@
                     return;
                 }
                 // The status bar opens quick settings (tap the clock 5 times for a surprise).
-                if (e.target.closest('.bgi') && !e.target.closest('.bcm')) {
+                if (e.target.closest('.dx') && !e.target.closest('.gg')) {
                     phFun(screen, platform, {dataset: {fun: 'ph-status'}, closest: () => null});
                     wander(null);
                     return;
@@ -5180,25 +5180,25 @@
             if (eggEl) {
                 if (eggEl.disabled) return;
                 const quick = lastPointer !== 'mouse' || e.detail === 0;
-                const dock = eggEl.dataset.egg && eggEl.classList.contains('azj');
+                const dock = eggEl.dataset.egg && eggEl.classList.contains('bw');
                 const how = (eggEl.dataset.egg || eggEl.dataset.eggAct === 'item') ? (quick || dock ? 'open' : 'select') : 'act';
                 pcEgg(screen, platform, eggEl, how);
                 return;
             }
             if (isPC) {
                 // Close the desktop menu or calendar when clicking anywhere else.
-                if (!e.target.closest('.bdm')) screen.querySelectorAll('.bdm').forEach(m => m.remove());
-                if (!e.target.closest('.bey, [data-fun="clock"]')) screen.querySelectorAll('.bey').forEach(m => m.remove());
+                if (!e.target.closest('.ch')) screen.querySelectorAll('.ch').forEach(m => m.remove());
+                if (!e.target.closest('.eh, [data-fun="clock"]')) screen.querySelectorAll('.eh').forEach(m => m.remove());
                 const step = steps[i];
                 const isStep = el => el && el.dataset.tap && step && !step.question && !step.done
                     && (step.target === el.dataset.tap || (step.sequence || []).includes(el.dataset.tap) || !!(step.alias && step.alias[el.dataset.tap]));
                 let funEl = e.target.closest('[data-fun]');
                 // The "Connecting to Wi-Fi" lesson has its own Wi-Fi panel: while it's open, the Wi-Fi symbol stays part of the lesson.
-                if (funEl && funEl.dataset.fun === 'wifi' && screen.querySelector('.bba:not(.fun-wifi)')) funEl = null;
+                if (funEl && funEl.dataset.fun === 'wifi' && screen.querySelector('.vb:not(.fun-wifi)')) funEl = null;
                 if (funEl && !isStep(funEl)) { pcFun(screen, platform, funEl, e); wander(funEl); return; }
                 // Taskbar, Dock, Start menu and other app buttons: open the practice app, unless the lesson has a tip for that click.
                 const tapEl = e.target.closest('[data-tap]');
-                if (tapEl && !funEl && FUN_FROM_TAP[tapEl.dataset.tap] && !isStep(tapEl) && !(tapEl.dataset.tap === 'tray-wifi' && screen.querySelector('.bba:not(.fun-wifi)')) && !(step && step.hints && step.hints[tapEl.dataset.tap])) {
+                if (tapEl && !funEl && FUN_FROM_TAP[tapEl.dataset.tap] && !isStep(tapEl) && !(tapEl.dataset.tap === 'tray-wifi' && screen.querySelector('.vb:not(.fun-wifi)')) && !(step && step.hints && step.hints[tapEl.dataset.tap])) {
                     if (pcApp(screen, platform, FUN_FROM_TAP[tapEl.dataset.tap], tapEl)) { wander(tapEl); return; }
                 }
             }
@@ -5251,16 +5251,16 @@
             const want = step.sequence ? step.sequence[ctx.pos] : step.target;
             const target = screen.querySelector(`[data-tap="${want}"], [data-hold="${want}"], [data-rclick="${want}"], [data-hover="${want}"]`);
             if (!target) return;
-            target.classList.add('bup');
+            target.classList.add('wn');
             target.focus();
         });
-        root.querySelector('.bkw').addEventListener('click', () => {
+        root.querySelector('.gj').addEventListener('click', () => {
             if (i === 0) return;
             i -= 1;
             while (i > 0 && (steps[i].wait)) i -= 1;  // don't land on a "waiting" screen
             render();
         });
-        root.querySelector('.bkb').addEventListener('click', () => {
+        root.querySelector('.ia').addEventListener('click', () => {
             stage.hidden = true;
             choose.hidden = false;
         });
@@ -5268,8 +5268,8 @@
 
         // Narrow screens: the instructions are pinned above the phone, so shrink the phone a little (never
         // below 80%, to keep it readable) so more of it fits underneath them.
-        const wrap = root.querySelector('.bia');
-        const panel = root.querySelector('.bgv');
+        const wrap = root.querySelector('.cl');
+        const panel = root.querySelector('.ea');
         function fit() {
             if (isPC || window.innerWidth >= 760) {
                 phone.style.transform = '';
@@ -5291,7 +5291,7 @@
         fit();
     }
 
-    document.querySelectorAll('.atn[data-sim]').forEach(start);
+    document.querySelectorAll('.awm[data-sim]').forEach(start);
     // For the poster app's local review page (/sim-review), which shows every screen side by side.
     window.PracticePhone = {scenarios: SCENARIOS, start, watchIcons};
 })();
