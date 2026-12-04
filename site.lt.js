@@ -70,6 +70,15 @@ const LU = (name, cls = '') => LUCIDE[name] ? `<svg class="h${cls ? ' ' + cls : 
     const here = location.href.split('#')[0];
     const best = links.filter(a => here.startsWith(a.href)).sort((a, b) => b.href.length - a.href.length)[0];
     if (best) best.setAttribute('aria-current', 'page');
+    // "More" menu: open/close, close on Escape or a click elsewhere; light up More when the current page is inside it
+    const moreBtn = document.querySelector('.acs'), moreList = document.getElementById('aa');
+    if (moreBtn && moreList) {
+        const setOpen = open => { moreBtn.setAttribute('aria-expanded', open); moreList.hidden = !open; };
+        moreBtn.addEventListener('click', e => { e.stopPropagation(); setOpen(moreList.hidden); });
+        document.addEventListener('click', e => { if (!moreList.hidden && !moreList.contains(e.target)) setOpen(false); });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape' && !moreList.hidden) { setOpen(false); moreBtn.focus(); } });
+        if (best && moreList.contains(best)) moreBtn.classList.add('adm');
+    }
 
     const menuBtn = document.getElementById('anj');
     const nav = document.getElementById('q');

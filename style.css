@@ -1643,3 +1643,49 @@ html.v:not([data-theme="contrast"]) .chk > * { position: relative; z-index: 1; }
     .anv { order: 5; width: 100%; justify-content: flex-start; gap: 10px; margin-top: 2px; }
     .anv a { width: 36px; height: 36px; }
 }
+
+/* ---------- Videos section (videos.html, video.html) ---------- */
+.adl { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.ada { display: inline-block; border: 1px solid rgba(127,127,127,.4); border-radius: 999px; padding: 6px 14px; background: transparent; color: inherit; font: inherit; font-size: .95rem; cursor: pointer; text-decoration: none; }
+.ada.adn, .ada:hover, .ada:focus-visible { background: #1a56db; border-color: #1a56db; color: #fff; }
+.ade { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 18px; margin: 18px 0; }
+.acx { display: flex; flex-direction: column; gap: 6px; text-decoration: none; color: inherit; }
+.acx[hidden] { display: none; }
+.acx h3 { font-size: 1.05rem; margin: 0; line-height: 1.3; }
+.acx:hover h3, .acx:focus-visible h3 { text-decoration: underline; }
+.acw { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 10px; background: #000; }
+.acw img { width: 100%; height: 100%; object-fit: cover; }
+.acw.acz img { object-fit: contain; }
+.acy { position: absolute; right: 6px; bottom: 6px; background: rgba(0,0,0,.8); color: #fff; font-size: .8rem; padding: 1px 6px; border-radius: 4px; }
+.add { position: relative; aspect-ratio: 16 / 9; max-width: 860px; border-radius: 12px; overflow: hidden; background: #000; margin: 14px 0 6px; }
+.add.acz { aspect-ratio: 9 / 16; max-width: 360px; }
+.add iframe, .adf { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.adf { padding: 0; background: #000; cursor: pointer; }
+.adf img { width: 100%; height: 100%; object-fit: cover; opacity: .9; }
+.add.acz .adf img { object-fit: contain; }
+.ado { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 76px; height: 54px; border-radius: 14px; background: #e00; color: #fff; font-size: 26px; display: flex; align-items: center; justify-content: center; }
+.adf:hover .ado, .adf:focus-visible .ado { background: #b00; }
+.adi li { margin: 6px 0; font-size: 1.1rem; }
+.adk { list-style: none; padding: 0; }
+.adk span { display: inline-block; min-width: 3.2em; font-variant-numeric: tabular-nums; font-weight: 700; }
+.adg { display: flex; flex-wrap: wrap; gap: 8px; }
+.adc { margin-top: 28px; }
+
+/* TikTok mark is drawn in currentColor: white on the blue header */
+.anv a[aria-label="TikTok"] { color: #fff; }
+
+/* "More" menu: the extra pages, so the main menu stays on one line */
+.acu { position: relative; }
+.acs { display: block; color: white; font: inherit; font-weight: 600; padding: 8px 14px; border-radius: 999px; border: 2px solid transparent; background: transparent; cursor: pointer; }
+.acs:hover, .acs[aria-expanded="true"], .acs.adm { border-color: rgba(255, 255, 255, 0.7); }
+.aql .acv { position: absolute; left: 0; top: calc(100% + 6px); z-index: 50; min-width: 210px; flex-direction: column; gap: 2px; padding: 8px; background: #fff; border-radius: 14px; box-shadow: 0 10px 30px rgba(0, 0, 0, .25); }
+.aql .acv:not([hidden]) { display: flex; }
+.aql .acv a { color: #003087; border-radius: 10px; }
+.aql .acv a:hover, .aql .acv a:focus-visible { background: #e8f0fb; border-color: transparent; }
+.aql .acv a[aria-current="page"] { background: #005EB8; color: #fff; }
+.aql .acv[hidden] { display: none; }  /* .site-nav ul's display:flex would otherwise beat [hidden] */
+@media (max-width: 700px) {
+    .nav-more-btn { display: none; }
+    .aql .acv, .aql .acv[hidden] { display: flex; position: static; box-shadow: none; background: transparent; padding: 0; min-width: 0; gap: 4px; }
+    .aql .acv a { color: white; }
+}
