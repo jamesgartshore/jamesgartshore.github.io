@@ -8,6 +8,33 @@
     <atom:link href="https://jamesgartshore.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+        <title>See every payment the moment it happens</title>
+        <link>https://jamesgartshore.co.uk/dec-bank-alerts/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-bank-alerts/</guid>
+        <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>It’s International Day of Banks today, so here’s one bank setting worth switching on: payment alerts.</description>
+    </item>
+    
+    <item>
+        <title>Light the candles together on a video call</title>
+        <link>https://jamesgartshore.co.uk/dec-hanukkah-video-call/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-hanukkah-video-call/</guid>
+        <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Hanukkah begins tonight. If family can’t be there in person, a video call lets you light the candles together.</description>
+    </item>
+    
+    <item>
+        <title>Laptop: Find a Downloaded File</title>
+        <link>https://jamesgartshore.co.uk/laptop-find-downloads/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/laptop-find-downloads/</guid>
+        <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Laptop Week day seven: downloaded a form, ticket or letter and now can&#39;t find it? Here&#39;s where it&#39;s hiding.</description>
+    </item>
+    
+    <item>
         <title>Accessibility Features</title>
         <link>https://jamesgartshore.co.uk/disability-day/</link>
         <guid isPermaLink="true">https://jamesgartshore.co.uk/disability-day/</guid>
@@ -248,33 +275,6 @@
         <pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
         <category>Everyday tech</category>
         <description>Here’s a free 5-minute check that makes your Google and Gmail account safer.</description>
-    </item>
-    
-    <item>
-        <title>Over State Pension age? Check for Pension Credit</title>
-        <link>https://jamesgartshore.co.uk/pension-credit-check/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/pension-credit-check/</guid>
-        <pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Money</category>
-        <description>If you or someone you know has reached State Pension age, it’s worth checking for Pension Credit.</description>
-    </item>
-    
-    <item>
-        <title>Unsubscribe from emails in one tap</title>
-        <link>https://jamesgartshore.co.uk/gmail-unsubscribe/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/gmail-unsubscribe/</guid>
-        <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Is your inbox full of marketing emails? Gmail can stop them in a few taps.</description>
-    </item>
-    
-    <item>
-        <title>Download a map before you go</title>
-        <link>https://jamesgartshore.co.uk/maps-offline/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/maps-offline/</guid>
-        <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Going somewhere with poor signal? Google Maps can work with no signal at all, if you save the area first.</description>
     </item>
     
 </channel>
