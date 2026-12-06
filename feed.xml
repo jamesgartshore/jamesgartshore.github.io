@@ -8,6 +8,42 @@
     <atom:link href="https://jamesgartshore.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+        <title>Back Up Your Photos</title>
+        <link>https://jamesgartshore.co.uk/photo-backup/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/photo-backup/</guid>
+        <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>If your phone was lost or broken tomorrow, would you lose all your photos? Google Photos can save a copy online, so they&#39;re always safe.</description>
+    </item>
+    
+    <item>
+        <title>Be a privacy ninja with your location</title>
+        <link>https://jamesgartshore.co.uk/dec-app-location/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-app-location/</guid>
+        <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>It’s the Day of the Ninja, so here’s how to be a privacy ninja: check which apps can see where you are.</description>
+    </item>
+    
+    <item>
+        <title>Find local volunteering online</title>
+        <link>https://jamesgartshore.co.uk/dec-volunteer-online/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-volunteer-online/</guid>
+        <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>It’s International Volunteer Day. If you’d like to give a few hours to something local, finding a role online is easy.</description>
+    </item>
+    
+    <item>
+        <title>Laptop: Print or Save as PDF</title>
+        <link>https://jamesgartshore.co.uk/laptop-print-pdf/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/laptop-print-pdf/</guid>
+        <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>The last day of Laptop Week: how to print a web page, or save it as a PDF so you&#39;ve got a copy kept safely on your laptop.</description>
+    </item>
+    
+    <item>
         <title>See every payment the moment it happens</title>
         <link>https://jamesgartshore.co.uk/dec-bank-alerts/</link>
         <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-bank-alerts/</guid>
@@ -239,42 +275,6 @@
         <pubDate>Wed, 25 Nov 2026 09:00:00 +0000</pubDate>
         <category>Everyday tech</category>
         <description>Today is the UN’s International Day for the Elimination of Violence against Women. I wanted to share a free app that could quietly help someone.</description>
-    </item>
-    
-    <item>
-        <title>Share Your Location with Family</title>
-        <link>https://jamesgartshore.co.uk/share-location/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/share-location/</guid>
-        <pubDate>Wed, 25 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Out walking or driving on your own? You can share your location with someone you trust, so they can check you&#39;re OK.</description>
-    </item>
-    
-    <item>
-        <title>Tracker Alerts</title>
-        <link>https://jamesgartshore.co.uk/tracker-alerts/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/tracker-alerts/</guid>
-        <pubDate>Wed, 25 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Scams and staying safe</category>
-        <description>Today marks the start of the 16 Days of Activism against gender-based violence, so I wanted to share a phone safety feature that could really help someone.</description>
-    </item>
-    
-    <item>
-        <title>Delete Apps You Never Use</title>
-        <link>https://jamesgartshore.co.uk/delete-unused-apps/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/delete-unused-apps/</guid>
-        <pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Got apps on your phone you never use? Deleting them frees up space, cuts down on alerts and makes your home screen easier to use.</description>
-    </item>
-    
-    <item>
-        <title>Is your Google account safe? Run a free check</title>
-        <link>https://jamesgartshore.co.uk/google-security-checkup/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/google-security-checkup/</guid>
-        <pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Here’s a free 5-minute check that makes your Google and Gmail account safer.</description>
     </item>
     
 </channel>
