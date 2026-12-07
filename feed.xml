@@ -8,6 +8,24 @@
     <atom:link href="https://jamesgartshore.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+        <title>Wi-Fi drops when the microwave’s on?</title>
+        <link>https://jamesgartshore.co.uk/dec-microwave-wifi/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-microwave-wifi/</guid>
+        <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>It’s Microwave Oven Day. Ever noticed your Wi-Fi dropping when the microwave is on? It’s real, and easy to fix.</description>
+    </item>
+    
+    <item>
+        <title>Update your phone in 3 taps</title>
+        <link>https://jamesgartshore.co.uk/dec-update-phone/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-update-phone/</guid>
+        <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>A quick Sunday job: check your phone is up to date. Updates fix the security holes scammers use.</description>
+    </item>
+    
+    <item>
         <title>Back Up Your Photos</title>
         <link>https://jamesgartshore.co.uk/photo-backup/</link>
         <guid isPermaLink="true">https://jamesgartshore.co.uk/photo-backup/</guid>
@@ -257,24 +275,6 @@
         <pubDate>Thu, 26 Nov 2026 09:00:00 +0000</pubDate>
         <category>Everyday tech</category>
         <description>Black Friday is on 27 November, with Cyber Monday on the 30th. There are real bargains about, but scammers also set up fake shops and fake deals at...</description>
-    </item>
-    
-    <item>
-        <title>Check Your Mobile Data</title>
-        <link>https://jamesgartshore.co.uk/check-data-usage/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/check-data-usage/</guid>
-        <pubDate>Thu, 26 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Your phone plan gives you a set amount of mobile data each month. Here&#39;s how to check how much you&#39;ve used, so you don&#39;t go over and get charged extra.</description>
-    </item>
-    
-    <item>
-        <title>Bright Sky: free, private help with domestic abuse</title>
-        <link>https://jamesgartshore.co.uk/bright-sky-app/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/bright-sky-app/</guid>
-        <pubDate>Wed, 25 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Today is the UN’s International Day for the Elimination of Violence against Women. I wanted to share a free app that could quietly help someone.</description>
     </item>
     
 </channel>
