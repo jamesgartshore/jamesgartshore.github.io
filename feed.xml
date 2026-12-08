@@ -8,6 +8,33 @@
     <atom:link href="https://jamesgartshore.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+        <title>Keep your boarding pass on your phone</title>
+        <link>https://jamesgartshore.co.uk/dec-boarding-pass/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-boarding-pass/</guid>
+        <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>It’s International Civil Aviation Day. If you’re flying this Christmas, keep your boarding pass on your phone.</description>
+    </item>
+    
+    <item>
+        <title>Type a letter, then print or save it</title>
+        <link>https://jamesgartshore.co.uk/dec-letter-pdf/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-letter-pdf/</guid>
+        <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>It’s Letter Writing Day. Here’s how to type a letter on your computer and print it, or save it as a PDF to email.</description>
+    </item>
+    
+    <item>
+        <title>Phone in Cold Weather</title>
+        <link>https://jamesgartshore.co.uk/phone-cold-weather/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/phone-cold-weather/</guid>
+        <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Does your phone die quickly on cold days? Batteries drain much faster in the cold, but there are easy ways to keep it going.</description>
+    </item>
+    
+    <item>
         <title>Wi-Fi drops when the microwave’s on?</title>
         <link>https://jamesgartshore.co.uk/dec-microwave-wifi/</link>
         <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-microwave-wifi/</guid>
@@ -248,33 +275,6 @@
         <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
         <category>Everyday tech</category>
         <description>Can’t find your bank card? Before you panic, most banking apps let you freeze it in seconds.</description>
-    </item>
-    
-    <item>
-        <title>Join a Video Meeting from a Link</title>
-        <link>https://jamesgartshore.co.uk/join-video-meeting/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/join-video-meeting/</guid>
-        <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>More doctors, clubs and families use video calls now. If you&#39;re sent a link to join one, here&#39;s what to do. Zoom, Teams and Google Meet all work the...</description>
-    </item>
-    
-    <item>
-        <title>Is that Black Friday deal really a deal?</title>
-        <link>https://jamesgartshore.co.uk/black-friday-price-history/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/black-friday-price-history/</guid>
-        <pubDate>Thu, 26 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Black Friday is tomorrow. Many “deals” aren’t as good as they look, so here’s how to check.</description>
-    </item>
-    
-    <item>
-        <title>Black Friday Shopping Safety</title>
-        <link>https://jamesgartshore.co.uk/black-friday-safe/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/black-friday-safe/</guid>
-        <pubDate>Thu, 26 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Black Friday is on 27 November, with Cyber Monday on the 30th. There are real bargains about, but scammers also set up fake shops and fake deals at...</description>
     </item>
     
 </channel>
