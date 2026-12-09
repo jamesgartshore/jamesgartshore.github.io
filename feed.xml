@@ -8,6 +8,42 @@
     <atom:link href="https://jamesgartshore.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+        <title>Smart Speaker</title>
+        <link>https://jamesgartshore.co.uk/smart-speaker-gift/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/smart-speaker-gift/</guid>
+        <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Thinking of a Christmas present for an older relative? A smart speaker can be really handy. You just talk to it, with no screen to tap.</description>
+    </item>
+    
+    <item>
+        <title>Christmas Scams</title>
+        <link>https://jamesgartshore.co.uk/christmas-scams/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/christmas-scams/</guid>
+        <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Scams always go up in the run-up to Christmas. Here are the ones to watch out for, so the scammers don&#39;t steal your Christmas.</description>
+    </item>
+    
+    <item>
+        <title>Phone clock wrong? Set it to automatic</title>
+        <link>https://jamesgartshore.co.uk/dec-auto-time/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-auto-time/</guid>
+        <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>While we’re on time travel: if your phone’s clock is ever wrong, apps and banking can stop working. One switch fixes it.</description>
+    </item>
+    
+    <item>
+        <title>Find photos from years ago</title>
+        <link>https://jamesgartshore.co.uk/dec-photo-search/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-photo-search/</guid>
+        <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>It’s Pretend to Be a Time Traveller Day. Your phone can take you back in time: here’s how to find photos from years ago.</description>
+    </item>
+    
+    <item>
         <title>Keep your boarding pass on your phone</title>
         <link>https://jamesgartshore.co.uk/dec-boarding-pass/</link>
         <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-boarding-pass/</guid>
@@ -239,42 +275,6 @@
         <pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
         <category>Everyday tech</category>
         <description>You can apply for a Blue Badge, or renew one, online.</description>
-    </item>
-    
-    <item>
-        <title>Get your free older person’s bus pass online</title>
-        <link>https://jamesgartshore.co.uk/bus-pass-online/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/bus-pass-online/</guid>
-        <pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>You can apply for a free older person’s bus pass online.</description>
-    </item>
-    
-    <item>
-        <title>Laptop: Reopen a Closed Tab</title>
-        <link>https://jamesgartshore.co.uk/laptop-reopen-tab/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/laptop-reopen-tab/</guid>
-        <pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>It&#39;s Laptop Week! First up: closed a web page by mistake on your laptop? One keyboard trick brings it straight back.</description>
-    </item>
-    
-    <item>
-        <title>Show your phone’s photos on the TV</title>
-        <link>https://jamesgartshore.co.uk/cast-to-tv/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/cast-to-tv/</guid>
-        <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Here’s a lovely way to share photos with visitors: put them on the TV.</description>
-    </item>
-    
-    <item>
-        <title>Lost your bank card? Freeze it in your app</title>
-        <link>https://jamesgartshore.co.uk/freeze-bank-card/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/freeze-bank-card/</guid>
-        <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Can’t find your bank card? Before you panic, most banking apps let you freeze it in seconds.</description>
     </item>
     
 </channel>
