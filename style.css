@@ -1700,3 +1700,29 @@ html.v:not([data-theme="contrast"]) .chk > * { position: relative; z-index: 1; }
 /* sessions: which group a venue's sessions run under, and venues not announced yet */
 .adp { display: inline-block; align-self: flex-start; margin-top: 4px; padding: 2px 10px; border-radius: 999px; background: #e8f0fb; color: #003087; font-size: .9rem; font-weight: 600; }
 .adq { border-style: dashed; opacity: .95; }
+
+
+/* Site name in a cartoon style (10 Dec 2026): Lilita One, yellow with a black outline and a thick black shadow,
+   each letter bounced and tilted a little. Screen readers read the hidden plain name instead. */
+.adr { font-family: 'Lilita One', 'Segoe UI', sans-serif; font-weight: 400; font-size: 2.1rem; letter-spacing: 1.5px; line-height: 1.25;
+    color: #FED90F; -webkit-text-stroke: 5px #231f20; paint-order: stroke fill; text-shadow: -0.5px 0.6px 0 #231f20, -1.0px 1.2px 0 #231f20, -1.5px 1.8px 0 #231f20, -2.0px 2.4px 0 #231f20, -2.5px 3.0px 0 #231f20, -3.0px 3.6px 0 #231f20, -3.5px 4.2px 0 #231f20; white-space: nowrap; }
+.adr i { display: inline-block; font-style: normal; }
+.adr i:nth-child(1) { transform: translateY(2.4px) rotate(-3deg); }
+.adr i:nth-child(2) { transform: translateY(-3.2px) rotate(2deg); }
+.adr i:nth-child(3) { transform: translateY(1.6px) rotate(4deg); }
+.adr i:nth-child(4) { transform: translateY(-1.6px) rotate(-2deg); }
+.adr i:nth-child(5) { transform: translateY(3.2px) rotate(3deg); }
+.adr i:nth-child(6) { transform: translateY(-2.4px) rotate(-4deg); }
+.adr i:nth-child(7) { transform: translateY(0.8px) rotate(2deg); }
+.adr i:nth-child(8) { transform: translateY(-3.2px) rotate(1deg); }
+.adr i:nth-child(9) { transform: translateY(2.4px) rotate(-2deg); }
+.adr i:nth-child(10) { transform: translateY(-0.8px) rotate(4deg); }
+.adr i:nth-child(11) { transform: translateY(1.6px) rotate(-3deg); }
+.adr i:nth-child(12) { transform: translateY(-2.4px) rotate(2deg); }
+.adr i:nth-child(13) { transform: translateY(3.2px) rotate(1deg); }
+.adr i:nth-child(14) { transform: translateY(-1.6px) rotate(-4deg); }
+@media (max-width: 700px) { .adr { font-size: 1.6rem; -webkit-text-stroke-width: 4px; } }
+@media (max-width: 380px) { .adr { font-size: 1.35rem; } }
+/* high contrast: plain text, no shadow */
+:root[data-theme="contrast"] .adr { color: inherit; -webkit-text-stroke: 0; text-shadow: none; }
+:root[data-theme="contrast"] .adr i { transform: none; }
