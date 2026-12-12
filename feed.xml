@@ -8,6 +8,33 @@
     <atom:link href="https://jamesgartshore.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+        <title>Christmas Food Delivery</title>
+        <link>https://jamesgartshore.co.uk/christmas-food-shop/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/christmas-food-shop/</guid>
+        <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Getting your Christmas food delivered? Supermarket delivery slots fill up fast before Christmas, so here&#39;s how to book one online.</description>
+    </item>
+    
+    <item>
+        <title>Put an emergency contact on your lock screen</title>
+        <link>https://jamesgartshore.co.uk/dec-emergency-info/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-emergency-info/</guid>
+        <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>One more for Lost and Found Day: put an emergency contact on your lock screen, so someone can reach your family.</description>
+    </item>
+    
+    <item>
+        <title>Lost your Android phone? Find it</title>
+        <link>https://jamesgartshore.co.uk/dec-find-my-device/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-find-my-device/</guid>
+        <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>It’s Official Lost and Found Day. If you ever lose your Android phone, here’s how to find it.</description>
+    </item>
+    
+    <item>
         <title>Donating today? Give safely</title>
         <link>https://jamesgartshore.co.uk/dec-donate-safely/</link>
         <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-donate-safely/</guid>
@@ -248,33 +275,6 @@
         <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
         <category>Everyday tech</category>
         <description>Laptop Week day four: the most useful trick of all. Made a mistake? Undo it in a second.</description>
-    </item>
-    
-    <item>
-        <title>Phone Abroad</title>
-        <link>https://jamesgartshore.co.uk/roaming/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/roaming/</guid>
-        <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Money</category>
-        <description>If you&#39;re heading abroad over Christmas or the new year, I wanted to share a few things worth checking on your phone before you go, so you don&#39;t come...</description>
-    </item>
-    
-    <item>
-        <title>Find your bin day online</title>
-        <link>https://jamesgartshore.co.uk/bin-day-online/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/bin-day-online/</guid>
-        <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Never miss bin day again.</description>
-    </item>
-    
-    <item>
-        <title>Shopping online? Lock your accounts first</title>
-        <link>https://jamesgartshore.co.uk/cyber-monday-2sv/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/cyber-monday-2sv/</guid>
-        <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>It’s Cyber Monday. Before you shop, take two minutes to lock your accounts.</description>
     </item>
     
 </channel>
