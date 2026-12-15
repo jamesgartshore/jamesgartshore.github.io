@@ -8,6 +8,33 @@
     <atom:link href="https://jamesgartshore.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+        <title>Christmas Prescriptions</title>
+        <link>https://jamesgartshore.co.uk/christmas-prescriptions/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/christmas-prescriptions/</guid>
+        <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>A reminder to order your repeat prescriptions in good time before Christmas. GP surgeries and pharmacies close over the bank holidays.</description>
+    </item>
+    
+    <item>
+        <title>4 signs a shop website is fake</title>
+        <link>https://jamesgartshore.co.uk/dec-fake-shop-signs/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-fake-shop-signs/</guid>
+        <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>It’s Free Shipping Day, so there are lots of delivery deals around, and lots of fake shops too. Here are 4 warning signs.</description>
+    </item>
+    
+    <item>
+        <title>Check a seller before you pay</title>
+        <link>https://jamesgartshore.co.uk/dec-marketplace-reviews/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-marketplace-reviews/</guid>
+        <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Buying from a private seller online this Christmas? Here’s how to check them first.</description>
+    </item>
+    
+    <item>
         <title>Christmas E-Cards</title>
         <link>https://jamesgartshore.co.uk/christmas-ecards/</link>
         <guid isPermaLink="true">https://jamesgartshore.co.uk/christmas-ecards/</guid>
@@ -248,33 +275,6 @@
         <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
         <category>Everyday tech</category>
         <description>The last day of Laptop Week: how to print a web page, or save it as a PDF so you&#39;ve got a copy kept safely on your laptop.</description>
-    </item>
-    
-    <item>
-        <title>See every payment the moment it happens</title>
-        <link>https://jamesgartshore.co.uk/dec-bank-alerts/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-bank-alerts/</guid>
-        <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>It’s International Day of Banks today, so here’s one bank setting worth switching on: payment alerts.</description>
-    </item>
-    
-    <item>
-        <title>Light the candles together on a video call</title>
-        <link>https://jamesgartshore.co.uk/dec-hanukkah-video-call/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-hanukkah-video-call/</guid>
-        <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Hanukkah begins tonight. If family can’t be there in person, a video call lets you light the candles together.</description>
-    </item>
-    
-    <item>
-        <title>Laptop: Find a Downloaded File</title>
-        <link>https://jamesgartshore.co.uk/laptop-find-downloads/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/laptop-find-downloads/</guid>
-        <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Laptop Week day seven: downloaded a form, ticket or letter and now can&#39;t find it? Here&#39;s where it&#39;s hiding.</description>
     </item>
     
 </channel>
