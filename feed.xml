@@ -8,6 +8,42 @@
     <atom:link href="https://jamesgartshore.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+        <title>Gift Cards</title>
+        <link>https://jamesgartshore.co.uk/gift-cards-safe/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/gift-cards-safe/</guid>
+        <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Gift cards make a lovely present. Here&#39;s how to give and use them safely, without losing any money.</description>
+    </item>
+    
+    <item>
+        <title>“Missed delivery” texts: don’t pay</title>
+        <link>https://jamesgartshore.co.uk/dec-missed-delivery/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-missed-delivery/</guid>
+        <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>With so many parcels about, fake “missed delivery” texts are everywhere. Never pay a fee from a link.</description>
+    </item>
+    
+    <item>
+        <title>Last posting dates for Christmas</title>
+        <link>https://jamesgartshore.co.uk/dec-posting-dates/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-posting-dates/</guid>
+        <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Here are Royal Mail’s last recommended posting dates for Christmas 2026, from their own website.</description>
+    </item>
+    
+    <item>
+        <title>Winter Weather Warnings</title>
+        <link>https://jamesgartshore.co.uk/weather-warnings/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/weather-warnings/</guid>
+        <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Snow, ice and storms can catch us out in winter. Your phone can warn you before you set off.</description>
+    </item>
+    
+    <item>
         <title>Christmas Prescriptions</title>
         <link>https://jamesgartshore.co.uk/christmas-prescriptions/</link>
         <guid isPermaLink="true">https://jamesgartshore.co.uk/christmas-prescriptions/</guid>
@@ -239,42 +275,6 @@
         <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
         <category>Everyday tech</category>
         <description>A quick Sunday job: check your phone is up to date. Updates fix the security holes scammers use.</description>
-    </item>
-    
-    <item>
-        <title>Back Up Your Photos</title>
-        <link>https://jamesgartshore.co.uk/photo-backup/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/photo-backup/</guid>
-        <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>If your phone was lost or broken tomorrow, would you lose all your photos? Google Photos can save a copy online, so they&#39;re always safe.</description>
-    </item>
-    
-    <item>
-        <title>Be a privacy ninja with your location</title>
-        <link>https://jamesgartshore.co.uk/dec-app-location/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-app-location/</guid>
-        <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>It’s the Day of the Ninja, so here’s how to be a privacy ninja: check which apps can see where you are.</description>
-    </item>
-    
-    <item>
-        <title>Find local volunteering online</title>
-        <link>https://jamesgartshore.co.uk/dec-volunteer-online/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-volunteer-online/</guid>
-        <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>It’s International Volunteer Day. If you’d like to give a few hours to something local, finding a role online is easy.</description>
-    </item>
-    
-    <item>
-        <title>Laptop: Print or Save as PDF</title>
-        <link>https://jamesgartshore.co.uk/laptop-print-pdf/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/laptop-print-pdf/</guid>
-        <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>The last day of Laptop Week: how to print a web page, or save it as a PDF so you&#39;ve got a copy kept safely on your laptop.</description>
     </item>
     
 </channel>
