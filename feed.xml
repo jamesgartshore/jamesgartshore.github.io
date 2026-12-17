@@ -8,6 +8,24 @@
     <atom:link href="https://jamesgartshore.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+        <title>Pay this way for extra protection</title>
+        <link>https://jamesgartshore.co.uk/dec-pay-protected/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-pay-protected/</guid>
+        <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Doing your Christmas shopping online? How you pay makes a big difference if something goes wrong.</description>
+    </item>
+    
+    <item>
+        <title>Treat your phone: remove apps you never use</title>
+        <link>https://jamesgartshore.co.uk/dec-unused-apps/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-unused-apps/</guid>
+        <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>It’s Chocolate Covered Anything Day, so treat your phone too: clear out the apps you never use.</description>
+    </item>
+    
+    <item>
         <title>Gift Cards</title>
         <link>https://jamesgartshore.co.uk/gift-cards-safe/</link>
         <guid isPermaLink="true">https://jamesgartshore.co.uk/gift-cards-safe/</guid>
@@ -257,24 +275,6 @@
         <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
         <category>Everyday tech</category>
         <description>Does your phone die quickly on cold days? Batteries drain much faster in the cold, but there are easy ways to keep it going.</description>
-    </item>
-    
-    <item>
-        <title>Wi-Fi drops when the microwave’s on?</title>
-        <link>https://jamesgartshore.co.uk/dec-microwave-wifi/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-microwave-wifi/</guid>
-        <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>It’s Microwave Oven Day. Ever noticed your Wi-Fi dropping when the microwave is on? It’s real, and easy to fix.</description>
-    </item>
-    
-    <item>
-        <title>Update your phone in 3 taps</title>
-        <link>https://jamesgartshore.co.uk/dec-update-phone/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-update-phone/</guid>
-        <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>A quick Sunday job: check your phone is up to date. Updates fix the security holes scammers use.</description>
     </item>
     
 </channel>
