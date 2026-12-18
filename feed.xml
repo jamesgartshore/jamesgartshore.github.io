@@ -8,6 +8,33 @@
     <atom:link href="https://jamesgartshore.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+        <title>What aeroplane mode actually does</title>
+        <link>https://jamesgartshore.co.uk/dec-aeroplane-mode/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-aeroplane-mode/</guid>
+        <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>It’s Wright Brothers Day, the anniversary of the first powered flight. So here’s what aeroplane mode actually does.</description>
+    </item>
+    
+    <item>
+        <title>Download maps to use without internet</title>
+        <link>https://jamesgartshore.co.uk/dec-offline-maps/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-offline-maps/</guid>
+        <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Travelling this Christmas? Download the map before you go, so directions work even with no signal.</description>
+    </item>
+    
+    <item>
+        <title>Free Christmas TV and Radio</title>
+        <link>https://jamesgartshore.co.uk/festive-radio-tv/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/festive-radio-tv/</guid>
+        <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Did you know you can watch Christmas films and listen to carols for free on your phone, tablet or smart TV?</description>
+    </item>
+    
+    <item>
         <title>Pay this way for extra protection</title>
         <link>https://jamesgartshore.co.uk/dec-pay-protected/</link>
         <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-pay-protected/</guid>
@@ -248,33 +275,6 @@
         <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
         <category>Everyday tech</category>
         <description>It’s Pretend to Be a Time Traveller Day. Your phone can take you back in time: here’s how to find photos from years ago.</description>
-    </item>
-    
-    <item>
-        <title>Keep your boarding pass on your phone</title>
-        <link>https://jamesgartshore.co.uk/dec-boarding-pass/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-boarding-pass/</guid>
-        <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>It’s International Civil Aviation Day. If you’re flying this Christmas, keep your boarding pass on your phone.</description>
-    </item>
-    
-    <item>
-        <title>Type a letter, then print or save it</title>
-        <link>https://jamesgartshore.co.uk/dec-letter-pdf/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-letter-pdf/</guid>
-        <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>It’s Letter Writing Day. Here’s how to type a letter on your computer and print it, or save it as a PDF to email.</description>
-    </item>
-    
-    <item>
-        <title>Phone in Cold Weather</title>
-        <link>https://jamesgartshore.co.uk/phone-cold-weather/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/phone-cold-weather/</guid>
-        <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Does your phone die quickly on cold days? Batteries drain much faster in the cold, but there are easy ways to keep it going.</description>
     </item>
     
 </channel>
