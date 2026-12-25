@@ -8,6 +8,33 @@
     <atom:link href="https://jamesgartshore.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+        <title>Christmas Eve</title>
+        <link>https://jamesgartshore.co.uk/christmas-eve-cheer/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/christmas-eve-cheer/</guid>
+        <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Merry Christmas Eve! Here&#39;s a bit of fun for the grandchildren tonight.</description>
+    </item>
+    
+    <item>
+        <title>Track Santa with the grandchildren</title>
+        <link>https://jamesgartshore.co.uk/dec-track-santa/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-track-santa/</guid>
+        <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>It’s Christmas Eve. Here’s a bit of fun for the grandchildren: you can track Santa online.</description>
+    </item>
+    
+    <item>
+        <title>Find your Wi-Fi password now, ready for tomorrow</title>
+        <link>https://jamesgartshore.co.uk/dec-wifi-password/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-wifi-password/</guid>
+        <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>A Christmas Eve job: find your Wi-Fi password now, because tomorrow’s new gadgets will all need it.</description>
+    </item>
+    
+    <item>
         <title>Charge Before Christmas</title>
         <link>https://jamesgartshore.co.uk/charge-before-christmas/</link>
         <guid isPermaLink="true">https://jamesgartshore.co.uk/charge-before-christmas/</guid>
@@ -248,33 +275,6 @@
         <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
         <category>Everyday tech</category>
         <description>Snow, ice and storms can catch us out in winter. Your phone can warn you before you set off.</description>
-    </item>
-    
-    <item>
-        <title>Christmas Prescriptions</title>
-        <link>https://jamesgartshore.co.uk/christmas-prescriptions/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/christmas-prescriptions/</guid>
-        <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>A reminder to order your repeat prescriptions in good time before Christmas. GP surgeries and pharmacies close over the bank holidays.</description>
-    </item>
-    
-    <item>
-        <title>4 signs a shop website is fake</title>
-        <link>https://jamesgartshore.co.uk/dec-fake-shop-signs/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-fake-shop-signs/</guid>
-        <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>It’s Free Shipping Day, so there are lots of delivery deals around, and lots of fake shops too. Here are 4 warning signs.</description>
-    </item>
-    
-    <item>
-        <title>Check a seller before you pay</title>
-        <link>https://jamesgartshore.co.uk/dec-marketplace-reviews/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-marketplace-reviews/</guid>
-        <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Buying from a private seller online this Christmas? Here’s how to check them first.</description>
     </item>
     
 </channel>
