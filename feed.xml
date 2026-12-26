@@ -8,6 +8,33 @@
     <atom:link href="https://jamesgartshore.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+        <title>Merry Christmas</title>
+        <link>https://jamesgartshore.co.uk/christmas-day/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/christmas-day/</guid>
+        <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Merry Christmas everyone! Thank you so much for reading, sharing and commenting on my tech tips this year.</description>
+    </item>
+    
+    <item>
+        <title>Group video call the whole family</title>
+        <link>https://jamesgartshore.co.uk/dec-group-video-call/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-group-video-call/</guid>
+        <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Merry Christmas! If the family can’t all be together, here’s how to get everyone on one video call.</description>
+    </item>
+    
+    <item>
+        <title>Keep the box, photograph the receipt</title>
+        <link>https://jamesgartshore.co.uk/dec-keep-receipts/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-keep-receipts/</guid>
+        <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Merry Christmas! Got a new gadget today? Do this before the box goes in the recycling.</description>
+    </item>
+    
+    <item>
         <title>Christmas Eve</title>
         <link>https://jamesgartshore.co.uk/christmas-eve-cheer/</link>
         <guid isPermaLink="true">https://jamesgartshore.co.uk/christmas-eve-cheer/</guid>
@@ -248,33 +275,6 @@
         <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
         <category>Everyday tech</category>
         <description>Gift cards make a lovely present. Here&#39;s how to give and use them safely, without losing any money.</description>
-    </item>
-    
-    <item>
-        <title>“Missed delivery” texts: don’t pay</title>
-        <link>https://jamesgartshore.co.uk/dec-missed-delivery/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-missed-delivery/</guid>
-        <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>With so many parcels about, fake “missed delivery” texts are everywhere. Never pay a fee from a link.</description>
-    </item>
-    
-    <item>
-        <title>Last posting dates for Christmas</title>
-        <link>https://jamesgartshore.co.uk/dec-posting-dates/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-posting-dates/</guid>
-        <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Here are Royal Mail’s last recommended posting dates for Christmas 2026, from their own website.</description>
-    </item>
-    
-    <item>
-        <title>Winter Weather Warnings</title>
-        <link>https://jamesgartshore.co.uk/weather-warnings/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/weather-warnings/</guid>
-        <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Snow, ice and storms can catch us out in winter. Your phone can warn you before you set off.</description>
     </item>
     
 </channel>
