@@ -8,6 +8,42 @@
     <atom:link href="https://jamesgartshore.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+        <title>Thank You Messages</title>
+        <link>https://jamesgartshore.co.uk/thank-you-messages/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/thank-you-messages/</guid>
+        <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>A lovely way to say thank you for a present is a photo or a short voice note. It means a lot to whoever sent it.</description>
+    </item>
+    
+    <item>
+        <title>Is it really a bargain? Check first</title>
+        <link>https://jamesgartshore.co.uk/dec-boxing-day-bargain/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-boxing-day-bargain/</guid>
+        <pubDate>Sat, 26 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>It’s Boxing Day, and the sales are on. Here’s how to check a bargain is real.</description>
+    </item>
+    
+    <item>
+        <title>Say thank you with a voice note</title>
+        <link>https://jamesgartshore.co.uk/dec-thank-you-voice/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-thank-you-voice/</guid>
+        <pubDate>Sat, 26 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>It’s Thank You Note Day. A voice note is a lovely way to say thank you for a present.</description>
+    </item>
+    
+    <item>
+        <title>New Phone First Steps</title>
+        <link>https://jamesgartshore.co.uk/new-phone-first-steps/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/new-phone-first-steps/</guid>
+        <pubDate>Sat, 26 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Unwrapped a new phone or tablet? Here are the first 5 things to do, so it&#39;s set up safely.</description>
+    </item>
+    
+    <item>
         <title>Merry Christmas</title>
         <link>https://jamesgartshore.co.uk/christmas-day/</link>
         <guid isPermaLink="true">https://jamesgartshore.co.uk/christmas-day/</guid>
@@ -239,42 +275,6 @@
         <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
         <category>Everyday tech</category>
         <description>Travelling this Christmas? Download the map before you go, so directions work even with no signal.</description>
-    </item>
-    
-    <item>
-        <title>Free Christmas TV and Radio</title>
-        <link>https://jamesgartshore.co.uk/festive-radio-tv/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/festive-radio-tv/</guid>
-        <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Did you know you can watch Christmas films and listen to carols for free on your phone, tablet or smart TV?</description>
-    </item>
-    
-    <item>
-        <title>Pay this way for extra protection</title>
-        <link>https://jamesgartshore.co.uk/dec-pay-protected/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-pay-protected/</guid>
-        <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Doing your Christmas shopping online? How you pay makes a big difference if something goes wrong.</description>
-    </item>
-    
-    <item>
-        <title>Treat your phone: remove apps you never use</title>
-        <link>https://jamesgartshore.co.uk/dec-unused-apps/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-unused-apps/</guid>
-        <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>It’s Chocolate Covered Anything Day, so treat your phone too: clear out the apps you never use.</description>
-    </item>
-    
-    <item>
-        <title>Gift Cards</title>
-        <link>https://jamesgartshore.co.uk/gift-cards-safe/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/gift-cards-safe/</guid>
-        <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Gift cards make a lovely present. Here&#39;s how to give and use them safely, without losing any money.</description>
     </item>
     
 </channel>
