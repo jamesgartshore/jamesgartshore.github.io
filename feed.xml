@@ -8,6 +8,33 @@
     <atom:link href="https://jamesgartshore.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+        <title>Turn Christmas photos into a short film</title>
+        <link>https://jamesgartshore.co.uk/dec-photo-film/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-photo-film/</guid>
+        <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>It’s Short Film Day. Here’s how to turn your Christmas photos into a little film to share.</description>
+    </item>
+    
+    <item>
+        <title>Play Solitaire free on your Windows PC</title>
+        <link>https://jamesgartshore.co.uk/dec-solitaire/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-solitaire/</guid>
+        <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>It’s Card Playing Day. Did you know Solitaire is already on most Windows computers, free?</description>
+    </item>
+    
+    <item>
+        <title>Move to a New Phone</title>
+        <link>https://jamesgartshore.co.uk/move-to-new-phone/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/move-to-new-phone/</guid>
+        <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Got a new phone for Christmas? Here&#39;s how to bring your contacts, photos and WhatsApp messages with you. Do it while you still have the old phone.</description>
+    </item>
+    
+    <item>
         <title>A peaceful afternoon: Do Not Disturb</title>
         <link>https://jamesgartshore.co.uk/dec-do-not-disturb/</link>
         <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-do-not-disturb/</guid>
@@ -248,33 +275,6 @@
         <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
         <category>Everyday tech</category>
         <description>Everyone takes photos at Christmas, but they end up on different phones. A shared album puts them all in one place.</description>
-    </item>
-    
-    <item>
-        <title>Last day for 2nd Class Christmas post</title>
-        <link>https://jamesgartshore.co.uk/dec-last-2nd-class/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-last-2nd-class/</guid>
-        <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Today, Friday 18 December, is Royal Mail’s last recommended day for 2nd Class post before Christmas.</description>
-    </item>
-    
-    <item>
-        <title>Translate any sign with your camera</title>
-        <link>https://jamesgartshore.co.uk/dec-translate-camera/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-translate-camera/</guid>
-        <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>It’s International Migrants Day. Here’s a handy way to read signs and letters in another language, or help a new neighbour with English ones.</description>
-    </item>
-    
-    <item>
-        <title>Child Tablet Controls</title>
-        <link>https://jamesgartshore.co.uk/kids-tablet-controls/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/kids-tablet-controls/</guid>
-        <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Giving a grandchild a tablet or phone for Christmas? Free parental controls let you choose their apps, set time limits and stop surprise spending.</description>
     </item>
     
 </channel>
