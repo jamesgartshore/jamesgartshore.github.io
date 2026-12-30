@@ -8,6 +8,15 @@
     <atom:link href="https://jamesgartshore.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+        <title>Return Unwanted Gifts</title>
+        <link>https://jamesgartshore.co.uk/return-unwanted-gifts/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/return-unwanted-gifts/</guid>
+        <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Got a present you won&#39;t use? Here&#39;s how to return or sell it safely.</description>
+    </item>
+    
+    <item>
         <title>Turn Christmas photos into a short film</title>
         <link>https://jamesgartshore.co.uk/dec-photo-film/</link>
         <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-photo-film/</guid>
@@ -266,15 +275,6 @@
         <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
         <category>Everyday tech</category>
         <description>Christmas TV is on its way. If you struggle to hear the dialogue, here’s how to turn on subtitles.</description>
-    </item>
-    
-    <item>
-        <title>Shared Christmas Album</title>
-        <link>https://jamesgartshore.co.uk/shared-christmas-album/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/shared-christmas-album/</guid>
-        <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Everyone takes photos at Christmas, but they end up on different phones. A shared album puts them all in one place.</description>
     </item>
     
 </channel>
