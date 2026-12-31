@@ -8,6 +8,15 @@
     <atom:link href="https://jamesgartshore.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+        <title>Plan 2027 with a shared family calendar</title>
+        <link>https://jamesgartshore.co.uk/dec-family-calendar/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-family-calendar/</guid>
+        <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>It’s Resolution Planning Day. A shared family calendar puts birthdays and appointments on everyone’s phone.</description>
+    </item>
+    
+    <item>
         <title>Return Unwanted Gifts</title>
         <link>https://jamesgartshore.co.uk/return-unwanted-gifts/</link>
         <guid isPermaLink="true">https://jamesgartshore.co.uk/return-unwanted-gifts/</guid>
@@ -266,15 +275,6 @@
         <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
         <category>Everyday tech</category>
         <description>Want real prints of your phone photos for frames or cards? Here are the easy ways.</description>
-    </item>
-    
-    <item>
-        <title>Can’t hear the telly? Turn on subtitles</title>
-        <link>https://jamesgartshore.co.uk/dec-tv-subtitles/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-tv-subtitles/</guid>
-        <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Christmas TV is on its way. If you struggle to hear the dialogue, here’s how to turn on subtitles.</description>
     </item>
     
 </channel>
