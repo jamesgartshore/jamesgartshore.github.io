@@ -8,6 +8,33 @@
     <atom:link href="https://jamesgartshore.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
+        <title>Watch the New Year fireworks live</title>
+        <link>https://jamesgartshore.co.uk/dec-fireworks-live/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-fireworks-live/</guid>
+        <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>It’s New Year’s Eve. Here’s how to watch the midnight fireworks from home.</description>
+    </item>
+    
+    <item>
+        <title>Turn on 2-step verification for your email</title>
+        <link>https://jamesgartshore.co.uk/dec-two-step/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-two-step/</guid>
+        <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>It’s New Year’s Eve. One resolution that really keeps you safe: turn on 2-step verification for your email.</description>
+    </item>
+    
+    <item>
+        <title>New Year Tech Resolutions</title>
+        <link>https://jamesgartshore.co.uk/new-year-tech-resolutions/</link>
+        <guid isPermaLink="true">https://jamesgartshore.co.uk/new-year-tech-resolutions/</guid>
+        <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
+        <category>Everyday tech</category>
+        <description>Happy New Year&#39;s Eve! Here are four quick tech resolutions for 2027, each one only takes a few minutes.</description>
+    </item>
+    
+    <item>
         <title>Plan 2027 with a shared family calendar</title>
         <link>https://jamesgartshore.co.uk/dec-family-calendar/</link>
         <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-family-calendar/</guid>
@@ -248,33 +275,6 @@
         <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
         <category>Everyday tech</category>
         <description>It’s International Human Solidarity Day. If you know someone who’ll be alone this Christmas, a video call set up now could make their day.</description>
-    </item>
-    
-    <item>
-        <title>Out walking? Share your live location</title>
-        <link>https://jamesgartshore.co.uk/dec-share-location/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-share-location/</guid>
-        <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>The Festival of Winter Walks starts today. If you’re heading out, here’s how to let family see where you are.</description>
-    </item>
-    
-    <item>
-        <title>Games Spending</title>
-        <link>https://jamesgartshore.co.uk/gaming-spending/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/gaming-spending/</guid>
-        <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Lots of &#34;free&#34; games sell extras, and children can spend real money without realising. Here&#39;s how to stop surprise spending.</description>
-    </item>
-    
-    <item>
-        <title>Print photos from your phone</title>
-        <link>https://jamesgartshore.co.uk/dec-print-photos/</link>
-        <guid isPermaLink="true">https://jamesgartshore.co.uk/dec-print-photos/</guid>
-        <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
-        <category>Everyday tech</category>
-        <description>Want real prints of your phone photos for frames or cards? Here are the easy ways.</description>
     </item>
     
 </channel>
